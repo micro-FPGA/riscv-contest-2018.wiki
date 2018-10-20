@@ -18,6 +18,7 @@ Q: Are registers pushed into IOB counted?
 
 A: No, the rules say that only fabric LE are counted, if your design pushes the final flip flop into the FF inside the IO Pad then you save one LE possible on total LE count. But also here it makes sense to have sense and not use all unused IO registers to save a few LE in total utilization.
 
+Q: Microsemi Fabric memories are not initialized, would LUTROM based bootrom count in LE utilization?
 
-
+A: Yes. You should count that the logic utilization report from Libero is taken "AS IS" and the bootrom LE's will not be excluded.
 
