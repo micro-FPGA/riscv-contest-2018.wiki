@@ -1,9 +1,9 @@
-Some notes for the category smallest design
+*Some notes for the category fastest design*
 
 Only Dhrystones per Second metrics is used so the design must maximize CPI, computing performance and maximum clock rate it can run and it should run at that maximum clock on the selected target!
 
 # Lattice UP5K
-
+Hint: use the DSP blocks to the max
 
 
 # Microsemi
