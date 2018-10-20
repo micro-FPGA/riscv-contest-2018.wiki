@@ -18,4 +18,10 @@ Q: How are RV32I compliance test suite results verified?
 
 A: There are 55 tests defined, they all must pass and they all must produce correct signature. As riscv official documents to not define the verification using other means as by signature check, we must provide designs that can be used to run the tests and to produce those signatures for the judges to verify. If we want to qualify in full then we must provide the signature creation capabilities both on verilator testbench as on real hardware running on defined platforms we are targeting.
 
+Q: Are registers pushed into IOB counted?
+
+A: No, the rules say that only fabric LE are counted, if your design pushes the final flip flop into the FF inside the IO Pad then you save one LE possible on total LE count. But also here it makes no sense to use unused IO registers to save a few LE in total utilization.
+
+
+
 
