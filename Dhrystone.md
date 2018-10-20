@@ -14,5 +14,19 @@ Additional files used by Dhrystone
 1. util.h - pulled in from dhrystone_main.c
 2. sysutils.c
 
+## Changes needed to sources
+To get correct Dhrystone printout it is needed to redefine HZ, otherwise the printout would be meaningless. This can be done in util.h so the main 3 source files would remain untouched.
+
+Please define it with LL at the to avoid negative Dhrystone numbers, like this:
+
+```c
+#undef HZ
+#define HZ 50000000LL
+```
+
+
+
+
+
 
 
