@@ -8,22 +8,24 @@ The compliance tests do not test all compliance required by RV32I user level spe
 
 List of CSR needed for the contest rules compliance
 
-| CSR        | Required by          |  Tested/used in     |
-|------------|----------------------|---------------------|
-| mscratch   | privileged           | RV32I tests         |
-| mcause     | privileged           | RV32I tests         |
-| mtvec      | user (RO allowed)    | RV32I RW tested     |
-| cycle      | user                 | not used            |
-| cycleh     | user                 | not used            |
-| instret    | user                 | not used            |
-| instret    | user                 | not used            |
-| time       | user                 | not used            |
-| timeh      | user                 | not used            |
-| mcycle     | privileged           | Dhrystone           |
-| mcycleh    | privileged           | not  used           |
-| mip        | privileged           | Zephyr              | 
-| mie        | privileged           | Zephyr              | 
+| CSR        | Required by          |  Tested/used in          |
+|------------|----------------------|--------------------------|
+| mscratch   | privileged           | RV32I tests              |
+| mcause     | privileged           | RV32I/Zephyr             |
+| mtvec      | priv (RO allowed)    | RV32I RW tested/Zephyr   |
+| mtval      | privileged           | RV32I tests              |
+| mepc       | privileged           | RV32I tests/Zephyr       |
+| cycle      | user                 | not used                 |
+| cycleh     | user                 | not used                 |
+| instret    | user                 | not used                 |
+| instret    | user                 | not used                 |
+| time       | user                 | not used                 |
+| timeh      | user                 | not used                 |
+| mcycle     | privileged           | Dhrystone                |
+| mcycleh    | privileged           | not  used                |
+| mip        | privileged           | Zephyr                   | 
+| mie        | privileged           | Zephyr                   | 
 
-
+Note it is recommended to return 0 for all unimplemented CSR's
 
 
