@@ -20,7 +20,7 @@ A: There are 55 tests defined, they all must pass and they all must produce corr
 
 Q: Are registers pushed into IOB counted?
 
-A: No, the rules say that only fabric LE are counted, if your design pushes the final flip flop into the FF inside the IO Pad then you save one LE possible on total LE count. But also here it makes no sense to use unused IO registers to save a few LE in total utilization.
+A: No, the rules say that only fabric LE are counted, if your design pushes the final flip flop into the FF inside the IO Pad then you save one LE possible on total LE count. But also here it makes sense to have sense and not use all unused IO registers to save a few LE in total utilization.
 
 
 
