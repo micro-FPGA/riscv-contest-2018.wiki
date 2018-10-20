@@ -12,6 +12,6 @@ A: Very likely the resource utilization single number metrics is not calculated 
 
 Q: Is per resource utilization percentage being used to in the "total resource used" metrics?
 
-A: There is no feasible way to include the percentage of use, say if the design uses eSRAM on Microsemi it would always use 100% of that type of resource, if that 100% would be used as "100% utilized" then the usage of other resources would not be counted. Again it is to be assumed that common sense is applied here. Say if some design uses all available block RAM's to replace LUT logic and reduce the logic utilization metrics, then this type of RAM over-utilization could have negative impact on the design utilization scoring. If you use one BRAM to replace state machine, then that would earn you any utilization penalty.
+A: There is no feasible way to include the percentage of use, say if the design uses eSRAM on Microsemi it would always use 100% of that type of resource, if that 100% would be used as "100% utilized" then the usage of other resources would not be counted. Again it is to be assumed that common sense is applied here. Say if some design uses all available block RAM's to replace LUT logic and reduce the logic utilization metrics, then this type of RAM over-utilization could have negative impact on the design utilization scoring. If you use one BRAM to replace state machine, then that would not earn you any utilization penalty.
 
 
