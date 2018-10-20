@@ -23,6 +23,7 @@ Please define it with LL at the to avoid negative Dhrystone numbers, like this:
 #undef HZ
 #define HZ 50000000LL
 ```
+You should define HZ equal to the the actual clock frequency your SoftCPU can run - on given platform!
 
 
 
