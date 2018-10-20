@@ -5,3 +5,22 @@ There are 55 tests total and 55 reference outputs from those tests. To pass the 
 It is not clear from the rules to what ISA specification documents the SoftCPU should comply - to be assumed that the latest ones, those being 2.2 for user level ISA a 1.10 for privileged spec.
 
 The compliance tests do not test all compliance required by RV32I user level specification document, they test however some features described in the privileged architecture document.
+
+List of CSR needed
+| CSR        | Required by          |  Tested/used in     |
+|------------|----------------------|---------------------|
+| mscratch   | privileged           | RV32I tests         |
+| mcause     | privileged           | RV32I tests         |
+| mtvec      | user (RO allowed)    | RV32I RW tested     |
+| cycle      | user                 | Dhrystone           |
+| cycleh     | user                 | not used            |
+| instret    | user                 | tbd                 |
+| instret    | user                 | tbd                 |
+| time       | user                 | tbd                 |
+| timeh      | user                 | tbd                 |
+| mip        | privileged           | Zephyr              | 
+| mie        | privileged           | Zephyr              | 
+
+
+
+
