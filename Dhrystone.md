@@ -11,7 +11,7 @@ Those files should be used without modifications. Hoewer there are more files ne
 
 Additional files used by Dhrystone
 
-1. util.h - pulled into from dhrystone_main.c
+1. util.h - pulled in from dhrystone_main.c
 2. sysutils.c
 
 
