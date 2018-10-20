@@ -2,7 +2,7 @@
 
 Only Dhrystones per Second metrics is used so the design must maximize CPI, computing performance and maximum clock rate it can run and it should run at that maximum clock on the selected target!
 
-For Microsemi you could over-clock a lot when you run the board at -40C ambient. However the judges would unlikely be very happy if you write in your context entry documentation that the Dhrystone test must be done climate chamber.
+For Microsemi you could over-clock a lot when you run the board at -40C ambient. However the judges would unlikely be very happy if you write in your context entry documentation that the Dhrystone test must be done in climate chamber.
 
 # Lattice UP5K
 Hint: use the DSP blocks to the max
