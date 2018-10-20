@@ -12,7 +12,7 @@ List of CSR needed for the contest rules compliance
 |------------|----------------------|--------------------------|
 | mscratch   | privileged           | RV32I tests              |
 | mcause     | privileged           | RV32I/Zephyr             |
-| mtvec      | priv (RO allowed)    | RV32I RW tested/Zephyr   |
+| mtvec      | priv (RO allowed)    | RV32I (RW!)/Zephyr       |
 | mtval      | privileged           | RV32I tests              |
 | mepc       | privileged           | RV32I tests/Zephyr       |
 | cycle      | user                 | not used                 |
