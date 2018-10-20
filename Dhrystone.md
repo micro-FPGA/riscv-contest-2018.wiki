@@ -1,4 +1,5 @@
 For Dhrystone files at the github location (from official rules)
+
 https://github.com/riscv/riscv-tests/tree/master/benchmarks/dhrystone
 
 should be used, there are 3 files:
@@ -13,6 +14,7 @@ Additional files used by Dhrystone
 
 1. util.h - pulled in from dhrystone_main.c
 2. sysutils.c
+3. linker script
 
 ## Changes needed to sources
 To get correct Dhrystone printout it is needed to redefine HZ, otherwise the printout would be meaningless. This can be done in util.h so the main 3 source files would remain untouched.
@@ -25,8 +27,17 @@ Please define it with LL at the to avoid negative Dhrystone numbers, like this:
 ```
 You should define HZ equal to the the actual clock frequency your SoftCPU can run - on given platform!
 
+Another files that most likely needs to be modified is syscalls.c while it is not directly prohibited by the contest rules to change this file I would touch it as little as possible as it does define some of functions used by the Dhrystone in the benchmark.
 
-
+```c
+static uintptr_t syscall(uintptr_t which, uint64_t arg0, uint64_t arg1, uint64_t arg2)
+{
+/*
+ * implement UART_printstr here: arg1 is pointer to str, arg2 is length
+ */
+}
+```
+This is only change required
 
 
 
