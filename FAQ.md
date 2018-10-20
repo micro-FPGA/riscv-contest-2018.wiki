@@ -1,5 +1,3 @@
-# FAQ
-
 Q: Is there an official FAQ?
 
 A: No
