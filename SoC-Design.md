@@ -46,7 +46,7 @@ Options for Application boot:
 | SRAM init from eNVM       | FPGA logic FSM     | fast               |
 | Cortex-M3 assisted boot   | eNVM               | fast/small         |
 
-LUTROM BOOTROM issue - as Microsemi Smartfusion2 and IGLOO2 do not include any FPGA fabric memories with init function the any ROM memory in the FPGA would be implemented as LUTROM. As per rules those ROM LUT's would count as used resourced.
+LUTROM BOOTROM issue - as Microsemi Smartfusion2 and IGLOO2 do not include any FPGA fabric memories with init function then any ROM memory in the FPGA would be implemented as LUTROM. As per rules those ROM LUT's would count as used resourced.
 
 As a workaround SmartDebug could be used to init BOOTROM inside LSRAM. It would not be very fun to boot the SoC that way over SmartDebug GUI, but it would be acceptable by the rules. 
 
