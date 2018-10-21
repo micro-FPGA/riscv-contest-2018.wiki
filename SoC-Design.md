@@ -65,7 +65,14 @@ Placing all code in EBR is not an option as the total EBR memory in UP5K is less
 Both bitbang UART and SPI bootloader would fit into single EBR (but using only one EBR would require 2 clock cycles to fetch from memory).
 
 ## Peripherals
+As a minimal requirement for peripheral devices is single bit output only GPIO used for LED. For UART transmit only is acceptable (unless you use UART bootstrap). UART could be bitbanged using GPIO. This GPIO could be implemented as memory mapped register (using custom instruction for GPIO also accepable).
 
+Memory mapped peripheral list (minimal)
+| Register             | Width  | Note                |
+|----------------------|--------|---------------------|
+| GPIO OUT             | 1 WO   | for bitbang UART    |
+| RISCV_MTIME_BASE     | 64 RW  | counter             |
+| RISCV_MTIMECMP_BASE  | 64 RW  | counter compare reg |
 
 
 ## Interrupts
