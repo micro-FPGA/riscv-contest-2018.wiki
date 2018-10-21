@@ -8,7 +8,7 @@ should be used, there are 3 files:
 2. dhrystone.h
 3. dhrystone_main.c
 
-Those files should be used without modifications. Hoewer there are more files needed to compile Dhrystone for riscv - we must assume that those other files should also be taken from the same riscv github repository.
+Those files should be used without modifications. Howewer there are more files needed to compile Dhrystone for riscv - we must assume that those other files should also be taken from the same riscv github repository.
 
 Additional files used by Dhrystone
 
@@ -19,15 +19,15 @@ Additional files used by Dhrystone
 ## Changes needed to sources
 To get correct Dhrystone printout it is needed to redefine HZ, otherwise the printout would be meaningless. This can be done in util.h so the main 3 source files would remain untouched.
 
-Please define it with LL at the to avoid negative Dhrystone numbers, like this:
+Please define it with LL at the end to avoid negative Dhrystone numbers, like this:
 
 ```c
 #undef HZ
 #define HZ 50000000LL
 ```
-You should define HZ equal to the the actual clock frequency your SoftCPU can run - on given platform!
+You should define HZ equal to the the actual clock frequency your SoftCPU can run - on given FPGA board!
 
-Another files that most likely needs to be modified is syscalls.c while it is not directly prohibited by the contest rules to change this file I would touch it as little as possible as it does define some of functions used by the Dhrystone in the benchmark.
+Another file that most likely needs to be modified is syscalls.c while it is not directly prohibited by the contest rules to change this file I would touch it as little as possible as it does define some of the functions used by the Dhrystone benchmark.
 
 ```c
 static uintptr_t syscall(uintptr_t which, uint64_t arg0, uint64_t arg1, uint64_t arg2)
