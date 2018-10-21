@@ -37,7 +37,12 @@ We could make a case saying that the SoC runs on FPGA only Zephyr Blinky as requ
 
 
 ## SoC boot on Lattice
+Options for Application boot:
+1. UART bootloader
+2. SPI Bootloader
+3. XiP from SPI Flash
 
+Placing all code in EBR is not an option as the total memory is less than 16K and we need more than 16K to start Dhrystone. So we must provide either a bootloader or execute in place from external SPI flash.
  
 
 
