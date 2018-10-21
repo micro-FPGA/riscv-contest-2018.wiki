@@ -64,6 +64,8 @@ Placing all code in EBR is not an option as the total EBR memory in UP5K is less
  
 Both bitbang UART and SPI bootloader would fit into single EBR (but using only one EBR would require 2 clock cycles to fetch from memory).
 
+Note: Unless you are using UART bootloader option you need to support boot or execute in place from external SPI Flash. Also build instructions are needed to create the image for the external flash image and instructions how to program the flash with the bitstream and merged CPU code.
+
 ## Peripherals
 As a minimal requirement for peripheral devices is single bit output only GPIO used for LED. For UART transmit only is acceptable (unless you use UART bootstrap). UART could be bitbanged using GPIO. This GPIO could be implemented as memory mapped register (using custom instruction for GPIO also acceptable).
 
@@ -76,7 +78,6 @@ Memory mapped peripheral list (minimal)
 | RISCV_MTIMECMP_BASE  | 64 RW  | counter compare reg |
 
 Additional GPIO bits or peripherals may be needed depending on the boot option.
-
 
 ## Interrupts
 To fully pass RISCV compliance and Zephyr requirements external interrupts and full PLIC are not required. It is sufficient if machine timer interrupt is implemented, this requires two 64bit memory mapped registers to be present to arm the machine timer.
