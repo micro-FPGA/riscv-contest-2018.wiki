@@ -9,6 +9,6 @@ Hint: use the DSP blocks to the max
 
 
 # Microsemi
-For fastest design the code and data must be in FPGA RAM made of LSRAM block, eNVM/eSRAM can not be used, all code most be copied from eNVM to local LSRAM.
+For fastest design the code and data must be in FPGA RAM made of LSRAM blocks (all code+data fits into LSRAM), eNVM/eSRAM can not be used, all code most be copied from eNVM to local LSRAM.
 
 RV32IM should be implemented not RV32I.
