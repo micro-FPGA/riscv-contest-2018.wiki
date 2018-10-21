@@ -64,3 +64,10 @@ Placing all code in EBR is not an option as the total EBR memory in UP5K is less
  
 Both bitbang UART and SPI bootloader would fit into single EBR (but using only one EBR would require 2 clock cycles to fetch from memory).
 
+## Peripherals
+
+
+
+## Interrupts
+
+
