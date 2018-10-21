@@ -1,7 +1,7 @@
 *Some notes for the category smallest design*
 
 # Lattice UP5K
-Minimal FPGA RAM use would be 1 EBR and 1 SPRAM
+Minimal FPGA RAM use would be 1 EBR and 1 SPRAM or only 1 SPRAM when booting from XiP SPI Flash
 
 
 
