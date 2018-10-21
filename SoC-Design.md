@@ -34,15 +34,21 @@ We must provide enough memory to boot Dhrystone, Philosophers and Synchronizatio
 We could make a case saying that the SoC runs on FPGA only Zephyr Blinky as required by the rules, and boots other tests and applications in verilator only with increased memory footprint as Philosophers boot is required on the SoftCPU only by the rules and not directly on the target FPGA board. But this is really narrow path better not be taken, so we should better have the same amount of memory in the FPGA implementation and verilator.
 
 ## SoC boot Microsemi
-1. UART bootloader
-2. SPI Bootloader
-3. XiP from SPI Flash
-4. XiP from eNVM
-5. Bootloader from eNVM
-6. FSM based RAM init engine from eNVM
-7. Cortex-M3 assisted boot
+Options for Application boot:
 
-Bootloader issue
+| Type                      | Bootstrap location |
+| --------------------------| -------------------|
+| UART bootloader           | LUTROM             |  
+| SPI bootloader            | LUTROM             |
+| eNVM bootloader           | LUTROM             |
+| XiP from SPI Flash        | none               | 
+| XiP from eNVM             | none               | 
+| SRAM init from eNVM       | FPGA logic FSM     | 
+| Cortex-M3 assisted boot   | eNVM               | 
+
+LUTROM BOOTROM issue - as Microsemi Smartfusion2 and IGLOO2 do not include any FPGA fabric memories with init function the any ROM memory in the FPGA would be implemented as LUTROM. As per rules those ROM LUT's would count as used resourced.
+
+As a workaround SmartDebug could be used to init BOOTROM inside LSRAM. It would not be very fun to boot the SoC that way over SmartDebug GUI, but it would be acceptable by the rules. 
 
 
 ## SoC boot on Lattice
