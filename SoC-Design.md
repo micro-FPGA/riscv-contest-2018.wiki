@@ -60,7 +60,7 @@ Options for Application boot:
 | SPI bootloader        | EBR                | fast/small         |
 | XiP from SPI Flash    | none               | small only         |
 
-Placing all code in EBR is not an option as the total memory is less than 16K and we need more than 16K to start Dhrystone. So we must provide either a bootloader or execute in place from external SPI flash.
+Placing all code in EBR is not an option as the total EBR memory in UP5K is less than 16K and we need more than 16K to start Dhrystone. So we must provide either a bootloader or execute in place from external SPI flash.
  
-Both bitbang UART and SPI bootloader would fit into single EBR but using only one EBR would require 2 clock cycles to fetch memory.
+Both bitbang UART and SPI bootloader would fit into single EBR (but using only one EBR would require 2 clock cycles to fetch from memory).
 
