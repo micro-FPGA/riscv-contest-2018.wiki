@@ -8,9 +8,9 @@ http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusBr
 
 that board has no console so only user IO is a LED.
 
-So if we take the rules very strictly then the minimum requirement for user IO is single LED. We can always emulate UART console by sending morse code to the LED. This would be acceptable by the rules. We can also blink the RV32I compliance test signatures using morse code, this would be acceptable as well.
+So if we take the rules very strictly then the minimum requirement for user IO is single LED. We can always emulate UART console by sending Morse code to the LED. This would be acceptable by the rules. We can also blink the RV32I compliance test signatures using Morse code, this would be acceptable as well.
 
 ## Memory
-We must provide enough memory to boot Dhrystone, Philosophers and Synchronization applications. We are a bit constrained by the rules in the regard of Dhrystone compiler and library optimization, but for Zephyr we can take all measures we want to decrease the memory requirement.
+We must provide enough memory to boot Dhrystone, Philosophers and Synchronization applications. We are a bit constrained by the rules in the regard of Dhrystone compiler and library optimization, but for Zephyr we can take all measures we want to decrease the memory requirement. From the compiler results so far it does not seem possible that those applications compile into total memory footprint under 16K Byte. The actual minimum code+data is less than 32K in all cases. This amount of memory must be accessible to CPU.
 
 
