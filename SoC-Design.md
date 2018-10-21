@@ -75,7 +75,7 @@ Memory mapped peripheral list (minimal)
 | RISCV_MTIME_BASE     | 64 RW  | counter             |
 | RISCV_MTIMECMP_BASE  | 64 RW  | counter compare reg |
 
-Additional GPIO bits or peripherals or more GPI bits may be needed depending on the boot option.
+Additional GPIO bits or peripherals may be needed depending on the boot option.
 
 
 ## Interrupts
