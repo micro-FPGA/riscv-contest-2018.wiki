@@ -68,11 +68,14 @@ Both bitbang UART and SPI bootloader would fit into single EBR (but using only o
 As a minimal requirement for peripheral devices is single bit output only GPIO used for LED. For UART transmit only is acceptable (unless you use UART bootstrap). UART could be bitbanged using GPIO. This GPIO could be implemented as memory mapped register (using custom instruction for GPIO also accepable).
 
 Memory mapped peripheral list (minimal)
+
 | Register             | Width  | Note                |
 |----------------------|--------|---------------------|
 | GPIO OUT             | 1 WO   | for bitbang UART    |
 | RISCV_MTIME_BASE     | 64 RW  | counter             |
 | RISCV_MTIMECMP_BASE  | 64 RW  | counter compare reg |
+
+Additional GPIO bits or peripherals or more GPI bits may be needed depending on the boot option.
 
 
 ## Interrupts
