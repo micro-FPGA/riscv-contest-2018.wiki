@@ -9,8 +9,7 @@ Notes:
 3. It should be acceptable to provide "LED Blinky" or "Hello World" to run on real hardware
 4. PLIC support is not required can be disabled, then machine timer interrupt would be used
 
-Implementation
-==============
-All required application run easily within 32K shared CODE/DATA memory.
+## Implementation
+All required applications run easily within 32K shared CODE/DATA memory. SoC requirements for Zephyr are explained in SoC design wiki page
 
-SoC requirements for Zephyr are explained in SoC design wiki page
+## Drivers
