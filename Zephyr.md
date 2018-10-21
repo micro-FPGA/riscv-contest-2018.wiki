@@ -5,7 +5,7 @@ Requirements:
 
 Notes: 
 1. It is not so clear what is considered OS Core
-2. It should be acceptable that Philosopers and Syncronisation boot only in verilator
+2. It should be acceptable that Philosophers and Synchronization boot only in verilator
 3. It should be acceptable to provide "LED Blinky" or "Hello World" to run on real hardware
 4. PLIC support is not required can be disabled, then machine timer interrupt would be used
 
