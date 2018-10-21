@@ -34,13 +34,24 @@ We must provide enough memory to boot Dhrystone, Philosophers and Synchronizatio
 We could make a case saying that the SoC runs on FPGA only Zephyr Blinky as required by the rules, and boots other tests and applications in verilator only with increased memory footprint as Philosophers boot is required on the SoftCPU only by the rules and not directly on the target FPGA board. But this is really narrow path better not be taken, so we should better have the same amount of memory in the FPGA implementation and verilator.
 
 ## SoC boot Microsemi
+1. UART bootloader
+2. SPI Bootloader
+3. XiP from SPI Flash
+4. XiP from eNVM
+5. Bootloader from eNVM
+6. FSM based RAM init engine from eNVM
+7. Cortex-M3 assisted boot
+
+Bootloader issue
 
 
 ## SoC boot on Lattice
 Options for Application boot:
-1. UART bootloader
-2. SPI Bootloader
-3. XiP from SPI Flash
+| Type                  | Bootstrap location |
+| ----------------------| -------------------|
+| UART bootloader       | EBR                |  
+| SPI bootloader        | EBR                |
+| XiP from SPI Flash    | none               | 
 
 Placing all code in EBR is not an option as the total memory is less than 16K and we need more than 16K to start Dhrystone. So we must provide either a bootloader or execute in place from external SPI flash.
  
