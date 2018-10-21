@@ -14,7 +14,7 @@ Note 1: On Microsemi we could even forget the LED and say that SmartDebug should
 
 Note 2: Dhrystone compiled with -march=rv32i -mabi=ilp seems to produce over 16K, RV32IM may go just below 16K
 
-Note 3: Minimum memory footprint is 32KByte when using power of 2, the size could be tuned lower to about 28K when using the FPGA RAM primitives directly.
+Note 3: Minimum memory footprint is 32KByte when using power of 2 numbers.
 
 ## User IO 
 
