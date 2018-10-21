@@ -75,10 +75,11 @@ Addresses to those registers should be defined in soc.h for your cpu, for engine
 
 \riscv-contest\zephyr\1.13\zephyr\arch\riscv32\soc\riscv-privilege\ev\soc.h
 
-´´´c
+```c
 /* Timer configuration */
 #define RISCV_MTIME_BASE             0x7B00
 #define RISCV_MTIMECMP_BASE          0x7C00
-´´´
+```c
+
 
 
