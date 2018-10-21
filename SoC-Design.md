@@ -1,7 +1,16 @@
 Official rules to not say anything at all about the SoC design or required infrastructure, this information has to be gathered from the overall requirements.
 
+## User IO 
+
 From minimum requirements a complete design with "some" Zephyr application must be provided to be able to run on the selected FPGA target board. This could be Zephyr Blink LED as the rules do not say that Philosophers or Synchronization FPGA images have to be supplied. This would allow Zephyr testing on the first board suggested by the rules
 
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusBreakoutBoard
 
 that board has no console so only user IO is a LED.
+
+So if we take the rules very strictly then the minimum requirement for user IO is single LED. We can always emulate UART console by sending morse code to the LED. This would be acceptable by the rules. We can also blink the RV32I compliance test signatures using morse code, this would be acceptable as well.
+
+## Memory
+We must provide enough memory to boot Dhrystone, Philosophers and Synchronization applications. We are a bit constrained by the rules in the regard of Dhrystone compiler and library optimization, but for Zephyr we can take all measures we want to decrease the memory requirement.
+
+
