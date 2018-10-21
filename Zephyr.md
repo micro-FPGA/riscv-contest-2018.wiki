@@ -13,3 +13,10 @@ Notes:
 All required applications run easily within 32K shared CODE/DATA memory. SoC requirements for Zephyr are explained in SoC design wiki page
 
 ## Drivers
+
+### Timer
+
+### Interrupt
+
+### Console
+
