@@ -20,6 +20,7 @@ Timer Driver should be enabled in
 -> Device Drivers -> Timer Drivers
 [*] RISCV Machine Timer
 ```
+If you do not use Machine Timer then you need to provide full PLIC support and external Timer device with its own driver.
 
 ### Interrupt
 PLIC Driver can be disabled in
