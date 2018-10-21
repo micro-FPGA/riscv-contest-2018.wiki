@@ -2,7 +2,7 @@ Official rules to not say anything at all about the SoC design or required infra
 
 Complete list of minimal SoC requirements per rules
 
-| Resource       | Requirement      |
+| Resource       | Requirement      | 
 |----------------| -----------------|
 | User IO        | LED     * note 1 |
 | Code memory    | >16K    # note 2 |
@@ -36,15 +36,15 @@ We could make a case saying that the SoC runs on FPGA only Zephyr Blinky as requ
 ## SoC boot Microsemi
 Options for Application boot:
 
-| Type                      | Bootstrap location |
-| --------------------------| -------------------|
-| UART bootloader           | LUTROM             |  
-| SPI bootloader            | LUTROM             |
-| eNVM bootloader           | LUTROM             |
-| XiP from SPI Flash        | none               | 
-| XiP from eNVM             | none               | 
-| SRAM init from eNVM       | FPGA logic FSM     | 
-| Cortex-M3 assisted boot   | eNVM               | 
+| Type                      | Bootstrap location | preferred for      |
+| --------------------------| -------------------| -------------------|
+| UART bootloader           | LUTROM             | fast               |
+| SPI bootloader            | LUTROM             | fast               |
+| eNVM bootloader           | LUTROM             | fast               |
+| XiP from SPI Flash        | none               | small only         |
+| XiP from eNVM             | none               | small only         |
+| SRAM init from eNVM       | FPGA logic FSM     | fast               |
+| Cortex-M3 assisted boot   | eNVM               | fast/small         |
 
 LUTROM BOOTROM issue - as Microsemi Smartfusion2 and IGLOO2 do not include any FPGA fabric memories with init function the any ROM memory in the FPGA would be implemented as LUTROM. As per rules those ROM LUT's would count as used resourced.
 
@@ -54,11 +54,11 @@ As a workaround SmartDebug could be used to init BOOTROM inside LSRAM. It would 
 ## SoC boot on Lattice
 Options for Application boot:
 
-| Type                  | Bootstrap location |
-| ----------------------| -------------------|
-| UART bootloader       | EBR                |  
-| SPI bootloader        | EBR                |
-| XiP from SPI Flash    | none               | 
+| Type                  | Bootstrap location | preferred for      |
+| ----------------------| -------------------|--------------------|
+| UART bootloader       | EBR                | fast/small         |
+| SPI bootloader        | EBR                | fast/small         |
+| XiP from SPI Flash    | none               | small only         |
 
 Placing all code in EBR is not an option as the total memory is less than 16K and we need more than 16K to start Dhrystone. So we must provide either a bootloader or execute in place from external SPI flash.
  
