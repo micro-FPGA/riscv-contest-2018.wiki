@@ -22,7 +22,7 @@ Timer Driver should be enabled in
 ```
 
 ### Interrupt
-PLIC driver can be disabled in
+PLIC Driver can be disabled in
 
 ```
 -> Device Drivers -> Interrupt Controller
