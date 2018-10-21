@@ -29,5 +29,8 @@ PLIC Driver can be disabled in
 [ ] Platform Level Interrupt Controller (PLIC)
 ```
 
-### Console
+### Console/Serial
+This is not clear form the official rules, being able to boot does not necessarily mean it must provide the console output on UART so it may be acceptable to use RAM console and disable all serial drivers. In such case you still can provide the console output in verilator where you can convert the RAM console ST instructions to stdout.
 
+### GPIO
+Not needed by the rules, could be implemented to deliver LED Blinky Zephyr application as the pre-loaded FPGA demo.
