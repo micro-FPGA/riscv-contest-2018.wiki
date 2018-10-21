@@ -69,5 +69,6 @@ Both bitbang UART and SPI bootloader would fit into single EBR (but using only o
 
 
 ## Interrupts
+To fully pass the RISCV compliance and Zephyr requirements external interrupts and full PLIC are not required. It is sufficient if machine timer interrupt is enabled, this required two 64bit memory mapped registers to be present to arm the machine timer.
 
 
