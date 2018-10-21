@@ -47,6 +47,7 @@ Bootloader issue
 
 ## SoC boot on Lattice
 Options for Application boot:
+
 | Type                  | Bootstrap location |
 | ----------------------| -------------------|
 | UART bootloader       | EBR                |  
@@ -55,5 +56,5 @@ Options for Application boot:
 
 Placing all code in EBR is not an option as the total memory is less than 16K and we need more than 16K to start Dhrystone. So we must provide either a bootloader or execute in place from external SPI flash.
  
-
+Both bitbang UART and SPI bootloader would fit into single EBR but using only one EBR would require 2 clock cycles to fetch memory.
 
