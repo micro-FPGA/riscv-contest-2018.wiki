@@ -1,12 +1,15 @@
 *Some notes for the category smallest design*
 
+Scoring
+tbd :)
+
 # Lattice UP5K
-Minimal FPGA RAM use would be 1 EBR and 1 SPRAM or only 1 SPRAM when booting from XiP SPI Flash
+Minimal FPGA RAM use would be 1 EBR and 1 SPRAM (only 1 SPRAM is possible but not so meaningful)
 
 
 
 # Microsemi
-Absolute minimal FPGA RAM use would be 2 uSRAM 
+Minimal FPGA RAM use would be 2 uSRAM (zero fabric RAM use is possible but not so meaningful)
 
 eNVM and eSRAM would not count as FPGA RAM resources as they are not part of FPGA logic at least in SmartFusion2 where they are directly excluded from FPGA fabric resources. For IGLOO2 those resources are however counted as FPGA (or generic) resources.
 
