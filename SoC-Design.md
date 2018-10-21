@@ -2,14 +2,19 @@ Official rules to not say anything at all about the SoC design or required infra
 
 Complete list of minimal SoC requirements per rules
 
-| Resource | Requirement      |
-|----------| -----------------|
-| User IO  | LED     * note 1 |
-| Memory   | 32KByte * note 2 |
+| Resource       | Requirement      |
+|----------------| -----------------|
+| User IO        | LED     * note 1 |
+| Code memory    | >16K    # note 2 |
+| Data memory    | tbd              |
+| Total Memory   | 32KByte * note 3 |
+
 
 Note 1: On Microsemi we could even forget the LED and say that SmartDebug should be used to monitor the SoC output, this would be valid by the rules. 
 
-Note 2: Minimum memory footprint is 32KByte when using power of 2, the size could be tuned lower to 28K or 24K
+Note 2: Dhrystone compiled with -march=rv32i -mabi=ilp seems to produce over 16K, RV32IM may go just below 16K
+
+Note 3: Minimum memory footprint is 32KByte when using power of 2, the size could be tuned lower to about 28K 
 
 ## User IO 
 
@@ -27,3 +32,12 @@ You could connect upper bit of program counter to LED and let the address decode
 We must provide enough memory to boot Dhrystone, Philosophers and Synchronization applications. We are a bit constrained by the rules in the regard of Dhrystone compiler and library optimization, but for Zephyr we can take all measures we want to decrease the memory requirement. From the compiler results so far it does not seem possible that those applications compile into total memory footprint under 16K Byte. The actual minimum code+data is less than 32K in all cases. This amount of memory must be accessible to the CPU.
 
 We could make a case saying that the SoC runs on FPGA only Zephyr Blinky as required by the rules, and boots other tests and applications in verilator only with increased memory footprint as Philosophers boot is required on the SoftCPU only by the rules and not directly on the target FPGA board. But this is really narrow path better not be taken, so we should better have the same amount of memory in the FPGA implementation and verilator.
+
+## SoC boot Microsemi
+
+
+## SoC boot on Lattice
+
+ 
+
+
