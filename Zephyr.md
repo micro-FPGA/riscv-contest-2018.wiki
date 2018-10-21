@@ -10,7 +10,7 @@ Notes:
 4. PLIC support is not required can be disabled, then machine timer interrupt would be used
 
 ## Implementation
-All required applications run easily within 32K shared CODE/DATA memory. SoC requirements for Zephyr are explained in SoC design wiki page
+All required applications run easily within 32K shared CODE/DATA memory. SoC requirements for Zephyr are explained in SoC Design wiki page
 
 ## Drivers
 
