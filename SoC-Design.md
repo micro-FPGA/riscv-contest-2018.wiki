@@ -4,7 +4,7 @@ Complete list of minimal SoC requirements per rules
 
 | Resource       | Requirement      | 
 |----------------| -----------------|
-| User IO        | LED     * note 1 |
+| User IO        | 1 LED   * note 1 |
 | Code memory    | >16K    # note 2 |
 | Data memory    | tbd              |
 | Total Memory   | 32KByte * note 3 |
