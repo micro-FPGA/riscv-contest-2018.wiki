@@ -17,7 +17,7 @@ From minimum requirements a complete design with "some" Zephyr application must 
 
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusBreakoutBoard
 
-that board has no console so only user IO is a LED.
+that board has no console so only user IO is a LED, this would be all that is needed.
 
 So if we take the rules very strictly then the minimum requirement for user IO is single LED. We can always emulate UART console by sending Morse code to the LED. This would be acceptable by the rules. We can also blink the RV32I compliance test signatures using Morse code, this would be acceptable as well.
 
