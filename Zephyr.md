@@ -15,8 +15,19 @@ All required applications run easily within 32K shared CODE/DATA memory. SoC req
 ## Drivers
 
 ### Timer
+Timer Driver should be enabled in
+```
+-> Device Drivers -> RISCV Machine Timer
+[*] RISCV Machine Timer
+```
 
 ### Interrupt
+PLIC driver can be disabled in
+
+```
+-> Device Drivers -> Interrupt Controller
+[ ] Platform Level Interrupt Controller (PLIC)
+```
 
 ### Console
 
