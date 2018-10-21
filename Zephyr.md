@@ -12,3 +12,5 @@ Notes:
 Implementation
 ==============
 All required application run easily within 32K shared CODE/DATA memory.
+
+SoC requirements for Zephyr are explained detailed in SoC design wiki page
