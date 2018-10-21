@@ -17,7 +17,7 @@ All required applications run easily within 32K shared CODE/DATA memory. SoC req
 ### Timer
 Timer Driver should be enabled in
 ```
--> Device Drivers -> RISCV Machine Timer
+-> Device Drivers -> Timer Drivers
 [*] RISCV Machine Timer
 ```
 
