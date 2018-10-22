@@ -19,6 +19,8 @@ Note: no UART on this board you are limited to LED as user IO, there is also no 
 ### iCE40 Ultra Plus MDP
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusMobileDevPlatform
 
+This is the best board for the contest as it includes both UART and user clock circuitry. 
+
 ### DuinoBoard V1
 https://github.com/gtjennings1/UPDuino_v1_0
 
