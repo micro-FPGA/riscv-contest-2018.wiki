@@ -3,13 +3,15 @@
 
 ## Lattice Boards
 
-| Board         | UART | LED | Clock | Flash Size | Flash Type |
-|---------------|------|-----|-------|------------|------------|
-| iCE40P BB     | NO*  | RGB | 12MHz | 4 MByte    | N25Q032A   |    
-| ice40P MDP    | Yes  | RGB | 27MHz | 1 MByte    | M25P80     | 
-| UPDuino V1    | NO   | RGB | NONE  | 4 MByte    | N25Q032    |
-| UPDuino V2    | NO   | RGB | NONE  | 4 MByte    | W25Q32     |
-| iCEVision     | NO   | RGB | 24MHz | 1 MByte    | M25P080    |
+| Board         | UART | LED | Clock | Flash Size | Flash Type | Programming    |
+|---------------|------|-----|-------|------------|------------|----------------|
+| iCE40P BB     | NO*  | RGB | 12MHz | 4 MByte    | N25Q032A   | FT2232H        |
+| ice40P MDP    | Yes  | RGB | 27MHz | 1 MByte    | M25P80     | FT2232H        |
+| UPDuino V1    | NO   | RGB | NONE  | 4 MByte    | N25Q032    | External       |
+| UPDuino V2    | NO   | RGB | NONE  | 4 MByte    | W25Q32     | FT232H         |
+| iCEVision     | NO   | RGB | 24MHz | 1 MByte    | M25P080    | USB Bootloader |
+
+List of target boards from contest rules
 
 ### iCE40 Ultra Plus Breakout Board
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusBreakoutBoard
