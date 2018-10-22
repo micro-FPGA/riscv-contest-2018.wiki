@@ -3,7 +3,7 @@
 Libero, iCEcube2 and Radiant require a license, free license is available. It is usually easier to install the node locked license.
 
 ### Libero
-This is the only FPGA tool for Microsemi targets, free silver license can used
+This is the only FPGA tool for Microsemi targets, free silver license can be used
 
 [ Libero download link](https://www.microsemi.com/product-directory/design-resources/1750-libero-soc)
 
@@ -16,7 +16,7 @@ This is the only FPGA tool for Microsemi targets, free silver license can used
 [Download/License link](http://www.latticesemi.com/Products/DesignSoftwareAndIP/FPGAandLDS/Radiant)
 
 ### iceStorm 
-
+Open source FPGA toolchain supports iCE40
 
 ## Simulation Tools
 
