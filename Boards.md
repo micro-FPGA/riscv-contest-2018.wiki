@@ -9,7 +9,7 @@
 | ice40P MDP    | Yes  | Yes | 27MHz | 1 MByte    | M25P80     | 
 | UPDuino V1    | NO   | RGB | NONE  | 4 MByte    | N25Q032    |
 | UPDuino V2    | NO   | RGB | NONE  | 4 MByte    | W25Q32     |
-| iCEVision     |      |     |       |            |            |
+| iCEVision     |      | Yes |       | 1 MByte    |            |
 
 ### iCE40 Ultra Plus Breakout Board
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusBreakoutBoard
@@ -37,4 +37,5 @@ Note: no UART on this board you are limited to LED as user IO, there is also no 
 ### iceVision
 http://www.dpcontrol.com/wp/?page_id=1223
 
-Documentation for this board? Can not be found..
+https://gitlab.dpcontrol.com/icevision/iCEVision_r1_AD17
+
