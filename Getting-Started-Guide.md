@@ -12,4 +12,21 @@ Step 1: Installation
 * Git: https://github.com/riscv/riscv-compliance
 * Git: https://github.com/zephyrproject-rtos/zephyr/tree/zephyr-v1.13.0
 
+Step 2: Testing verilator
+* Git: https://github.com/cliffordwolf/picorv32
+* Goto \scripts\csmith folder
+* run verilator there
+* Start MSVC, create project, add verilated files
+* Fix the incremental linking issue
+* Compile to EXE, this is the simulator now!
+* put a file named "test.hex" in VERILOG hex format in the same folder as the EXE file
+* Run the EXE to simulate the picorv32
+This verifies that your setup is working and can be used for the "verilator" requirements.
+
+GCC can convert elf files to required format, there is no need for special conversion tools.
+
+
+
+
+
 
