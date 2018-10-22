@@ -63,6 +63,7 @@ Step 5: Zephyr
 * setup some env variables
 * type **cmake -Gninja**
 * type **ninja menuconfig**
+* select your soc, uart driver, disable PLIC and some more stuff
 * type **ninja**
 * get the binary from \build\zephyr
 
