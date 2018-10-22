@@ -1,7 +1,7 @@
 Requirements: 
 1. must use 1.13 version without modification to the OS Core
 2. must be able to boot Philosophers and Synchronization
-3. must a run "the provided" zephyr application
+3. must a run "the provided" zephyr application on target FPGA 
 
 Notes: 
 1. It is not so clear what is considered OS Core
