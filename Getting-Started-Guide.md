@@ -40,6 +40,7 @@ Step 3: Compiling the RV32I Compliance files
 * do something with them
 * goto \riscv-compliance\riscv-test-suite\rv32i
 * type **make** or start your COMPILE.BAT
+
 You should get now 55 binaries for the compliance test!
 
 Step 4: Compiling Drhystone
