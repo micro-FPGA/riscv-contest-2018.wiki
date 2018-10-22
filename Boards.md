@@ -20,7 +20,7 @@ List of target boards from contest rules
 ### iCE40 Ultra Plus Breakout Board
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusBreakoutBoard
 
-Note: FTDI UART pins are shared with the SPI Programming interface und FPGA boot control pins, so while it may be possible to use USB UART on this board, it may requires special host application to assure that iCE is not held in reset.
+Note: FTDI UART pins are shared with the SPI Programming interface und FPGA boot control pins, so while it may be possible to use USB UART on this board, it may require special host application to assure that iCE is not held in reset.
 
 ### iCE40 Ultra Plus MDP
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusMobileDevPlatform
@@ -40,7 +40,7 @@ Note: no UART on this board you are limited to LED as user IO, there is also no 
 ### DuinoBoard V2
 https://github.com/gtjennings1/UPDuino_v2_0
 
-Note: FTDI UART pins are shared with the SPI Programming interface und FPGA boot control pins, so while it may be possible to use USB UART on this board, it may requires special host application to assure that iCE is not held in reset.
+Note: FTDI UART pins are shared with the SPI Programming interface und FPGA boot control pins, so while it may be possible to use USB UART on this board, it may require special host application to assure that iCE is not held in reset.
 
 There is also no user Clock so you must run from internal oscillator or provide known clock externally
 
