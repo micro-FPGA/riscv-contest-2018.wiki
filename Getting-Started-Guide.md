@@ -21,9 +21,10 @@ Step 2: Testing verilator
 * Compile to EXE, this is the simulator now!
 * put a file named "test.hex" in VERILOG hex format in the same folder as the EXE file
 * Run the EXE to simulate the picorv32
-This verifies that your setup is working and can be used for the "verilator" requirements.
 
-GCC can convert elf files to required format, there is no need for special conversion tools.
+this verifies that your setup is working and can be used for the "verilator" requirements.
+
+note: GCC can convert elf files to required format, there is no need for special conversion tools.
 
 Step 3: Compiling the RV32I Compliance files
 * goto \riscv-compliance\riscv-test-suite\rv32i
