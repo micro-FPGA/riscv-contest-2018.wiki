@@ -20,7 +20,7 @@ This is the only FPGA tool for Microsemi targets, free silver license can be use
 [Download/License link](http://www.latticesemi.com/Products/DesignSoftwareAndIP/FPGAandLDS/Radiant)
 
 ### iceStorm 
-Open source FPGA toolchain supports iCE40
+Open source FPGA toolchain supports iCE40, no license needed. Setup maybe complicated as it most likely requires the toolchain to be fully recompiled from sources.
 
 ## Simulation Tools
 
