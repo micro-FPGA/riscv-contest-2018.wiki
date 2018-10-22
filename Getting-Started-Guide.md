@@ -1,6 +1,6 @@
 This guide is for Windows (it should be simpler on Linux), it is do it all from scratch type of tutorial.
 
-Install:
+Step 1: Installation
 * Download/Install Libero
 * Get Silver License select node locked
 * Download/Install Radiant
