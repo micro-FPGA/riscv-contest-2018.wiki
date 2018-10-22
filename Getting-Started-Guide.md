@@ -25,8 +25,21 @@ This verifies that your setup is working and can be used for the "verilator" req
 
 GCC can convert elf files to required format, there is no need for special conversion tools.
 
-
-
+Step 3:
+* goto \riscv-compliance\riscv-test-suite\rv32i
+* make sure you have **make** working OR setup simple COMPILE.BAT 
+* goto \riscv-compliance\riscv-test-env
+* create a new folder
+* copy from "p" folder all files
+* fix linker script
+* fix riscv_test.h
+* goto \riscv-compliance\riscv-target
+* create new folder
+* copy some files to here
+* do something with them
+* goto \riscv-compliance\riscv-test-suite\rv32i
+* type **make** or start your COMPILE.BAT
+You should get now 55 binaries for the compliance test!
 
 
 
