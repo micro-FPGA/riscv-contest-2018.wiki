@@ -9,7 +9,7 @@
 | ice40P MDP    | Yes  | Yes | 27MHz | 1 MByte    | M25P80     | 
 | UPDuino V1    | NO   | RGB | NONE  | 4 MByte    | N25Q032    |
 | UPDuino V2    | NO   | RGB | NONE  | 4 MByte    | W25Q32     |
-| iCEVision     |      | Yes |       | 1 MByte    | M25P080    |
+| iCEVision     | NO   | Yes | 24MHz | 1 MByte    | M25P080    |
 
 ### iCE40 Ultra Plus Breakout Board
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusBreakoutBoard
@@ -35,8 +35,12 @@ https://github.com/gtjennings1/UPDuino_v2_0
 Note: no UART on this board you are limited to LED as user IO, there is also no user Clock so you must run from internal oscillator or provide known clock externally
 
 ### iceVision
+This board does not include FTDI based USB Programming circuitry, on-board flash programming is provided by the bootloader in the FPGA multiboot bitstream first image. This bootloader implements soft IP Based USB function. When running FPGA application USB function will not be available.
+
 http://www.dpcontrol.com/wp/?page_id=1223
 
 https://gitlab.dpcontrol.com/icevision/iCEVision_r1_AD17
+
+Note: no UART on this board you are limited to LED as user IO.
 
 Note: this board has extra serial RAM
