@@ -5,6 +5,7 @@ Step 1: Installation
 * Get Silver License select node locked
 * Download/Install Radiant
 * Request free License select node locked
+* Download [riscv-none-embedded](https://gnu-mcu-eclipse.github.io/toolchain/riscv/) 
 * Download the [very old windows binary version of verilator](https://www.veripool.org/boards/1/topics/945-Verilator-Verilator-binaries-for-windows)
 * Download/install MSVC 2003 express (to compile verilated files)
 * Git: https://github.com/riscv/riscv-tests
