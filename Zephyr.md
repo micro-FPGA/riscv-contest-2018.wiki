@@ -37,7 +37,7 @@ An example very simple UART driver is here
 
 https://github.com/micro-FPGA/zephyr/blob/v1.13-branch/drivers/serial/uart_ev.c
 
-This driver would also be compatible with verilog, it basically writes the char for UART transmit to some memory mapped location.
+This driver would also be compatible with verilator, it basically writes the char for UART transmit to some memory mapped location (defined in soc.h at the moment).
 
 ### GPIO
 Not needed by the rules, could be implemented to deliver LED Blinky Zephyr application as the pre-loaded FPGA demo.
