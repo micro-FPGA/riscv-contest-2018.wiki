@@ -1,7 +1,7 @@
 ## Future Creative Boards
-The boards are basically the same except the FPGA being SmartFusion2 vs IGLOO2.
+The two boards are basically the same except the FPGA being SmartFusion2 vs IGLOO2.
 
-As system clock 50MHz is provided, UART for console is also available, flash programming is done from Libero. 
+A 50MHz  system clock 50MHz is provided, UART for console is also available, FPGA (FPGA internal flash) programming is done from Libero. 
 
 There are no tools or utilities provided to program the SPI Flash, if you need that to be used own tools and utilities must be developed and provided.
 
