@@ -5,7 +5,7 @@
 
 | Board         | UART | LED | Clock | Flash Size | Flash Type |
 |---------------|------|-----|-------|------------|------------|
-| iCE40P BB     | NO*  | Yes | 12MHz | 4 MByte    | N25Q032A   |    
+| iCE40P BB     | NO*  | RGB | 12MHz | 4 MByte    | N25Q032A   |    
 | ice40P MDP    | Yes  | RGB | 27MHz | 1 MByte    | M25P80     | 
 | UPDuino V1    | NO   | RGB | NONE  | 4 MByte    | N25Q032    |
 | UPDuino V2    | NO   | RGB | NONE  | 4 MByte    | W25Q32     |
