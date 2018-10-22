@@ -49,7 +49,7 @@ TODO
 
 Step 5: Zephyr
 * goto \zephyr\drivers\serial
-* copy/create Kconig.yourcpu and uart_yourcpu.c files
+* copy/create Kconfig.yourcpu and uart_yourcpu.c files
 * do something with them
 * add your driver to CMakeLists.txt and Kconfig
 * goto \zephyr\arch\riscv32\soc\riscv-privilege
@@ -64,6 +64,7 @@ Step 5: Zephyr
 * type **cmake -Gninja**
 * type **ninja menuconfig**
 * type **ninja**
+* get the binary from \build\zephyr
 
 You may have to twiddle a little to get the ninja working
 
