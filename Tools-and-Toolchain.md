@@ -1,6 +1,10 @@
 ## FPGA Tools
 
-Libero, iCEcube2 and Radiant require a license, free license is available. It is usually easier to install the node locked license.
+Libero, iCEcube2 and Radiant require a license, free license is available. 
+
+It is usually much easier to install the node locked license. 
+
+
 
 ### Libero
 This is the only FPGA tool for Microsemi targets, free silver license can be used
