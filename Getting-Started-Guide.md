@@ -1,0 +1,14 @@
+This guide is for Windows (it should be simpler on Linux), it is do it all from scratch type of tutorial.
+
+Install:
+* Download/Install Libero
+* Get Silver License select node locked
+* Download/Install Radiant
+* Request free License select node locked
+* Download the very old windows binary version of verilator 
+* Download/install MSVC 2003 express (to compile verilated files)
+* Git: https://github.com/riscv/riscv-tests
+* Git: https://github.com/riscv/riscv-compliance
+* Git: https://github.com/zephyrproject-rtos/zephyr/tree/zephyr-v1.13.0
+
+
