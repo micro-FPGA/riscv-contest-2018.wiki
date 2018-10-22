@@ -22,8 +22,15 @@ http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusMo
 ### DuinoBoard V1
 https://github.com/gtjennings1/UPDuino_v1_0
 
+This board does not include USB Programmer so you need your FTDI based Cable or use RPi to program this board.
+
+Note: no UART on this board you are limited to LED as user IO, there is also no user Clock so you must run from internal oscillator or provide known clock externally
+
+
 ### DuinoBoard V2
 https://github.com/gtjennings1/UPDuino_v2_0
+
+Note: no UART on this board you are limited to LED as user IO, there is also no user Clock so you must run from internal oscillator or provide known clock externally
 
 ### iceVision
 Documentation for this board? Can not be found..
