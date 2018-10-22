@@ -44,6 +44,7 @@ Step 3: Compiling the RV32I Compliance files
 You should get now 55 binaries for the compliance test!
 
 Step 4: Compiling Drhystone
+
 TODO
 
 Step 5: Zephyr
