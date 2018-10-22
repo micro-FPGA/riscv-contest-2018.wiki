@@ -47,7 +47,27 @@ Step 4: Compiling Drhystone
 TODO
 
 Step 5: Zephyr
-TODO
+* goto \zephyr\drivers\serial
+* copy/create Kconig.yourcpu and uart_yourcpu.c files
+* do something with them
+* add your driver to CMakeLists.txt and Kconfig
+* goto \zephyr\arch\riscv32\soc\riscv-privilege
+* create yoursoc folder 
+* copy some files there
+* do something with them
+* goto \zephyr\boards\riscv32
+* create yourboard folder copy some file there
+* do something with them
+* goto samples\hello_world
+* setup some env variables
+* type **cmake -Gninja**
+* type **ninja menuconfig**
+* type **ninja**
+
+You may have to twiddle a little to get the ninja working
+
+
+
 
 
 
