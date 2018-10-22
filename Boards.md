@@ -3,13 +3,13 @@
 
 ## Lattice Boards
 
-| Board         | UART | LED | SPI Flash |
-|---------------|------|-----|-----------|
-| iCE40P BB     | NO   | Yes |           |  
-| ice40P MDP    | Yes  | Yes |           |
-| UPDuino V1    |      | Yes |           |
-| UPDuino V2    |      | Yes |           |
-| iCEVision     |      | Yes |           |
+| Board         | UART | LED | Flash Size | Flash Type |
+|---------------|------|-----|------------| -----------|
+| iCE40P BB     | NO   | Yes | 1 MByte    | M25P80     |    
+| ice40P MDP    | Yes  | Yes |            |            | 
+| UPDuino V1    |      | Yes |            |            |
+| UPDuino V2    |      | Yes |            |            |
+| iCEVision     |      | Yes |            |            |
 
 ### iCE40 Ultra Plus Breakout Board
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusBreakoutBoard
