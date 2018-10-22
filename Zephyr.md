@@ -33,5 +33,11 @@ PLIC Driver can be disabled in
 ### Console/Serial
 This is not clear form the official rules, being able to boot does not necessarily mean it must provide the console output on UART so it may be acceptable to use RAM console and disable all serial drivers. In such case you still can provide the console output in verilator where you can convert the RAM console STORE instructions to stdout print. Also for Microsemi you may be able to "look" RAM console output in SmartDebug.
 
+An example very simple UART driver is here
+
+https://github.com/micro-FPGA/zephyr/blob/v1.13-branch/drivers/serial/uart_ev.c
+
+This driver would also be compatible with verilog, it basically writes the char for UART transmit to some memory mapped location.
+
 ### GPIO
 Not needed by the rules, could be implemented to deliver LED Blinky Zephyr application as the pre-loaded FPGA demo.
