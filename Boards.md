@@ -14,11 +14,12 @@
 ### iCE40 Ultra Plus Breakout Board
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusBreakoutBoard
 
-Note: no uart on this board you are limited to LED as user IO
+Note: no UART on this board you are limited to LED as user IO
 
 ### iCE40 Ultra Plus MDP
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusMobileDevPlatform
 
-### uinoBoard V1/V2
+### DuinoBoard V1/V2
 
 ### iceVision
+Documentation for this board? Can not be found..
