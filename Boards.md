@@ -14,7 +14,7 @@
 ### iCE40 Ultra Plus Breakout Board
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusBreakoutBoard
 
-Note: no UART on this board you are limited to LED as user IO, there is also no user Clock so you must run from internal oscillator or provide known clock externally
+Note: no UART on this board you are limited to LED as user IO
 
 ### iCE40 Ultra Plus MDP
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusMobileDevPlatform
