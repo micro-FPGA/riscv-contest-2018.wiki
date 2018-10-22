@@ -7,8 +7,8 @@
 |---------------|------|-----|-------|------------|------------|
 | iCE40P BB     | NO   | Yes | NONE  | 4 MByte    | N25Q032A   |    
 | ice40P MDP    | Yes  | Yes | 27MHz | 1 MByte    | M25P80     | 
-| UPDuino V1    | NO   | RGB |       |            |            |
-| UPDuino V2    | NO   | RGB | NONE  | 4MByte     | W25Q32     |
+| UPDuino V1    | NO   | RGB | NONE  | 4 MByte    | N25Q032    |
+| UPDuino V2    | NO   | RGB | NONE  | 4 MByte    | W25Q32     |
 | iCEVision     |      |     |       |            |            |
 
 ### iCE40 Ultra Plus Breakout Board
