@@ -162,7 +162,7 @@ You should provide simulation models of the FPGA primitives you use, this would 
 
 
 
-## Step 99: Preparing the files to deliver as contest entry.
+## Step 99: Preparing the files to deliver as contest entry
 
 TODO
 
