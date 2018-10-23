@@ -15,6 +15,7 @@ Additional files used by Dhrystone
 1. util.h - pulled in from dhrystone_main.c
 2. sysutils.c
 3. linker script
+4. crt.S
 
 ## Changes needed to sources
 To get correct Dhrystone printout it is needed to redefine HZ, otherwise the printout would be meaningless. This can be done in util.h so the main 3 source files would remain untouched.
@@ -39,6 +40,6 @@ static uintptr_t syscall(uintptr_t which, uint64_t arg0, uint64_t arg1, uint64_t
 ```
 This is only change required. It is of course also possible to implement QEMU compatible tohost handling and leave this file unchanged as well. But the judges will not disqualify your entry if you re-implement the QEMU syscall for the SoftCPU running on iCE40 Plus.
 
-
+crt.S delivered that is included within riscv github has STKSHIFT defined as 17, this would generate too large stack area, you can just reduce it, or then supply own crt.S file.
 
 
