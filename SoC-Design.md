@@ -88,8 +88,8 @@ Addresses to those registers should be defined in soc.h for your cpu, for engine
 
 ```c
 /* Timer configuration */
-#define RISCV_MTIME_BASE             0x7B00
-#define RISCV_MTIMECMP_BASE          0x7C00
+#define RISCV_MTIME_BASE             0xE000
+#define RISCV_MTIMECMP_BASE          0xD000
 ```
 Zephyr core will not access any other memory mapped registers than those two.
 
