@@ -1,5 +1,5 @@
-## Future Creative Boards
-The two boards are basically the same except the FPGA being SmartFusion2 vs IGLOO2.
+## Microsemi Boards
+These two boards are basically the same except the FPGA being SmartFusion2 vs IGLOO2.
 * [IGLOO2 Creative Development Board](https://www.microsemi.com/existing-parts/parts/143948)
 * [SmartFusion2 Creative Development Board](https://www.microsemi.com/existing-parts/parts/144031)
 
