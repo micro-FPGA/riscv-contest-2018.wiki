@@ -28,6 +28,20 @@ note: GCC can convert elf files to required format, there is no need for special
 
 Next steps setup your compile environment to build all binary RISCV applications that are needed by the rules.
 
+## Step 3: Setting up RISCV simulator
+
+You may skip this, but it really helps you if you have ISS (instruction set simulator) when you write and the RISCV application code you need for this contest.
+
+It seems that the only free simulator that provides downloadable windows binaries without registration is
+
+https://renode.io/
+
+Renode is amazing piece of software, it really is, but it may be easier to use some other ISS or write your own.
+
+Probably the best option would be (free after registration)
+http://www.ovpworld.org/dlp/
+
+
 ## Step 3: Compiling the RV32I Compliance files
 * goto \riscv-compliance\riscv-test-suite\rv32i
 * make sure you have **make** working OR setup simple COMPILE.BAT 
