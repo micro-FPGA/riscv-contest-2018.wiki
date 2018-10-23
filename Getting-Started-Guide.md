@@ -158,7 +158,8 @@ You should provide simulation models of the FPGA primitives you use, this would 
 * PLL
 * eNVM and eSRAM for Microsemi if you use them
 * any other instantiated hard IP blocks
-
+* external SPI Flash if you use it
+* receive only UART if you use bitbang GPIO based UART in your SoC
 
 
 
