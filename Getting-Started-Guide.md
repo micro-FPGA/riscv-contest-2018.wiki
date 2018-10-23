@@ -160,6 +160,7 @@ You should provide following simulation models for:
 * external SPI Flash if you use it
 * receive only UART if you use bitbang GPIO based UART in your SoC
 
+If you use Cortex-M3 assisted boot option then it should be acceptable to wire the HPS FIC ports to constant in the testbench and just preload the Microsemi fabric rams with verilog readmem.
 
 ## Step 99: Preparing the files to deliver as contest entry
 
