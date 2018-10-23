@@ -22,3 +22,8 @@ Q: Microsemi Fabric memories are not initialized, would LUTROM based bootrom cou
 
 A: Yes. You should count that the logic utilization report from Libero is taken "AS IS" and the bootrom LE's will not be excluded.
 
+Q: Is obfuscated verilog accepted?
+
+A: No, as in that case it would not be possible to verify that the sources comply to the licensing terms.
+
+
