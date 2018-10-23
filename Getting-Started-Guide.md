@@ -126,8 +126,9 @@ For absolute clean compliance test signature check should be used on target boar
 
 You may optionally implement compliance testing using the IO_ASSERT macros, to indicate the pass fail status on LED and/or UART console. This should also be acceptable (but riscv compliance testing github documentation does not describe this method as valid one at the moment). 
 
+## Step x: Dhrystone SCORE Result
 
-
+Dhrystone binaries should be compiled after you have determined the maximum operating clock speed of your SoftCPU on both platforms. This should be used as HZ value during compilation of Dhrystone code.
 
 
 
