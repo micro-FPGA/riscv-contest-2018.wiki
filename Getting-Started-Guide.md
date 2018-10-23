@@ -38,9 +38,9 @@ It seems that the only free simulator that provides downloadable windows binarie
 
 https://renode.io/
 
-Renode is amazing piece of software, it really is, but it may be easier to use some other ISS or write your own.
+Renode is amazing piece of software, it really is, but it may be easier to use some other ISS or write your own. Saying again - renode is amazing, I was amazed.
 
-Probably the best option would be (free after registration on the FORUM pending admin approval, you need to use corporate e-mail, google is banned, and use WIKI formatted user-name, takes more than 24 hours to get approved..)
+Probably the best option would be (free after registration on the FORUM pending admin approval, you need to use corporate e-mail, google is banned, need to use WIKI style formatted user-name, takes more than 24 hours to get approved..)
 
 http://www.ovpworld.org/dlp/
 
