@@ -38,7 +38,7 @@ https://renode.io/
 
 Renode is amazing piece of software, it really is, but it may be easier to use some other ISS or write your own.
 
-Probably the best option would be (free after registration, you need corporate e-mail, google is banned!)
+Probably the best option would be (free after registration on the FORUM pending admin approval, you need to use corporate e-mail, google is banned, and use WIKI formatted user-name..)
 
 http://www.ovpworld.org/dlp/
 
