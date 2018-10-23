@@ -120,10 +120,11 @@ Verilog testbench for your SoC should be modified to "pull out" the signatures f
 
 Test cases compiled for engine-V prepend 16 bytes of 0xBB and append 16 bytes of 0xEE to the signatures in RAM. This makes it simple to find the location of the signatures (this is different for each test case!). Other methods can be used as well.
 
-
 ### Compliance test on target board
 
+For absolute clean compliance test signature check should be used on target board as well, this involves reading out the data RAM after tests by some means. This can be done by piece of assembly code compiled into the test binaries to dump the signatures to UART. 
 
+You may optionally implement compliance testing using the IO_ASSERT macros, to indicate the pass fail status on LED and/or UART console. This should also be acceptable (but riscv compliance testing github documentation does not describe this method as valid one at the moment). 
 
 
 
