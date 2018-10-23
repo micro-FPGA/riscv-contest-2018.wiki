@@ -49,7 +49,7 @@ You should get now 55 binaries for the compliance test!
 
 TODO
 
-Step 5: Compiling Zephyr
+## Step 5: Compiling Zephyr
 * goto \zephyr\drivers\serial
 * copy/create Kconfig.yourcpu and uart_yourcpu.c files
 * do something with them
