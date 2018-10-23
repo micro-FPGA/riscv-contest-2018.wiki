@@ -35,7 +35,7 @@ Next steps setup your compile environment to build all binary RISCV applications
 You may skip this, but it really helps you if you have ISS (instruction set simulator) when you write and test the RISCV application code you need for this contest.
 
 ### renode
-It seems that the only free simulator that provides downloadable windows binaries without registration is
+It seems that renode is only free simulator that provides downloadable windows binaries without registration
 
 https://renode.io/
 
@@ -49,7 +49,7 @@ http://www.ovpworld.org/dlp/
 
 
 ### engine-V-simulator
-Play around with engine-V-simulator, open source github under Apache 2.0
+You can play around with engine-V-simulator, open source, github, License Apache 2.0
 https://github.com/micro-FPGA/engine-V-simulator/
 
 Full source is included, should be fairly easy to recompile with [Delphi Community Edition](https://www.embarcadero.com/products/delphi/starter/free-download)
