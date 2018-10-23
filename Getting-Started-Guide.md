@@ -172,9 +172,13 @@ Output from SoC UART should however appear as verilator printout.
 
 TODO
 
-## Step 99: Preparing the files to deliver as contest entry
+## Step 98: Preparing the files to deliver as contest entry
 
-TODO
+## Step 99: Sending email
+
+Email to softcpu-contest@riscv.org should be sent no later than 11:59 PST on Nov. 26, 2018.
+
+This email should only contain links to github repositories, so you should not attach any files to that email, all has to be pushed to github at the time you send the email. It is expected that repositories you list will be fetched and used by the judges. 
 
 
 
