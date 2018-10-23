@@ -84,7 +84,7 @@ To fully pass RISCV compliance and Zephyr requirements external interrupts and f
 
 Addresses to those registers should be defined in soc.h for your cpu, for engine-V as example it would in zephyr tree
 
-\riscv-contest\zephyr\1.13\zephyr\arch\riscv32\soc\riscv-privilege\ev\soc.h
+https://github.com/micro-FPGA/zephyr/blob/v1.13-branch/arch/riscv32/soc/riscv-privilege/ev/soc.h
 
 ```c
 /* Timer configuration */
