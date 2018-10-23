@@ -91,6 +91,8 @@ For the fastest category you need to optimize the Dhrystone to take out the maxi
 
 You may have to twiddle a little to get the ninja working
 
+Details here: https://github.com/micro-FPGA/riscv-contest-2018/wiki/Dhrystone
+
 ## Step 6: Compiling Bootloader(s)
 
 Skip this step if you plan to use bootable XiP (linear SPI Flash IP needed) for both Microsemi and Lattice.
