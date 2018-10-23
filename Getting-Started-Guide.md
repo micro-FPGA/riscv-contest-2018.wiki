@@ -151,7 +151,7 @@ If it is clear from the provided code that verilator model is cycle accurate to 
 
 ## Step 14: Final verilator testbench
 
-You should provide following simulation models:
+You should provide following simulation models for:
 * instantiated Math Blocks
 * instantiated RAM Blocks
 * PLL
@@ -159,7 +159,6 @@ You should provide following simulation models:
 * any other instantiated hard IP blocks
 * external SPI Flash if you use it
 * receive only UART if you use bitbang GPIO based UART in your SoC
-
 
 
 ## Step 99: Preparing the files to deliver as contest entry
