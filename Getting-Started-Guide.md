@@ -40,7 +40,7 @@ https://renode.io/
 
 Renode is amazing piece of software, it really is, but it may be easier to use some other ISS or write your own.
 
-Probably the best option would be (free after registration on the FORUM pending admin approval, you need to use corporate e-mail, google is banned, and use WIKI formatted user-name..)
+Probably the best option would be (free after registration on the FORUM pending admin approval, you need to use corporate e-mail, google is banned, and use WIKI formatted user-name, takes more than 24 hours to get approved..)
 
 http://www.ovpworld.org/dlp/
 
@@ -48,7 +48,7 @@ Play around with engine-V-simulator
 
 https://github.com/micro-FPGA/engine-V-simulator/
 
-Full source is included, should be fairly easy to recompile with [Delhi Community Edition](https://www.embarcadero.com/products/delphi/starter/free-download)
+Full source is included, should be fairly easy to recompile with [Delphi Community Edition](https://www.embarcadero.com/products/delphi/starter/free-download)
 
 ## Step 4: Compiling the RV32I Compliance files
 * goto \riscv-compliance\riscv-test-suite\rv32i
