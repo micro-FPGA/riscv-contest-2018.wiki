@@ -44,6 +44,12 @@ Probably the best option would be (free after registration on the FORUM pending 
 
 http://www.ovpworld.org/dlp/
 
+Play around with engine-V-simulator
+
+https://github.com/micro-FPGA/engine-V-simulator/
+
+Full source is included, should be fairly easy to recompile with [Delhi Community Edition](https://www.embarcadero.com/products/delphi/starter/free-download)
+
 ## Step 4: Compiling the RV32I Compliance files
 * goto \riscv-compliance\riscv-test-suite\rv32i
 * make sure you have **make** working OR setup simple COMPILE.BAT 
