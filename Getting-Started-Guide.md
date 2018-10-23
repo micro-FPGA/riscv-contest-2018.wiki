@@ -126,6 +126,7 @@ Described in privileged specification, 64 bit memory mapped time register and co
 
 ## Step 11: Optimization (speed or size)
 
+This is where the majority of your work is.
 
 ## Step 12: Prove of RV32I Compliance
 
