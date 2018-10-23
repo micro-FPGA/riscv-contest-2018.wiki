@@ -101,11 +101,11 @@ Step 9: Creating the SoC Peripherals
 
 Peripherals are not needed as long as you only work with verilator, they can be implemented in simulation only verilog in the testbench files. For the SoC to work on the real boards you need:
 
-UART
+### UART
 
 Transmit only UART if you plan to use XiP from SPI or eNVM otherwise you need UART with transmit and receive functionality. This UART can be half duplex and you can implement it using bit banged GPIO, in this case the you only need a GPIO with one bit.
 
-Machine Timer
+### Machine Timer
 
 Described in privileged specification, time register and compare register are needed, on compare match machine timer exception is fired. This machine timer is supported by Zephyr.
 
