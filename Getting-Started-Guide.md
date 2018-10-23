@@ -111,7 +111,7 @@ You can test on target board as soon as your CPU Core does execute some instruct
 
 Note: while it may be fun to test on real target boards, it is time consuming so most work should be done in RTL simulator. But you can set up the pass/fail LED at early stage to see some actual progress on your work.
 
-### Step 10: Creating the SoC Peripherals
+## Step 10: Creating the SoC Peripherals
 
 Peripherals are not needed as long as you only work with verilator, they can be implemented in simulation only verilog in the testbench files. For the SoC to work on the real boards you need:
 
