@@ -128,7 +128,7 @@ You may optionally implement compliance testing using the IO_ASSERT macros, to i
 
 ## Step x: Dhrystone SCORE Result
 
-Dhrystone binaries should be compiled after you have determined the maximum operating clock speed of your SoftCPU on both platforms. This should be used as HZ value during compilation of Dhrystone code.
+Dhrystone binaries should be compiled after you have determined the maximum operating clock speed of your SoftCPU on both platforms. This should be used as HZ value during compilation of final Dhrystone code.
 
 
 
