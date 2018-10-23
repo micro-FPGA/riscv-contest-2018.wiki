@@ -39,10 +39,10 @@ https://renode.io/
 Renode is amazing piece of software, it really is, but it may be easier to use some other ISS or write your own.
 
 Probably the best option would be (free after registration)
+
 http://www.ovpworld.org/dlp/
 
-
-## Step 3: Compiling the RV32I Compliance files
+## Step 4: Compiling the RV32I Compliance files
 * goto \riscv-compliance\riscv-test-suite\rv32i
 * make sure you have **make** working OR setup simple COMPILE.BAT 
 * goto \riscv-compliance\riscv-test-env
@@ -59,7 +59,7 @@ http://www.ovpworld.org/dlp/
 
 You should get now 55 binaries for the compliance test!
 
-## Step 4: Compiling Drhystone
+## Step 5: Compiling Drhystone
 
 TODO
 
@@ -85,13 +85,13 @@ TODO
 
 You may have to twiddle a little to get the ninja working
 
-## Step 5: Compiling Bootloader(s)
+## Step 6: Compiling Bootloader(s)
 
 Skip this step if you plan to use bootable XiP (linear SPI Flash IP needed) for both Microsemi and Lattice.
 
 TODO
 
-## Step 6: Simulation of the SoftCPU - CPU Core
+## Step 7: Simulation of the SoftCPU - CPU Core
 
 You should not start writing the SoftCPU code before your simulation environment is setup.
 
@@ -101,17 +101,17 @@ If you write your code in verilog, you should also setup verilator testbench at 
 
 Any RTL simulator can be used, it is perfectly OK to use Vivado built in simulator as example. You are not required to deliver any RTL simulation scripts or anything as deliverable for the contest entry. 
 
-## Step 7: Porting to the target FPGA's
+## Step 8: Porting to the target FPGA's
 
 As long as your verilog code can be synthesized and is tested either with RTL simulator or verilator it should compile for the FPGA as well.
 
-## Step 8: Initial testing on target Boards
+## Step 9: Initial testing on target Boards
 
 You can test on target board as soon as your CPU Core does execute some instructions correctly you do not even need to build the full SoC first. Just connect a LED to some CPU Program Counter bit and implement LED on/off by forever loop at different addresses. To test with this LED you only need a a few instructions to work.
 
 Note: while it may be fun to test on real target boards, it is time consuming so most work should be done in RTL simulator. But you can set up the pass/fail LED at early stage to see some actual progress on your work.
 
-### Step 9: Creating the SoC Peripherals
+### Step 10: Creating the SoC Peripherals
 
 Peripherals are not needed as long as you only work with verilator, they can be implemented in simulation only verilog in the testbench files. For the SoC to work on the real boards you need:
 
@@ -124,10 +124,10 @@ Transmit only UART is sufficient if you plan to use XiP from SPI or eNVM otherwi
 Described in privileged specification, 64 bit memory mapped time register and compare register are needed, on compare match machine timer exception is fired. This machine timer is supported by Zephyr.
 
 
-## Step 9: Optimization (speed or size)
+## Step 11: Optimization (speed or size)
 
 
-## Step x: Prove of RV32I Compliance
+## Step 12: Prove of RV32I Compliance
 
 ### Compliance test with verilator
 Verilog testbench for your SoC should be modified to "pull out" the signatures from RAM after the execution of the tests. Those signatures should be written to file. If the format you write from verilator does not match the format the of the reference output, you need to provide some conversion tools (could be python script). 
@@ -142,11 +142,13 @@ For absolute clean compliance test signature check should be used on target boar
 
 You may optionally implement compliance testing using the IO_ASSERT macros, to indicate the pass fail status on LED and/or UART console. This should also be acceptable (but riscv compliance testing github documentation does not describe this method as valid one at the moment). 
 
-## Step x: Dhrystone SCORE Result
+## Step 13: Dhrystone SCORE Result
 
 Dhrystone binaries should be compiled after you have determined the maximum operating clock speed of your SoftCPU on both platforms. This should be used as HZ value during compilation of final Dhrystone code.
 
+## Step 14:
 
+TODO
 
 
 
