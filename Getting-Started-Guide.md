@@ -91,7 +91,7 @@ Any RTL simulator can be used, it is perfectly OK to use Vivado built in simulat
 
 As long as your verilog code can be synthesized and is tested either with RTL simulator or verilator it should compile for the FPGA as well.
 
-## Step 8: Testing on target Boards
+## Step 8: Initial testing on target Boards
 
 You can test on target board as soon as your CPU Core does execute some instructions correctly you do not even need to build the full SoC first. Just connect a LED to some CPU Program Counter bit and implement LED on/off by forever loop at different addresses. To test with this LED you only need a a few instructions to work.
 
@@ -113,7 +113,18 @@ Described in privileged specification, time register and compare register are ne
 ## Step 9: Optimization (speed or size)
 
 
-## Step 10:
+## Step x: Prove of RV32I Compliance
+
+### Compliance test with verilator
+Verilog testbench for your SoC should be modified to "pull out" the signatures from RAM after the execution of the tests. Those signatures should be written to file. If the format you write from verilator does not match the format the of the reference output, you need to provide some conversion tools (could be python script).
+
+Test cases compiled for engine-V prepend 16 bytes of 0xBB and append 16 bytes of 0xEE to the signatures in RAM. This makes it simple to find the location of the signatures (this is different for each test case!). Other methods can be used as well.
+
+
+### Compliance test on target board
+
+
+
 
 
 
