@@ -151,7 +151,7 @@ If it is clear from the provided code that verilator model is cycle accurate to 
 
 ## Step 14: Final verilator testbench
 
-You should provide following simulation models for:
+You should provide simulation models for:
 * instantiated Math Blocks
 * instantiated RAM Blocks
 * PLL
