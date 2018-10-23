@@ -32,7 +32,7 @@ Next steps setup your compile environment to build all binary RISCV applications
 
 ## Step 3: Setting up RISCV simulator
 
-You may skip this, but it really helps you if you have ISS (instruction set simulator) when you write and the RISCV application code you need for this contest.
+You may skip this, but it really helps you if you have ISS (instruction set simulator) when you write and test the RISCV application code you need for this contest.
 
 ### renode
 It seems that the only free simulator that provides downloadable windows binaries without registration is
