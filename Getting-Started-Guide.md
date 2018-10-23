@@ -166,6 +166,10 @@ Using readmem directly to load the RAMs without using your SoC UART bootloader (
 
 Output from SoC UART should however appear as verilator printout.
 
+## Step 15-:
+
+TODO
+
 ## Step 99: Preparing the files to deliver as contest entry
 
 TODO
