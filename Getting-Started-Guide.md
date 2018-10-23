@@ -149,9 +149,16 @@ Dhrystone binaries should be compiled after you have determined the maximum oper
 
 If it is clear from the provided code that verilator model is cycle accurate to your FPGA implementation it may be acceptable that Dhrystone is run with verilator. To be very clean it is better to provide Dhrystone results from real execution on target boards not only form verilator.
 
-## Step 14:
+## Step 14: Final verilator testbench
 
-TODO
+You should provide simulation models of the FPGA primitives you use, this would include:
+
+* instantiated Math Blocks
+* instantiated RAM Blocks
+* PLL
+* eNVM and eSRAM for Microsemi if you use them
+* any other instantiated hard IP blocks
+
 
 
 
