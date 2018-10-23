@@ -77,7 +77,7 @@ Memory mapped peripheral list (minimal)
 | RISCV_MTIME_BASE     | 64 RW  | counter             |
 | RISCV_MTIMECMP_BASE  | 64 RW  | counter compare reg |
 
-Additional GPIO bits or peripherals may be needed depending on the boot option.
+Additional GPIO bits or peripherals may be needed depending on the boot option. UART Peripheral may of course be included - in that case proper Driver is needed for Zephyr and the LUT used would be counted for total resources used.
 
 ## Interrupts
 To fully pass RISCV compliance and Zephyr requirements external interrupts and full PLIC are not required. It is sufficient if machine timer interrupt is implemented, this requires two 64bit memory mapped registers to be present to arm the machine timer.
