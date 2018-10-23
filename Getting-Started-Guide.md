@@ -59,6 +59,9 @@ Note: this simulator is only as good as to comply with the rules for this contes
 ### Compile simulator from sources
 You can try to compile some opensource simulator with mingw-cygwin-msvc or install linux in VM and use linux versions (this is fastest option of course)
 
+### Write your own simulator
+By doing so you may get extra points, if you do it as jupyter notebook many would be happy.
+
 ## Step 4: Compiling the RV32I Compliance files
 * goto \riscv-compliance\riscv-test-suite\rv32i
 * make sure you have **make** working OR setup simple COMPILE.BAT 
