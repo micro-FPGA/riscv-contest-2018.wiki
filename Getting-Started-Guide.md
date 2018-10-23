@@ -26,9 +26,7 @@ There are separate wiki pages that describe the tasks in more detail, here is ju
 
 this verifies that your setup is working and can be used for the "verilator" requirements.
 
-note: GCC can convert elf files to required format, there is no need for special conversion tools.
-
-Next steps setup your compile environment to build all binary RISCV applications that are needed by the rules.
+Note: GCC can convert elf files to required format, there is no need for special conversion tools.
 
 ## Step 3: Setting up RISCV simulator
 
