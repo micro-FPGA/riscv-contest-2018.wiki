@@ -49,7 +49,7 @@ http://www.ovpworld.org/dlp/
 
 
 ### engine-V-simulator
-You can play around with engine-V-simulator, open source, github, License Apache 2.0
+You can play around with engine-V-simulator, open source, github, License Apache 2.0, windows executable provided
 https://github.com/micro-FPGA/engine-V-simulator/
 
 Full source is included, should be fairly easy to recompile with [Delphi Community Edition](https://www.embarcadero.com/products/delphi/starter/free-download)
