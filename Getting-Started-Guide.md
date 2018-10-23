@@ -162,7 +162,7 @@ You should provide simulation models of the FPGA primitives you use, this would 
 
 
 
-Step 99: Preparing the deliverables.
+## Step 99: Preparing the deliverables.
 
 TODO
 
