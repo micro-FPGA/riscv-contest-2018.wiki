@@ -77,11 +77,43 @@ Skip this step if you plan to use bootable XiP (linear SPI Flash IP needed) for 
 
 TODO
 
-Step 6: Simulation of the SoftCPU
+Step 6: Simulation of the SoftCPU - CPU Core
+
+You should not start writing the SoftCPU code before your simulation environment is setup.
+
+Note: if you are not sure that the code you write is synthesize you should setup FPGA synthesis at this step and run sanity synthesis to check that your does synthesize.
+
+If you write your code in verilog, you should also setup verilator testbench at this step. You can also use verilator as your simulator, but using a RTL simulator is most likely more productive. 
+
+Any RTL simulator can be used, it is perfectly OK to use Vivado built in simulator as example. You are not required to deliver any RTL simulation scripts or anything as deliverable for the contest entry. 
+
+Step 7: Porting to the target FPGA's
+
+As long as your verilog code can be synthesized and is tested either with RTL simulator or verilator it should compile for the FPGA as well.
+
+Step 8: Testing on target Boards
+
+You can test on target board as soon as your CPU Core does execute some instructions correctly you do not even need to build the full SoC first. Just connect a LED to some CPU Program Counter bit and implement LED on/off by forever loop at different addresses. To test with this LED you only need a a few instructions to work.
+
+Note: while it may be fun to test on real target boards, it is time consuming so most work should be done in RTL simulator. But you can set up the pass/fail LED at early stage to see some actual progress on your work.
+
+Step 9: Creating the SoC Peripherals
+
+Peripherals are not needed as long as you only work with verilator, they can be implemented in simulation only verilog in the testbench files. For the SoC to work on the real boards you need:
+
+UART
+
+Transmit only UART if you plan to use XiP from SPI or eNVM otherwise you need UART with transmit and receive functionality. This UART can be half duplex and you can implement it using bit banged GPIO, in this case the you only need a GPIO with one bit.
+
+Machine Timer
+
+Described in privileged specification, time register and compare register are needed, on compare match machine timer exception is fired. This machine timer is supported by Zephyr.
 
 
+Step 9: Optimization (speed or size)
 
 
+Step 10:
 
 
 
