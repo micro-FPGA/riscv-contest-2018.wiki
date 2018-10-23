@@ -97,17 +97,17 @@ You can test on target board as soon as your CPU Core does execute some instruct
 
 Note: while it may be fun to test on real target boards, it is time consuming so most work should be done in RTL simulator. But you can set up the pass/fail LED at early stage to see some actual progress on your work.
 
-Step 9: Creating the SoC Peripherals
+### Step 9: Creating the SoC Peripherals
 
 Peripherals are not needed as long as you only work with verilator, they can be implemented in simulation only verilog in the testbench files. For the SoC to work on the real boards you need:
 
 ### UART
 
-Transmit only UART if you plan to use XiP from SPI or eNVM otherwise you need UART with transmit and receive functionality. This UART can be half duplex and you can implement it using bit banged GPIO, in this case the you only need a GPIO with one bit.
+Transmit only UART is sufficient if you plan to use XiP from SPI or eNVM otherwise you need UART with transmit and receive functionality. This UART can be half duplex and you can implement it using bit banged GPIO, in this case the you only need a GPIO with one bit, this UART does not need to have interrupt support.
 
 ### Machine Timer
 
-Described in privileged specification, time register and compare register are needed, on compare match machine timer exception is fired. This machine timer is supported by Zephyr.
+Described in privileged specification, 64 bit memory mapped time register and compare register are needed, on compare match machine timer exception is fired. This machine timer is supported by Zephyr.
 
 
 ## Step 9: Optimization (speed or size)
