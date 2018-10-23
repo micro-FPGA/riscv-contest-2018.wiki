@@ -162,6 +162,10 @@ You should provide following simulation models for:
 
 If you use Cortex-M3 assisted boot option then it should be acceptable to wire the HPS FIC ports to constant in the testbench and just preload the Microsemi fabric rams with verilog readmem.
 
+Using readmem directly to load the RAMs without using your SoC UART bootloader (if you use one) in verilator should also be acceptable. 
+
+Output from SoC UART should however appear as verilator printout.
+
 ## Step 99: Preparing the files to deliver as contest entry
 
 TODO
