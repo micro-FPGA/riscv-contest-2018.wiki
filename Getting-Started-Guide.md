@@ -61,9 +61,13 @@ http://www.ovpworld.org/dlp/
 
 You should get now 55 binaries for the compliance test!
 
-## Step 5: Compiling Drhystone
+## Step 5: Compiling Dhrystone
+Details there
+https://github.com/micro-FPGA/riscv-contest-2018/wiki/Dhrystone
 
-TODO
+You probably do not need to deliver Dhrystone at all if you are targeting only the smallest design category. 
+
+For the fastest category you need to optimize the Dhrystone to take out the maximum performance. Dhrystone should be recompiled with real clock frequencies your SoftCPU is running on target boards at the end, otherwise the Dhrystone numbers would be meaningless.
 
 ## Step 5: Compiling Zephyr
 * goto \zephyr\drivers\serial
