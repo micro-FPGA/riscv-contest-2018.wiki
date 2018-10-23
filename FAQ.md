@@ -20,6 +20,6 @@ A: No, as in that case it would not be possible to verify that the sources compl
 
 Q: What peripherals are needed?
 
-A: As minimum Transmit Only UART function and Machine Timer generating interrupt are needed more in [Soc Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
+A: As minimum tansmit only UART function and Machine Timer generating interrupt are needed. More in [Soc Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
 
 
