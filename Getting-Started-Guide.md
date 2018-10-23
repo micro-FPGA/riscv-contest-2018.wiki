@@ -91,7 +91,7 @@ For the fastest category you need to optimize the Dhrystone to take out the maxi
 
 You may have to twiddle a little to get the ninja working
 
-Details here: https://github.com/micro-FPGA/riscv-contest-2018/wiki/Dhrystone
+Details here: https://github.com/micro-FPGA/riscv-contest-2018/wiki/Zephyr
 
 ## Step 6: Compiling Bootloader(s)
 
