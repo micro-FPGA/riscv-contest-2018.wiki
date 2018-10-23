@@ -81,7 +81,7 @@ TODO
 
 You should not start writing the SoftCPU code before your simulation environment is setup.
 
-Note: if you are not sure that the code you write is synthesize you should setup FPGA synthesis at this step and run sanity synthesis to check that your does synthesize.
+Note: if you are not sure that the code you write is synthesize-able you should setup FPGA synthesis at this step and run sanity synthesis to check that your does synthesize.
 
 If you write your code in verilog, you should also setup verilator testbench at this step. You can also use verilator as your simulator, but using a RTL simulator is most likely more productive. 
 
