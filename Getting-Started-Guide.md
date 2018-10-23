@@ -34,11 +34,14 @@ Next steps setup your compile environment to build all binary RISCV applications
 
 You may skip this, but it really helps you if you have ISS (instruction set simulator) when you write and the RISCV application code you need for this contest.
 
+### renode
 It seems that the only free simulator that provides downloadable windows binaries without registration is
 
 https://renode.io/
 
 Renode is amazing piece of software, it really is, but it may be easier to use some other ISS or write your own. Saying again - renode is amazing, I was amazed.
+
+### ovpSIM
 
 Probably the best option would be (free after registration on the FORUM pending admin approval, you need to use corporate e-mail, google is banned, need to use WIKI style formatted user-name, takes more than 24 hours to get approved..)
 
@@ -46,10 +49,12 @@ http://www.ovpworld.org/dlp/
 
 Play around with engine-V-simulator
 
+### engine-V-simulator
 https://github.com/micro-FPGA/engine-V-simulator/
 
 Full source is included, should be fairly easy to recompile with [Delphi Community Edition](https://www.embarcadero.com/products/delphi/starter/free-download)
 
+### Compile from sources
 Try to compile some opensource simulator with mingw-cygwin-msvc or install linux in VM and use linux versions (this is fastest option of course)
 
 ## Step 4: Compiling the RV32I Compliance files
