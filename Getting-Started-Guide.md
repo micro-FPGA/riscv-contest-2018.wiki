@@ -116,9 +116,11 @@ Described in privileged specification, 64 bit memory mapped time register and co
 ## Step x: Prove of RV32I Compliance
 
 ### Compliance test with verilator
-Verilog testbench for your SoC should be modified to "pull out" the signatures from RAM after the execution of the tests. Those signatures should be written to file. If the format you write from verilator does not match the format the of the reference output, you need to provide some conversion tools (could be python script).
+Verilog testbench for your SoC should be modified to "pull out" the signatures from RAM after the execution of the tests. Those signatures should be written to file. If the format you write from verilator does not match the format the of the reference output, you need to provide some conversion tools (could be python script). 
 
 Test cases compiled for engine-V prepend 16 bytes of 0xBB and append 16 bytes of 0xEE to the signatures in RAM. This makes it simple to find the location of the signatures (this is different for each test case!). Other methods can be used as well.
+
+All 55 signatures have to match the reference output, some script should be included that compares the signatures to the reference.
 
 ### Compliance test on target board
 
