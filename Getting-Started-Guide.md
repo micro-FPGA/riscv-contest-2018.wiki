@@ -151,8 +151,7 @@ If it is clear from the provided code that verilator model is cycle accurate to 
 
 ## Step 14: Final verilator testbench
 
-You should provide simulation models of the FPGA primitives you use, this would include:
-
+You should provide following simulation models:
 * instantiated Math Blocks
 * instantiated RAM Blocks
 * PLL
