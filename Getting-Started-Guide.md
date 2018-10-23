@@ -26,6 +26,8 @@ this verifies that your setup is working and can be used for the "verilator" req
 
 note: GCC can convert elf files to required format, there is no need for special conversion tools.
 
+Next steps setup your compile environment to build all binary RISCV applications that are needed by the rules.
+
 Step 3: Compiling the RV32I Compliance files
 * goto \riscv-compliance\riscv-test-suite\rv32i
 * make sure you have **make** working OR setup simple COMPILE.BAT 
@@ -47,7 +49,7 @@ Step 4: Compiling Drhystone
 
 TODO
 
-Step 5: Zephyr
+Step 5: Compiling Zephyr
 * goto \zephyr\drivers\serial
 * copy/create Kconfig.yourcpu and uart_yourcpu.c files
 * do something with them
@@ -68,6 +70,22 @@ Step 5: Zephyr
 * get the binary from \build\zephyr
 
 You may have to twiddle a little to get the ninja working
+
+Step 5: Compiling Bootloader(s)
+
+Skip this step if you plan to use bootable XiP (linear SPI Flash IP needed) for both Microsemi and Lattice.
+
+TODO
+
+Step 6: Simulation of the SoftCPU
+
+
+
+
+
+
+
+
 
 
 
