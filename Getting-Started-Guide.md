@@ -132,7 +132,7 @@ Transmit only UART is sufficient if you plan to use XiP from SPI or eNVM otherwi
 Described in privileged specification, 64 bit memory mapped time register and compare register are needed, on compare match machine timer exception is fired. This machine timer is supported by Zephyr.
 
 
-## Step 11: Optimization (speed or size)
+## Step 11: SoftCPU Optimization (speed or size)
 
 This is where the majority of your work is.
 
