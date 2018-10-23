@@ -1,6 +1,6 @@
 This guide is for Windows (it should be simpler on Linux), it is do it all from scratch type of tutorial.
 
-Step 1: Installation
+## Step 1: Installation
 * Download/Install Libero
 * Get Silver License select node locked
 * Download/Install Radiant
@@ -12,7 +12,7 @@ Step 1: Installation
 * Git: https://github.com/riscv/riscv-compliance
 * Git: https://github.com/zephyrproject-rtos/zephyr/tree/zephyr-v1.13.0
 
-Step 2: Testing verilator
+## Step 2: Testing verilator
 * Git: https://github.com/cliffordwolf/picorv32
 * Goto \scripts\csmith folder
 * run verilator there
@@ -28,7 +28,7 @@ note: GCC can convert elf files to required format, there is no need for special
 
 Next steps setup your compile environment to build all binary RISCV applications that are needed by the rules.
 
-Step 3: Compiling the RV32I Compliance files
+## Step 3: Compiling the RV32I Compliance files
 * goto \riscv-compliance\riscv-test-suite\rv32i
 * make sure you have **make** working OR setup simple COMPILE.BAT 
 * goto \riscv-compliance\riscv-test-env
@@ -45,7 +45,7 @@ Step 3: Compiling the RV32I Compliance files
 
 You should get now 55 binaries for the compliance test!
 
-Step 4: Compiling Drhystone
+## Step 4: Compiling Drhystone
 
 TODO
 
@@ -71,13 +71,13 @@ Step 5: Compiling Zephyr
 
 You may have to twiddle a little to get the ninja working
 
-Step 5: Compiling Bootloader(s)
+## Step 5: Compiling Bootloader(s)
 
 Skip this step if you plan to use bootable XiP (linear SPI Flash IP needed) for both Microsemi and Lattice.
 
 TODO
 
-Step 6: Simulation of the SoftCPU - CPU Core
+## Step 6: Simulation of the SoftCPU - CPU Core
 
 You should not start writing the SoftCPU code before your simulation environment is setup.
 
@@ -87,11 +87,11 @@ If you write your code in verilog, you should also setup verilator testbench at 
 
 Any RTL simulator can be used, it is perfectly OK to use Vivado built in simulator as example. You are not required to deliver any RTL simulation scripts or anything as deliverable for the contest entry. 
 
-Step 7: Porting to the target FPGA's
+## Step 7: Porting to the target FPGA's
 
 As long as your verilog code can be synthesized and is tested either with RTL simulator or verilator it should compile for the FPGA as well.
 
-Step 8: Testing on target Boards
+## Step 8: Testing on target Boards
 
 You can test on target board as soon as your CPU Core does execute some instructions correctly you do not even need to build the full SoC first. Just connect a LED to some CPU Program Counter bit and implement LED on/off by forever loop at different addresses. To test with this LED you only need a a few instructions to work.
 
@@ -110,10 +110,10 @@ Machine Timer
 Described in privileged specification, time register and compare register are needed, on compare match machine timer exception is fired. This machine timer is supported by Zephyr.
 
 
-Step 9: Optimization (speed or size)
+## Step 9: Optimization (speed or size)
 
 
-Step 10:
+## Step 10:
 
 
 
