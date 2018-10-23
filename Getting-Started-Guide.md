@@ -174,6 +174,8 @@ TODO
 
 ## Step 98: Preparing the files to deliver as contest entry
 
+TODO
+
 ## Step 99: Sending email
 
 Email to softcpu-contest@riscv.org should be sent no later than 11:59 PST on Nov. 26, 2018.
