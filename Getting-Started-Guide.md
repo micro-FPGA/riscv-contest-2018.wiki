@@ -1,5 +1,7 @@
 This guide is for Windows (it should be simpler on Linux), it is do it all from scratch type of tutorial.
 
+There are separate wiki pages that describe the tasks in more detail, here is just a step by step list of things to be done.
+
 ## Step 1: Installation
 * Download/Install Libero
 * Get Silver License select node locked
