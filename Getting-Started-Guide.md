@@ -43,10 +43,9 @@ Renode is amazing piece of software, it really is, but it may be easier to use s
 
 ### ovpSIM
 
-Probably the best option. Ffree after registration on the FORUM pending admin approval, you need to use corporate e-mail, google is banned, need to use WIKI style formatted user-name, takes more than 24 hours to get approved..
+Probably the best option. Free after registration on the FORUM pending admin approval, you need to use corporate e-mail, google is banned, need to use WIKI style formatted user-name, takes more than 24 hours to get approved..
 
 http://www.ovpworld.org/dlp/
-
 
 
 ### engine-V-simulator
@@ -55,7 +54,7 @@ https://github.com/micro-FPGA/engine-V-simulator/
 
 Full source is included, should be fairly easy to recompile with [Delphi Community Edition](https://www.embarcadero.com/products/delphi/starter/free-download)
 
-Note: this is TOY simulator, only as good as to comply with the rules for this contest.
+Note: this simulator is only as good as to comply with the rules for this contest.
 
 ### Compile simulator from sources
 You can try to compile some opensource simulator with mingw-cygwin-msvc or install linux in VM and use linux versions (this is fastest option of course)
