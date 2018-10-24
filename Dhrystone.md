@@ -52,5 +52,8 @@ This is only change required. It is of course also possible to implement QEMU co
 
 ### crt.S
 crt.S delivered that is included within riscv github has STKSHIFT defined as 17, this would generate too large stack area, you can just reduce it, or then supply own crt.S file.
-
-
+```c
+  # give each core 128KB of stack + TLS
+//#define STKSHIFT 17
+```
+Now you can define STKSHIFT in compiler options as needed (to reduce RAM usage)
