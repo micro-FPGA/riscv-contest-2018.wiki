@@ -22,13 +22,16 @@ Additional files used by Dhrystone
 ### util.h
 To get correct Dhrystone printout it is needed to redefine HZ, otherwise the printout would be meaningless. This can be done in util.h so the main 3 source files would remain untouched.
 
-Please define it with LL at the end to avoid negative Dhrystone numbers, like this:
+Please use LL at the end to avoid negative Dhrystone numbers:
 
 ```c
 #undef HZ
-#define HZ 50000000LL
+#define HZ CPU_CLK
 ```
-You should define HZ equal to the the actual clock frequency your SoftCPU can run - on given FPGA board!
+> The you can add -D=HZ=50000000LL
+To the compiler options to compile Dhrystone for CPU with clock of 50MHz
+
+This should match the max clock frequency your SoftCPU can run - on given FPGA board, this would be different value for Microsemi vs Lattice targets.
 
 ### syscalls.c
 While it is not directly prohibited by the contest rules to change this file I would touch it as little as possible as it does define some of the functions used by the Dhrystone benchmark.
