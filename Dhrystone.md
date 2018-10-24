@@ -22,7 +22,7 @@ Additional files used by Dhrystone
 ### util.h
 To get correct Dhrystone printout it is needed to redefine HZ, otherwise the printout would be meaningless. This can be done in util.h so the main 3 source files would remain untouched.
 
-Please use LL at the end to avoid negative Dhrystone numbers:
+Please use LL at the end to avoid negative Dhrystone numbers, you can place this code into util.h:
 
 ```c
 #undef HZ
