@@ -28,7 +28,7 @@ Please use LL at the end to avoid negative Dhrystone numbers:
 #undef HZ
 #define HZ CPU_CLK
 ```
-> Then you can add **-D=HZ=50000000LL**
+> Then you can add **-DCPU_CLK=50000000LL**
 > to the compiler options to compile Dhrystone for CPU with clock of 50MHz
 
 This should match the max clock frequency your SoftCPU can run - on given FPGA board, this would be different value for Microsemi vs Lattice targets.
