@@ -37,7 +37,7 @@ It seems that renode is only free simulator that provides downloadable windows b
 
 https://renode.io/
 
-Renode is amazing piece of software, it really is, but it may be easier to use some other ISS or write your own. Saying again - renode is amazing, I was amazed.
+Renode is amazing piece of software, it really is, but it may be easier to use some other ISS or write your own. Saying again - renode is amazing, I was amazed. Out of the box renode runs some MIV RISCV RTOS, it may also run zephyr compiled for MIV M2GL025 as target.
 
 ### ovpSIM
 
