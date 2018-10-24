@@ -6,9 +6,13 @@ TBD.
 
 There are 55 tests defined, they all must pass and they all must produce correct signature. As riscv official documents to not define the verification using other means as by signature check, we must provide designs that can be used to run the tests and to produce those signatures for the judges to verify. If we want to qualify in full then we must provide the signature creation capabilities both on verilator testbench as on real hardware running on defined platforms we are targeting.
 
-### Microsemi Fabric memories are not initialized, would LUTROM based bootrom count in LE utilization?
+### Microsemi Fabric memories are not initialized, would LUTROM based bootrom count in resource utilization?
 
-Yes. You should count that the logic utilization report from Libero is taken "AS IS" and the bootrom LE's will not be excluded.
+Yes. You should count that the logic utilization report from Libero is taken "AS IS" and the bootrom LUT's will not be excluded.
+
+### Are SoC components included in resource count additional to the CPU?
+
+Yes, resource utilization is counted for ready to run full SoC implementation for the target FPGA.
 
 ### Is obfuscated verilog accepted?
 
