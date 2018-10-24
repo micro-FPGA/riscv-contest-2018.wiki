@@ -1,6 +1,8 @@
-*Some notes for the category fastest design*
-
 Only Dhrystones per Second metrics is used so the design must minimize CPI, computing performance and maximum clock rate it can run and it should run at that maximum clock on the selected target!
+
+You must first figure out from FPGA tool reports the maximum Clock you can achieve, then adjust PLL to produce that clock and test the design is running. Then you take that clock value and use as HZ when compiling the Dhrystone code, after that you take this updated Dhrystone test and use it to create the final FPGA images.
+
+More about Dhrystone
 
 # Lattice UP5K
 Hint: use the DSP blocks to the max, maybe it is possible to even implement RV32IM
