@@ -1,4 +1,4 @@
-**Must pass RV32I compliance tests**
+### Requirement: must pass RV32I compliance tests
 
 There are 55 tests total and 55 reference outputs from those tests. To pass the compliance 55 signatures should be generated and compared to the reference outputs. If we take rules very strict then we should use the signature verification both in verilator as also when testing on the real FPGA board.
 
@@ -18,7 +18,7 @@ List of CSR needed for the contest rules compliance
 | cycle      | user                 | not used                 |
 | cycleh     | user                 | not used                 |
 | instret    | user                 | not used                 |
-| instret    | user                 | not used                 |
+| instreth   | user                 | not used                 |
 | time       | user                 | not used                 |
 | timeh      | user                 | not used                 |
 | mcycle     | privileged           | Dhrystone                |
