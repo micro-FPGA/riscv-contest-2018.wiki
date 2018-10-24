@@ -18,4 +18,7 @@ No, as in that case it would not be possible to verify that the sources comply t
 
 As minimum a transmit only UART function and Machine Timer generating interrupt are needed. More in [Soc Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
 
+It may also be acceptable that you do not provide UART function in the FPGA and only SoC peripheral is single bit GPIO to demonstrate Zephyr Blinky on the target Hardware. Tests requiring UART would then be run only in verilator where testbench code can capture a memory write as UART output.
+
+
 
