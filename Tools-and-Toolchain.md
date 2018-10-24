@@ -29,7 +29,8 @@ This is free commercial tool, you can get free personal use license (flexlm) key
 
 RISCV demos are included, running Dhrystone demos out of the box will give 
 > Measured time too small to obtain meaningful results
-Message.
+
+message - so it seems the out of the box demos are not tested.
 
 ### renode
 Amazing free and open source tool. Easy download, runs out of the box. Support for Microsemi MI-V included.
