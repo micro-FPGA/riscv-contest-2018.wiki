@@ -28,7 +28,7 @@ Note: this is only as "example" - the DP RAM Generator does not generate byte en
 
 For the SoC resource utilization there are extra 34 LUT involved, coming from the SmartDesign MSS Block.
 
-LSRAM Block is accessible from Cortex-M3 and from your SoftCPU, if you want you cam let the Cortex-M3 to poll some RAM location, and forward that to the MSS UART that you wire via fabric to external UART pins, then you do not need to implement UART in your HDL code. This should be acceptable advanced use. Cortex-M3 would work as "smart peripheral".
+This LSRAM Block is accessible from Cortex-M3 and from your SoftCPU, if you want you can make firmware Cortex-M3 that polls some RAM location, and forwards that to the MSS UART that you wire via fabric to external UART pins. Then you do not need to implement UART in your HDL code. This should be acceptable advanced use. Cortex-M3 would work as "smart peripheral".
 
 ## iCE40 Ultra Plus
 
