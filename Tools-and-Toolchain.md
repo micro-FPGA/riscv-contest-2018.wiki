@@ -25,11 +25,17 @@ Open source FPGA toolchain supports iCE40, no license needed. Setup maybe compli
 ## Simulation Tools
 
 ### OVPsim
-This is free commercial tool, you can get free license (flexlm) keys for 90 days. 
+This is free commercial tool, you can get free personal use license (flexlm) keys for 90 days. 
 
 RISCV demos are included, running Dhrystone demos out of the box will give 
 > Measured time too small to obtain meaningful results
 Message.
+
+### renode
+Amazing free and open source tool. Easy download, runs out of the box. Support for Microsemi MI-V included.
+
+### Verilator
+This is a trick, you can take some known RISCV verilog code, run it through verilator and use the resulting executable as mini Simulator.
 
 
 ## Compiler Tools
