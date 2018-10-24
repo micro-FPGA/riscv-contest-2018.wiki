@@ -2,26 +2,27 @@
 
 TBD.
 
-### How are RV32I compliance test suite results verified?
+### What boards can be used, would M2S010 be OK?
+Contest rules actually do not force use of specific boards, the rules say "have option" and "can be used", not that boards listed have to be used. So you could use any board that targets SmartFusion2, IGLOO2 or iCE40 Ultra Plus. Similarly a good layer would say that using "smaller" devices like M2SF010 or UP3K would also be acceptable. You should not however not used devices larger than M2GL025/M2S025. You do not get extra points if you target device smaller than on the boards suggested by the contest. You do not get extra points if you design your own board for the contest and run the SoftCPU on that board.
 
+### What about debugger?
+The SoftCPU does not need to have any debug capabilities. Should they be there, they can be disabled.
+
+### How are RV32I compliance test suite results verified?
 There are 55 tests defined, they all must pass and they all must produce correct signature. As riscv official documents to not define the verification using other means as by signature check, we must provide designs that can be used to run the tests and to produce those signatures for the judges to verify. If we want to qualify in full then we must provide the signature creation capabilities both on verilator testbench as on real hardware running on defined platforms we are targeting.
 
-More at [RV32I-Compliance](https://github.com/micro-FPGA/riscv-contest-2018/wiki/RV32I-Compliance)
+More in [RV32I-Compliance](https://github.com/micro-FPGA/riscv-contest-2018/wiki/RV32I-Compliance)
 
 ### Microsemi Fabric memories are not initialized, would LUTROM based bootrom count in resource utilization?
-
 Yes. You should count that the logic utilization report from Libero is taken "AS IS" and the bootrom LUT's will not be excluded.
 
 ### Are SoC components included in resource count additional to the CPU?
-
 Yes, resource utilization is counted for ready to run full SoC implementation for the target FPGA.
 
 ### Is obfuscated verilog accepted?
-
 No, as in that case it would not be possible to verify that the sources comply to the licensing terms.
 
 ### What peripherals are needed?
-
 As minimum a transmit only UART function and Machine Timer generating interrupt are needed. More in [Soc Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
 
 It may also be acceptable that you do not provide UART function in the FPGA and only SoC peripheral is single bit GPIO to demonstrate Zephyr Blinky on the target Hardware. Tests requiring UART would then be run only in verilator where testbench code can capture a memory write as UART output.
