@@ -1,7 +1,7 @@
 ## SmartFusion/IGLOO2
 
 ### Cortex-M3 assisted boot
-This boot method is only possible with SmartFusio2 based targets, here example
+This boot method is only possible with SmartFusion2 based targets, here example SmartDesign canvas:
 
 ![assisted boot example](https://github.com/micro-FPGA/engine-V/blob/master/doc/images/assisted_boot.png)
  FIC is configured as APB3 and connected directly to Dual ported LSRAM port A. LSRAM Port B is exported from smartdesign.
