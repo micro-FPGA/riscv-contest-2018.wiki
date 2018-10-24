@@ -22,7 +22,7 @@ ev_boot ev_boot_0 (
 );
 ```
 
-From here you can continue to write your verilog code. Of course Cortex-M3 must make make "memcopy" at startup to copy your RISCV Code from eNVM into your LSRAM Block.
+From here you can continue to write your verilog code. Of course Cortex-M3 must make "memcopy" at startup to copy your RISCV Code from eNVM into your LSRAM Block.
 
 Note: this is only as "example" - the DP RAM Generator does not generate byte enables, so the example only can write full write 32 bits.
 
