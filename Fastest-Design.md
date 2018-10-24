@@ -1,4 +1,4 @@
-Only Dhrystones per Second metrics is used so the design must minimize CPI, computing performance and maximum clock rate it can run and it should run at that maximum clock on the selected target!
+Only Dhrystones per Second metrics is used so the design must minimize CPI (Clocks per Instruction) and maximize computing performance and achieve high clock rate on the selected targets!
 
 You must figure out during the development from FPGA tool reports the maximum Clock you can achieve, then adjust PLL to produce that clock and test the design is running on the board. Then you take that clock value and use as HZ parameter when compiling the Dhrystone code, after that you take this updated Dhrystone test and use it to create the final FPGA images.
 
