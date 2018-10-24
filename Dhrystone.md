@@ -28,7 +28,7 @@ Please use LL at the end to avoid negative Dhrystone numbers:
 #undef HZ
 #define HZ CPU_CLK
 ```
-> The you can add **-D=HZ=50000000LL**
+> Then you can add **-D=HZ=50000000LL**
 > to the compiler options to compile Dhrystone for CPU with clock of 50MHz
 
 This should match the max clock frequency your SoftCPU can run - on given FPGA board, this would be different value for Microsemi vs Lattice targets.
@@ -48,7 +48,7 @@ static uintptr_t syscall(uintptr_t which, uint64_t arg0, uint64_t arg1, uint64_t
 ```
 This is only change required. It is of course also possible to implement QEMU compatible tohost handling and leave this file unchanged as well. But the judges will not disqualify your entry if you re-implement the QEMU syscall for the SoftCPU running on iCE40 Ultra Plus.
 
-**IMPIRTANT:** Please do not play with this file, you may get disqualified. Changing a single line of C code in that file would boost Dhrystone from 99007 to 129866 (in simulator running at flat 1 CPI), this is tested with [engine-V-simulator](https://github.com/micro-FPGA/engine-V-simulator) - both the original good and dhrystone-fake binaries are included with the simulator.
+**IMPORTANT:** Please do not play with this file, you may get disqualified. Changing a single line of C code in syscalls.c  would boost Dhrystone from 99007 to 129866 (in simulator running at flat 1 CPI), this is tested with [engine-V-simulator](https://github.com/micro-FPGA/engine-V-simulator) - both the original good and dhrystone-fake binaries are included with the simulator.
 
 ### crt.S
 crt.S delivered that is included within riscv github has STKSHIFT defined as 17, this would generate too large stack area, you can just reduce it, or then supply own crt.S file.
