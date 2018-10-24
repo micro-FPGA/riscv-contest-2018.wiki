@@ -3,7 +3,7 @@
 TBD.
 
 ### What boards can be used, would M2S010 be OK?
-Contest rules actually do not force use of specific boards, the rules say "have option" and "can be used", not that boards listed have to be used. So you could use any board that targets SmartFusion2, IGLOO2 or iCE40 Ultra Plus. Similarly a good layer would say that using "smaller" devices like M2SF010 or UP3K would also be acceptable. You should not however not used devices larger than M2GL025/M2S025. You do not get extra points if you target device smaller than on the boards suggested by the contest. You do not get extra points if you design your own board for the contest and run the SoftCPU on that board.
+Contest rules actually do not force use of specific boards, the rules say "have option" and "can be used", not that boards listed have to be used. So you could use any board that targets SmartFusion2, IGLOO2 or iCE40 Ultra Plus. Similarly a good layer would say that using "smaller" devices like M2SF010 or UP3K would also be acceptable. You should however not use devices larger than M2GL025/M2S025. You do not get extra points if you target device smaller than on the boards suggested by the contest. You do not get extra points if you design your own board for the contest and run the SoftCPU on that board.
 
 ### What about debugger?
 The SoftCPU does not need to have any debug capabilities. Should they be there, they can be disabled.
