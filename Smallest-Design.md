@@ -1,12 +1,8 @@
-*Some notes for the category smallest design*
-
-Scoring
-tbd :)
 
 # Lattice UP5K
 Minimal FPGA RAM use would be 1 EBR and 1 SPRAM (only 1 SPRAM is possible but not so meaningful)
 
-
+Bootstrap from UART or SPI is needed unless the SoftCPU implements XiP from SPI Flash.
 
 # Microsemi
 Minimal FPGA RAM use would be 2 uSRAM (zero fabric RAM use is possible but not so meaningful)
