@@ -3,7 +3,7 @@
 TBD.
 
 ### What boards can be used, would M2S010 be OK?
-Contest rules actually do not force use of specific boards, the rules say "have option" and "can be used", not that boards listed have to be used. So you could use any board that targets SmartFusion2, IGLOO2 or iCE40 Ultra Plus. Similarly a good layer would say that using "smaller" devices like M2S010 or UP3K would also be acceptable. You should however not use devices larger than M2GL025/M2S025. You should do expect to get extra points if you target device smaller than on the boards suggested by the contest. You should not expect extra points if you design your own board for the contest and run the SoftCPU on that board, but you could that.
+Contest rules actually do not force use of specific boards, the rules say "have option" and "can be used", not that boards listed have to be used. So you could use any board that targets SmartFusion2, IGLOO2 or iCE40 Ultra Plus. Similarly a good layer would say that using "smaller" devices like M2S010 or UP3K would also be acceptable. You should however not use devices larger than M2GL025/M2S025. You should not expect to get extra points if you target device smaller than on the boards suggested by the contest. You should not expect extra points if you design your own board for the contest and run the SoftCPU on that board, but you could that.
 
 ### What about debugger?
 The SoftCPU does not need to have any debug capabilities. Should they be there, they can be disabled.
@@ -26,6 +26,3 @@ No, as in that case it would not be possible to verify that the sources comply t
 As minimum a transmit only UART function and Machine Timer generating interrupt are needed. More in [Soc Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
 
 It may also be acceptable that you do not provide UART function in the FPGA and only SoC peripheral is single bit GPIO to demonstrate Zephyr Blinky on the target Hardware. Tests requiring UART would then be run only in verilator where testbench code can capture a memory write as UART output.
-
-
-
