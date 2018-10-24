@@ -11,7 +11,7 @@ You must use a bootstrap to load code over UART or from SPI into SPRAM, XiP from
 
 
 # Microsemi
-For fastest design the code and data must be in FPGA RAM made of LSRAM blocks (all code+data fits into LSRAM), eNVM/eSRAM can not be used, all code most be copied from eNVM to local LSRAM, this can be done by a bootstrap, by some FSM or with Cortex-M3 assisted boot (in that case Cortex-M3 would copy code from eNVM into LSRAM block muxed to FIC port durint pre-boot of the RISCV CPU). 
+For fastest design the code and data must be in FPGA RAM made of LSRAM blocks (all code+data fits into LSRAM), eNVM/eSRAM can not be used, all code most be copied from eNVM to local LSRAM, this can be done by a bootstrap, by some FSM or with Cortex-M3 assisted boot (in that case Cortex-M3 would copy code from eNVM into LSRAM block muxed to FIC port durint pre-boot of the RISCV CPU). More in [Soc Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design) 
 
 RV32IM should be implemented not RV32I.
 
