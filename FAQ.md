@@ -1,25 +1,21 @@
-Q: Is there an official FAQ?
+### What formula is used to calculate "total used resources" score?
 
-A: No
+TBD.
 
-Q: What formula is used to calculate "total used resources" score?
+### How are RV32I compliance test suite results verified?
 
-A: TBD.
+There are 55 tests defined, they all must pass and they all must produce correct signature. As riscv official documents to not define the verification using other means as by signature check, we must provide designs that can be used to run the tests and to produce those signatures for the judges to verify. If we want to qualify in full then we must provide the signature creation capabilities both on verilator testbench as on real hardware running on defined platforms we are targeting.
 
-Q: How are RV32I compliance test suite results verified?
+### Microsemi Fabric memories are not initialized, would LUTROM based bootrom count in LE utilization?
 
-A: There are 55 tests defined, they all must pass and they all must produce correct signature. As riscv official documents to not define the verification using other means as by signature check, we must provide designs that can be used to run the tests and to produce those signatures for the judges to verify. If we want to qualify in full then we must provide the signature creation capabilities both on verilator testbench as on real hardware running on defined platforms we are targeting.
+Yes. You should count that the logic utilization report from Libero is taken "AS IS" and the bootrom LE's will not be excluded.
 
-Q: Microsemi Fabric memories are not initialized, would LUTROM based bootrom count in LE utilization?
+### Is obfuscated verilog accepted?
 
-A: Yes. You should count that the logic utilization report from Libero is taken "AS IS" and the bootrom LE's will not be excluded.
+No, as in that case it would not be possible to verify that the sources comply to the licensing terms.
 
-Q: Is obfuscated verilog accepted?
+### What peripherals are needed?
 
-A: No, as in that case it would not be possible to verify that the sources comply to the licensing terms.
-
-Q: What peripherals are needed?
-
-A: As minimum tansmit only UART function and Machine Timer generating interrupt are needed. More in [Soc Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
+As minimum a transmit only UART function and Machine Timer generating interrupt are needed. More in [Soc Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
 
 
