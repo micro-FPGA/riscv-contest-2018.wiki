@@ -18,6 +18,8 @@ Additional files used by Dhrystone
 4. crt.S
 
 ## Changes needed to sources
+
+### util.h
 To get correct Dhrystone printout it is needed to redefine HZ, otherwise the printout would be meaningless. This can be done in util.h so the main 3 source files would remain untouched.
 
 Please define it with LL at the end to avoid negative Dhrystone numbers, like this:
@@ -28,7 +30,8 @@ Please define it with LL at the end to avoid negative Dhrystone numbers, like th
 ```
 You should define HZ equal to the the actual clock frequency your SoftCPU can run - on given FPGA board!
 
-Another file that most likely needs to be modified is syscalls.c while it is not directly prohibited by the contest rules to change this file I would touch it as little as possible as it does define some of the functions used by the Dhrystone benchmark.
+### syscalls.c
+While it is not directly prohibited by the contest rules to change this file I would touch it as little as possible as it does define some of the functions used by the Dhrystone benchmark.
 
 ```c
 static uintptr_t syscall(uintptr_t which, uint64_t arg0, uint64_t arg1, uint64_t arg2)
@@ -38,8 +41,9 @@ static uintptr_t syscall(uintptr_t which, uint64_t arg0, uint64_t arg1, uint64_t
  */
 }
 ```
-This is only change required. It is of course also possible to implement QEMU compatible tohost handling and leave this file unchanged as well. But the judges will not disqualify your entry if you re-implement the QEMU syscall for the SoftCPU running on iCE40 Plus.
+This is only change required. It is of course also possible to implement QEMU compatible tohost handling and leave this file unchanged as well. But the judges will not disqualify your entry if you re-implement the QEMU syscall for the SoftCPU running on iCE40 Ultra Plus.
 
+### crt.S
 crt.S delivered that is included within riscv github has STKSHIFT defined as 17, this would generate too large stack area, you can just reduce it, or then supply own crt.S file.
 
 
