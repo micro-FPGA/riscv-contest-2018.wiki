@@ -1,2 +1,2 @@
-Welcome to the riscv-contest-2018 unofficial wiki!
+Welcome to the 2018 wiki for RISC-V Contest 2018
 
