@@ -51,7 +51,7 @@ This is only change required. It is of course also possible to implement QEMU co
 **IMPORTANT:** Please do not play with this file, you may get disqualified. Changing a single line of C code in syscalls.c  would boost Dhrystone from 99007 to 129866 (in simulator running at flat 1 CPI at 50MHz), this is tested with [engine-V-simulator](https://github.com/micro-FPGA/engine-V-simulator) - both the original good and dhrystone-fake binaries are included with the simulator.
 
 ### crt.S
-crt.S delivered that is included within riscv github has STKSHIFT defined as 17, this would generate too large stack area, you can just reduce it, or then supply own crt.S file.
+crt.S that is included within riscv-tests github has STKSHIFT defined as 17, this would generate too large stack area, you can just reduce it, or then supply own crt.S file.
 ```c
   # give each core 128KB of stack + TLS
 //#define STKSHIFT 17
