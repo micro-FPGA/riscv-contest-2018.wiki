@@ -24,5 +24,12 @@ Open source FPGA toolchain supports iCE40, no license needed. Setup maybe compli
 
 ## Simulation Tools
 
+### OVPsim
+This is free commercial tool, you can get free license (flexlm) keys for 90 days. 
+
+RISCV demos are included, running Dhrystone demos out of the box will give 
+> Measured time too small to obtain meaningful results
+Message.
+
 
 ## Compiler Tools
