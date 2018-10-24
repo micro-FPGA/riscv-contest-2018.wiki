@@ -31,4 +31,4 @@ For the SoC resource utilization there are extra 34 LUT involved, coming from th
 This LSRAM Block is accessible from Cortex-M3 and from your SoftCPU, if you want you can make firmware for Cortex-M3 that polls some RAM location, and forwards that to the MSS UART that you wire via fabric to external UART pins. Then you do not need to implement UART in your HDL code. This should be acceptable advanced use. Cortex-M3 would work as "smart peripheral".
 
 ## iCE40 Ultra Plus
-
+You can use EBR based initialized memory during initial development then you do not need to start writing bootstrap immediately. Only Dhrsystone and Philosophers are so big that they do not fit to EBR and bootstrap (or XiP from SPI) is needed.
