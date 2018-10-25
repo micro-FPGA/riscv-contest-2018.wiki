@@ -48,7 +48,7 @@ When you program the target boards using the RV32I Compliance test binaries the 
 
 You can run Dhrystone and Zephyr apps without having the UART peripheral with Verilator, is actually very easy to setup. 
 
-## Step 5
+## Step 5:
 This is where hard work begins 
 
 * UART peripheral, or bit-bang UART firmware
