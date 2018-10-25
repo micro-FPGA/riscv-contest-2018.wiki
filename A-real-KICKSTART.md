@@ -1,4 +1,4 @@
-There are many ways - if you have your own preferred tools and methods use them or you can read on:
+There are many ways - if you have your own preferred tools and methods use them.
 
 ## Step 1: Compiling RISCV sources to run on the SoftCPU
 You can skip this fully for the first start, and grab ready made images
