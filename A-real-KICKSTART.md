@@ -42,9 +42,20 @@ You are done with simulation and FPGA verification setup. Go write and debug you
 
 When you program the target boards using the RV32I Compliance test binaries the LED would show PASS/FAIL
 
-## Step 4
+## Step 4: Dhrystone/Zephyr testing
+* RV32I test binaries from step 1
+* verilog code from 2
 
+You can run Dhrystone and Zephyr apps without having the UART peripheral with Verilator, is actually very easy to setup. 
+
+## Step 5
 This is where hard work begins 
+
+* UART peripheral
+* Testing the Interrupts/Timer
+* Bootloader
+* Optimization
+* Lots of stuff
 
 
 
