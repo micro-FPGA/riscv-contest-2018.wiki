@@ -49,18 +49,19 @@ Try to minimize the time you need to use FPGA debugging with Identify or Reveal,
 When you program the target boards using the RV32I Compliance test binaries the LED would show PASS/FAIL
 
 ### Lattice/Radiant
+Setting up for Radiant is very easy, create new project add verilog files, the in Device Constraint editor set (for MDP board device U3 FPGA - C)
 
-Satting up for Radiant is very easy, for U3 on MDP board
+![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/radiant.png)
+
+LED is connected to single LED, using the RGB led would need a special primitive that would not simulate in verilator so it easier to use the single one (no need to take special care about verilator compatibility). 
+
+Then:
 
 * J26 move jumper to 1,2
 * J27 move one jumper to 9,10 leave other open
 * J28 open all jumpers
 * change prog mode jumpers to iCE (horizontal)
 * set demo switch: S1 OFF, S2 ON
-
-![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/radiant.png)
-
-LED is connected to single LED, using the RGB led would need a special primitive that would not simulate in verilator so it easier to use the single one (no need to take special care about verilator compatibility). OK LED is actually optional.
 
 Press green Arrow button in Radiant Programmer and check the LED.
 
