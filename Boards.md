@@ -29,7 +29,7 @@ http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusMo
 
 This is the best board for the contest as it includes both UART and user clock circuitry. 
 
-Note: This board has total 4 UP5K FPGA's RGB LED is connected to FPGA labelled "C"
+Note: This board has total 4 UP5K FPGA's RGB LED is connected to FPGA C "U3"
 
 ### DuinoBoard V1
 https://github.com/gtjennings1/UPDuino_v1_0
