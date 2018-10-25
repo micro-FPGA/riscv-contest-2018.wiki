@@ -4,7 +4,7 @@
 This boot method is only possible with SmartFusion2 based targets, here example SmartDesign canvas:
 
 ![assisted boot example](https://github.com/micro-FPGA/engine-V/blob/master/doc/images/assisted_boot.png)
- FIC is configured as APB3 and connected directly to Dual ported LSRAM port A. LSRAM Port B is exported from smartdesign.
+ FIC is configured as APB3 and connected directly to Dual ported LSRAM port A. LSRAM Port B is exported from smartdesign. Ready control should be implemented it takes a few LUT (only needed if you want to read the RAM from Cortex-M3).
 
 Then in your toplevel you have verilog code:
 
