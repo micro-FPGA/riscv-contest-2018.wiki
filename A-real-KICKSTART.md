@@ -35,7 +35,7 @@ You are done with simulation and FPGA verification setup. Go write and debug you
 
 ## Step 3: Testing on Contest Platform (Microsemi/Lattice)
 
-* binaries from step 1
+* RV32I test binaries from step 1
 * verilog code from 2
 * add in TOP.V connection from program counter bit 11 to output port DEBUG_LED
 * compile with Libero and Radiant and assign the DEBUG_LED to real LED
@@ -44,6 +44,7 @@ When you program the target boards using the RV32I Compliance test binaries the 
 
 ## Step 4
 
+This is where hard work begins 
 
 
 
