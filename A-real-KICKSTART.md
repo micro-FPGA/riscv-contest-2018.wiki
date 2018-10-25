@@ -42,7 +42,7 @@ You are done with simulation and FPGA verification setup. Go write and debug you
 
 When you program the target boards using the RV32I Compliance test binaries the LED would show PASS/FAIL
 
-Satting up for Radiant is very easy
+Satting up for Radiant is very easy, U3 on MDP board
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/radiant.png)
 
 LED is connected to single LED, using the RGB led would need a special primitive that would not simulate in verilator so it easier to use the single one (no need to take special care about verilator compatibility). OK LED is actually optional.
