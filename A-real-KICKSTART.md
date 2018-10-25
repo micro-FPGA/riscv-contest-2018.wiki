@@ -33,11 +33,11 @@ SPI Bootloader sending SPI read instruction to external SPI Flash to read RISCV 
 
 You are done with simulation and FPGA verification setup. Go write and debug your HDL !
 
-This step takes about an hour if work with Vivado on daily basis.
-
 ## Step 2B:  HDL Coding, simulation and FPGA verification (everyone)
 
-Setup your favorite simulator or use verilator or use simulator from Libero or Radiant.
+Setup your favorite simulator or use verilator or use simulator from Libero or Radiant. 
+
+Try to minimize the time you need to use FPGA debugging with Identify or Reveal, better simulate more.
 
 ## Step 3: Testing on Contest Platform (Microsemi/Lattice)
 
