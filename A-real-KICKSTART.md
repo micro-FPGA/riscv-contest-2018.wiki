@@ -48,6 +48,8 @@ Try to minimize the time you need to use FPGA debugging with Identify or Reveal,
 
 When you program the target boards using the RV32I Compliance test binaries the LED would show PASS/FAIL
 
+### Lattice/Radiant
+
 Satting up for Radiant is very easy, for U3 on MDP board
 
 * J26 move jumper to 1,2
@@ -62,6 +64,9 @@ LED is connected to single LED, using the RGB led would need a special primitive
 
 Press green Arrow button in Radiant Programmer and check the LED. Setting up Radiant should not take more than an hour even if you do not have any previous experience. The most time consuming was the setup of the jumpers on MDP board.
 
+### Microsemi/Libero
+
+todo
 
 ## Step 4: Dhrystone/Zephyr testing
 * RV32I test binaries from step 1
