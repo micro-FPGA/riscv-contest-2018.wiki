@@ -11,7 +11,7 @@ Not setting up GCC, not fetching sources, no zephyr setup.
 You may have to-do recompile the applications yourself, but you can do it later in the design cycle.
 
 ## Step 2: HDL Coding, simulation and FPGA verification
-Get some Xilinx 7 Series board
+If you have previous Vivado experience, grab some Xilinx 7 Series board
 
 ![Black Mesa Labs S7-Mini](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/bml-mini.jpg)
 
@@ -33,6 +33,8 @@ SPI Bootloader sending SPI read instruction to external SPI Flash to read RISCV 
 
 You are done with simulation and FPGA verification setup. Go write and debug your HDL !
 
+This step takes about an hour if work with Vivado on daily basis.
+
 ## Step 3: Testing on Contest Platform (Microsemi/Lattice)
 
 * RV32I test binaries from step 1
@@ -53,7 +55,8 @@ Satting up for Radiant is very easy, for U3 on MDP board
 
 LED is connected to single LED, using the RGB led would need a special primitive that would not simulate in verilator so it easier to use the single one (no need to take special care about verilator compatibility). OK LED is actually optional.
 
-Press green Arrow button in Radiant Programmer and its working.
+Press green Arrow button in Radiant Programmer and check the LED. Setting up Radiant should not take more than an hour even if you do not have any previous experience. The most time consuming was the setup of the jumpers on MDP board.
+
 
 ## Step 4: Dhrystone/Zephyr testing
 * RV32I test binaries from step 1
