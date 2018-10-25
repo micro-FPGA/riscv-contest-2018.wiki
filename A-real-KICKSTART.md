@@ -1,21 +1,23 @@
 There are many ways if you have your own preferred tools and methods use them.
 
-## Compiling RISCV sources to run on the SoftCPU
+## Step 1: Compiling RISCV sources to run on the SoftCPU
 You can skip this fully for the first start, and grab ready made images
 
 https://github.com/micro-FPGA/engine-V-simulator/tree/master/Win32/Debug/images
 
-Not setting up GCC, not fetching sources, no zephyr setup. Skipped. 
+Not setting up GCC, not fetching sources, no zephyr setup. 
+>Skipped. 
+
 You may have to-do recompile the applications yourself, but you can do it later in the design cycle.
 
-## HDL Coding, simulation and FPGA verification
+## Step 2: HDL Coding, simulation and FPGA verification
 Get some Xilinx 7 Series board
 
 ![Black Mesa Labs S7-Mini](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/bml-mini.jpg)
 
 Any 7 series board would actually do, whatever you have (as long as it has JTAG)
 
-Start Vivado, create new project, add your verilog files, create new Block Design, add your verilog as RTL module, and wire up simulation clock generator. Takes less 20 minutes:
+Start Vivado, create new project, add your verilog files, create new Block Design, add your verilog as RTL module, and wire up simulation clock generator. 
 
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/ev_tb.png)
 
@@ -30,6 +32,21 @@ Compile to bitstream, download and arm the Logic Analyzer
 SPI Bootloader sending SPI read instruction to external SPI Flash to read RISCV code from offset 0x200000
 
 You are done with simulation and FPGA verification setup. Go write and debug your HDL !
+
+## Step 3: Testing on Contest Platform (Microsemi/Lattice)
+
+* binaries from step 1
+* verilog code from 2
+* add in TOP.V connection from program counter bit 11 to output port DEBUG_LED
+* compile with Libero and Radiant and assign the DEBUG_LED to real LED
+
+When you program the target boards using the RV32I Compliance test binaries the LED would show PASS/FAIL
+
+## Step 4
+
+
+
+
 
 
 
