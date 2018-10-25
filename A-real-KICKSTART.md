@@ -1,3 +1,5 @@
+There are many ways if you have your own preferred tools and methods use them.
+
 ## Compiling RISCV sources to run on the SoftCPU
 You can skip this fully for the first start, and grab ready made images
 
@@ -7,4 +9,31 @@ Not setting up GCC, not fetching sources, no zephyr setup. Skipped.
 You may have to-do recompile the applications yourself, but you can do it later in the design cycle.
 
 ## HDL Coding, simulation and FPGA verification
+Get some Xilinx 7 Series board
+
+![Black Mesa Labs S7-Mini](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/bml-mini.jpg)
+
+Any 7 series board would actually do, whatever you have (as long as it has JTAG)
+
+Start Vivado, create new project, add your verilog files, create new Block Design, add your verilog as RTL module, and wire up simulation clock generator. Takes less 20 minutes:
+
+![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/ev_tb.png)
+
+Now create another Block Design and add your verilog as RTL as module, add VIO to control the reset of your CPU and ILA as Logic Analyzer
+
+![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/ev_ila.png)
+
+Compile to bi stream, download and arm the Logic Analyzer
+
+![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/ev_ila_screenshot_spi.png)
+
+SPI Bootloader sending SPI read instruction to external SPI Flash to read RISCV code from offset 0x200000
+
+You are done with simulation and FPGA verification setup. 
+
+
+
+
+
+
 
