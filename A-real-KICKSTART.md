@@ -10,8 +10,8 @@ Not setting up GCC, not fetching sources, no zephyr setup.
 
 You may have to-do recompile the applications yourself, but you can do it later in the design cycle.
 
-## Step 2: HDL Coding, simulation and FPGA verification
-If you have previous Vivado experience, grab some Xilinx 7 Series board
+## Step 2A: HDL Coding, simulation and FPGA verification (Vivado)
+If you have previous Vivado experience, grab some Xilinx 7 Series board, if not go to Step 2B
 
 ![Black Mesa Labs S7-Mini](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/bml-mini.jpg)
 
@@ -35,6 +35,10 @@ You are done with simulation and FPGA verification setup. Go write and debug you
 
 This step takes about an hour if work with Vivado on daily basis.
 
+## Step 2B:  HDL Coding, simulation and FPGA verification (everyone)
+
+Setup your favorite simulator or use verilator or use simulator from Libero or Radiant.
+
 ## Step 3: Testing on Contest Platform (Microsemi/Lattice)
 
 * RV32I test binaries from step 1
@@ -45,11 +49,12 @@ This step takes about an hour if work with Vivado on daily basis.
 When you program the target boards using the RV32I Compliance test binaries the LED would show PASS/FAIL
 
 Satting up for Radiant is very easy, for U3 on MDP board
-*J26 move jumper to 1,2
-*J27 move one jumper to 9,10 leave other open
-*J28 open all jumpers
-*change prog mode jumpers to iCE (horizontal)
-*set demo switch: S1 OFF, S2 ON
+
+* J26 move jumper to 1,2
+* J27 move one jumper to 9,10 leave other open
+* J28 open all jumpers
+* change prog mode jumpers to iCE (horizontal)
+* set demo switch: S1 OFF, S2 ON
 
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/radiant.png)
 
