@@ -49,7 +49,7 @@ Try to minimize the time you need to use FPGA debugging with Identify or Reveal,
 When you program the target boards using the RV32I Compliance test binaries the LED would show PASS/FAIL
 
 ### Lattice/Radiant
-Setting up for Radiant is very easy, create new project add verilog files, the in Device Constraint editor set (for MDP board device U3 FPGA - C)
+Setting up for Radiant is very easy, create new project, add verilog files, then in Device Constraint editor (for MDP board device U3 FPGA - C)
 
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/radiant.png)
 
