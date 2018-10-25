@@ -62,7 +62,7 @@ Satting up for Radiant is very easy, for U3 on MDP board
 
 LED is connected to single LED, using the RGB led would need a special primitive that would not simulate in verilator so it easier to use the single one (no need to take special care about verilator compatibility). OK LED is actually optional.
 
-Press green Arrow button in Radiant Programmer and check the LED. Setting up Radiant should not take more than an hour even if you do not have any previous experience. The most time consuming was the setup of the jumpers on MDP board.
+Press green Arrow button in Radiant Programmer and check the LED.
 
 ### Microsemi/Libero
 
