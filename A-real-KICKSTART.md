@@ -51,11 +51,14 @@ You can run Dhrystone and Zephyr apps without having the UART peripheral with Ve
 ## Step 5
 This is where hard work begins 
 
-* UART peripheral
-* Testing the Interrupts/Timer
+* UART peripheral, or bit-bang UART firmware
+* Testing of the Interrupts/Timer
 * Bootloader
-* Optimization
-* Lots of stuff
+* Optimization for smaller size
+* Optimization for Fmax in FPGA
+* Scripts and and utilities
+* Documentation and packaging
+
 
 
 
