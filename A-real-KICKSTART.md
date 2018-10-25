@@ -23,13 +23,13 @@ Now create another Block Design and add your verilog as RTL as module, add VIO t
 
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/ev_ila.png)
 
-Compile to bi stream, download and arm the Logic Analyzer
+Compile to bitstream, download and arm the Logic Analyzer
 
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/ev_ila_screenshot_spi.png)
 
 SPI Bootloader sending SPI read instruction to external SPI Flash to read RISCV code from offset 0x200000
 
-You are done with simulation and FPGA verification setup. 
+You are done with simulation and FPGA verification setup. Go write and debug your HDL !
 
 
 
