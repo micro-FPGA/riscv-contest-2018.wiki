@@ -11,7 +11,8 @@ LED connected to mem address bit 11, only minimal change in the system.v file wa
 RV32I Compliance test "I-ADD-01" is executing in simulator, we can see that picorv32 passes the test, the LED will settle down at high level. During the executing we see RAM access activity on the LED.
 
 ## Testing with Xilinx FPGA
-todo
+![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/picorv32_bd_LED.png)
+
 
 ## Porting to Radiant
 Taking the exact same verilog files that worked with Vivado in simulation and with real hardware to Lattice Radiant. 
@@ -24,10 +25,7 @@ Problems:
 
 So we need to create our own RAM blocks using verilog primitives, or then use read only boot ROM.
 
-## Porting to Libero
-
-todo
-
+TODO ...
 
 
 
