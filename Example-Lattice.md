@@ -28,11 +28,13 @@ The early_picosoc.v renaming trick works here too, using manual compile order is
 Inferring EBR RAM with memory seem to work, up to 8KByte size.
 
 Trying to simulate using thee free simulator bundled with Radiant (Aldec), getting as far as:
+
 **Error: VCP2000 src/picorv32.v : (1465, 9): Syntax error.**
 
 TIP: If you think you need to use simulator for your Lattice optimized version of your SoftCPU make sure Aldec simulator does understands your verilog code.
 
 Attempt to debug with Reveal gets as far as:
+
 **ERROR - ERROR: core0 incorrect pattern readout.**
 
 >TODO Memory map should be split into RAM with init code (EBR) and RAM (noinit)
