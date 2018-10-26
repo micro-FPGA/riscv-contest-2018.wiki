@@ -41,7 +41,11 @@ Quick hack, disabling the RAM writes makes the design to pass synthesis with Rad
 Attempt to debug with Reveal gets as far as:
 >ERROR - ERROR: core0 incorrect pattern readout.
 
-TODO -
+TODO, next steps:
+
+Memory map should be split into ROM and RAM, then it would be possible to define ROM in vendor neutral verilog and use $readmem to load the RISCV code. RAM should be implemented using SPRAM primitives.
+
+
 
 
 
