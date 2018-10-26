@@ -35,6 +35,9 @@ RAM should be implemented using SPRAM primitives ?
 
 > TODO check if inference works for SPRAM (it should actually).
 
+### Testing on MDP Board
+
+todo
 
 ### Simulation and Debug
 Trying to simulate using thee free simulator bundled with Radiant (Aldec), getting as far as:
