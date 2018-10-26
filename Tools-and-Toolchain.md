@@ -40,3 +40,9 @@ This is a trick, you can take some known RISCV verilog code, run it through veri
 
 
 ## Compiler Tools
+
+Notes:
+
+GCC generates verilog memory files with as bytes, they would most likely load wrong with verilog $readmem, so some post processing is needed
+
+
