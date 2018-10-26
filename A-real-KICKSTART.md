@@ -1,5 +1,8 @@
 There are many ways - if you have your own preferred tools and methods use them.
 
+TIP: Before you do any own coding look at [picorv32](https://github.com/cliffordwolf/picorv32)
+it does not pass all contest requirements includes however lots of goodies!
+
 ## Step 1: Compiling RISCV sources to run on the SoftCPU
 You can skip this fully for the first start, and grab ready made images
 
