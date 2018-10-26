@@ -23,27 +23,25 @@ Vivado synthesis did infer correct RAM and loaded the content using verilog $rea
 ## Porting to Radiant
 Taking the exact same verilog files that worked with Vivado in simulation and with real hardware to Lattice Radiant. 
 
-The early_picosoc.v renaming trick works here too, using manual compile order is not needed. But trying to synthesize causes problems:
+The early_picosoc.v renaming trick works here too, using manual compile order is not needed. 
 
-Problems:
-1. Both LSE and Synplify can not not infer the memory defined in verilog correctly
-2. EBR based 32 bit wide block RAM generated with Radiant does not have byte write signals
-
-So we need to create our own RAM blocks using verilog primitives, or use read only boot ROM or use XiP from external SPI Flash.
+Inferring EBR RAM with memory seem to work, up to 8KByte size.
 
 Trying to simulate using thee free simulator bundled with Radiant (Aldec), getting as far as:
-> Error: VCP2000 src/picorv32.v : (1465, 9): Syntax error.
+**Error: VCP2000 src/picorv32.v : (1465, 9): Syntax error.**
 
 TIP: If you think you need to use simulator for your Lattice optimized version of your SoftCPU make sure Aldec simulator does understands your verilog code.
 
-Quick hack, disabling the RAM writes makes the design to pass synthesis with Radiant/LSE. Well the test case should fail now of course as all RAM writes go to dev0. But at least it possible to generate a bitfile for the FPGA and configure the UP5K on MDP. 
-
 Attempt to debug with Reveal gets as far as:
->ERROR - ERROR: core0 incorrect pattern readout.
+**ERROR - ERROR: core0 incorrect pattern readout.**
 
-TODO, next steps:
+>TODO Memory map should be split into RAM with init code (EBR) and RAM (noinit)
 
-Memory map should be split into ROM and RAM, then it would be possible to define ROM in vendor neutral verilog and use $readmem to load the RISCV code. RAM should be implemented using SPRAM primitives.
+Then it would be possible to define EBR RAM in vendor neutral verilog and use $readmem to load the RISCV code. 
+
+RAM should be implemented using SPRAM primitives ?
+
+> TODO check if inference works for SPRAM (it should actually).
 
 
 
