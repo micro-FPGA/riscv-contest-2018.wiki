@@ -43,6 +43,13 @@ This is a trick, you can take some known RISCV verilog code, run it through veri
 
 Notes:
 
-GCC generates verilog memory files with as bytes, they would most likely load wrong with verilog $readmem, so some post processing is needed
+GCC generates verilog memory files with as bytes, they would most likely load wrong with verilog $readmem
+
+Conversion to 32 bit mem file format is possible using python script from picorv32 project
+
+https://github.com/cliffordwolf/picorv32/blob/master/scripts/cxxdemo/hex8tohex32.py
+
+
+
 
 
