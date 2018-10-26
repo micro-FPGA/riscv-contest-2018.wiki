@@ -2,12 +2,25 @@ This example implementation uses picorv32 core as "example cpu/soc" - this imple
 
 ## Simulation with Xilinx Vivado
 \picorv32\scripts\quartus\system.v 
-was taken as TOP level, then picosoc.v was renamed to early_picosoc to make Vivado to include the verilog files. There is a problem currently that when using manual compile order RTL modules in Block Desing can not be used.
+was taken as TOP level, then picosoc.v was renamed to early_picosoc.v to make Vivado to include the verilog files. There is a problem currently that when using manual compile order RTL modules in Block Desing can not be used.
 
 ## Testing with Xilinx FPGA
 
 
 ## Porting to Radiant
+Taking the exact same verilog files that worked with Vivado in simulation and with real hardware to Lattice Radiant - the early_picosoc.v renaming trick works here too.
+
+Problem 1: Both LSE and Synplify can not not infer the memory defined in verilog.
+Problem 2: 32 bit wide block RAM generated with Radiant does not have byte write signals.
+
+So we need to create our own RAM blocks using verilog primitives, or then use read only boot ROM.
+
+
+
+
+
+
+
 
 
 
