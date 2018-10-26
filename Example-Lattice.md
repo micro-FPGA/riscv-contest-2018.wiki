@@ -29,7 +29,7 @@ Problems:
 1. Both LSE and Synplify can not not infer the memory defined in verilog
 2. 32 bit wide block RAM generated with Radiant does not have byte write signals
 
-So we need to create our own RAM blocks using verilog primitives, or then use read only boot ROM.
+So we need to create our own RAM blocks using verilog primitives, or use read only boot ROM or use XiP from external SPI Flash.
 
 TODO ...
 
