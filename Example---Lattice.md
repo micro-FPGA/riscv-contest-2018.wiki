@@ -2,10 +2,10 @@ This example implementation uses picorv32 core as "example cpu/soc" - this imple
 
 ## Simulation with Xilinx Vivado
 \picorv32\scripts\quartus\system.v 
-was taken as TOP level, then picosoc.v was renamed to early_picosoc.v to make Vivado to include the verilog files. There is a problem currently that when using manual compile order RTL modules in Block Desing can not be used.
+was taken as TOP level, then picosoc.v was renamed to early_picosoc.v to make Vivado to include the verilog files in correct order. There is a problem currently that using manual compile order disables RTL modules in Block Desing.
 
 ## Testing with Xilinx FPGA
-
+todo
 
 ## Porting to Radiant
 Taking the exact same verilog files that worked with Vivado in simulation and with real hardware to Lattice Radiant - the early_picosoc.v renaming trick works here too.
