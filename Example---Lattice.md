@@ -8,7 +8,9 @@ was taken as TOP level, then picosoc.v was renamed to early_picosoc.v to make Vi
 todo
 
 ## Porting to Radiant
-Taking the exact same verilog files that worked with Vivado in simulation and with real hardware to Lattice Radiant - the early_picosoc.v renaming trick works here too.
+Taking the exact same verilog files that worked with Vivado in simulation and with real hardware to Lattice Radiant. 
+
+The early_picosoc.v renaming trick works here too, using manual compile order is not needed. But trying to synthesize causes problems:
 
 Problem 1: Both LSE and Synplify can not not infer the memory defined in verilog.
 Problem 2: 32 bit wide block RAM generated with Radiant does not have byte write signals.
