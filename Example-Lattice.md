@@ -31,6 +31,11 @@ Problems:
 
 So we need to create our own RAM blocks using verilog primitives, or use read only boot ROM or use XiP from external SPI Flash.
 
+Trying to simulate using thee free simulator bundled with Radiant (Aldec), getting as far as:
+> Error: VCP2000 src/picorv32.v : (1465, 9): Syntax error.
+
+TIP: If you think you need to use simulator your Lattice optimized version of your SoftCPU make sure aldec simulator does understand your verilog code.
+
 TODO ...
 
 
