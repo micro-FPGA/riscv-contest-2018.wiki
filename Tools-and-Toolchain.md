@@ -13,8 +13,12 @@ This is the only FPGA tool for Microsemi targets, free silver license can be use
 
 [Request Silver license](https://www.microsemi.com/product-directory/licensing/4891-silver-license)
 
+Note - installation on Window PC works out of the box.
+
 ### iCEcube2
 [Download/License link](http://www.latticesemi.com/en/Products/DesignSoftwareAndIP/FPGAandLDS/iCEcube2)
+
+NotE: iCEcube2 does not include Programmer so Diamond should be installed as well even if only used for Programming the FPGA.
 
 ### Radiant
 [Download/License link](http://www.latticesemi.com/Products/DesignSoftwareAndIP/FPGAandLDS/Radiant)
