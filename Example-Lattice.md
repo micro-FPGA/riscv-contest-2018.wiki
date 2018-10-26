@@ -18,6 +18,7 @@ First try - LED is off? Are clock and reset correct? Adding VIO and ILA.
 
 Clock is running and external Reset from the board is high! And when toggling the reset to picorv32 from VIO it runs the compliance test in FPGA and the LED is lit!
 
+Vivado synthesis did infer correct RAM and loaded the content using verilog $readmem as well.
 
 ## Porting to Radiant
 Taking the exact same verilog files that worked with Vivado in simulation and with real hardware to Lattice Radiant. 
