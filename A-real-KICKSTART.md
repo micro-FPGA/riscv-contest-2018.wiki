@@ -68,7 +68,7 @@ Press green Arrow button in Radiant Programmer and check the LED.
 ### Microsemi/Libero
 With Microsemi SmartFusion2/IGLOO2 a program bootstrap solution is needed to test on the real boards. You can initialize the LSRAM only for the Libero Simulator.
 
-More about the boot rom options in [So Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
+More about the boot ROM options in [SoC Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
 
 todo
 
