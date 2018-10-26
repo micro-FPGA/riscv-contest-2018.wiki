@@ -13,10 +13,10 @@ RV32I Compliance test "I-ADD-01" is executing in simulator, we can see that pico
 ## Testing with Xilinx FPGA
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/picorv32_bd_LED.png)
 
-First try - LED is off? Adding VIO and ILA.
+First try - LED is off? Are clock and reset correct? Adding VIO and ILA.
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/picorv32_bd_LED_VIO_ILA.png)
 
-Clock is running and external Reset from the board is high, and when toggling the reset to picorv32 it runs the compliance test in FPGA the LED is lit!
+Clock is running and external Reset from the board is high! And when toggling the reset to picorv32 from VIO it runs the compliance test in FPGA and the LED is lit!
 
 
 ## Porting to Radiant
