@@ -36,7 +36,7 @@ Trying to simulate using thee free simulator bundled with Radiant (Aldec), getti
 
 TIP: If you think you need to use simulator for your Lattice optimized version of your SoftCPU make sure Aldec simulator does understands your verilog code.
 
-TODO ...
+Quick hack, disabling the RAM writes makes the design to pass synthesis with Radiant/LSE. Well the test case should fail now of course as all RAM writes go to dev0. But at least it possible to generate a bitfile for the FPGA and configure the UP5K on MDP. 
 
 
 
