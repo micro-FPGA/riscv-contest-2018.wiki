@@ -60,6 +60,7 @@ LED is connected to single LED, using the RGB led would need a special primitive
 
 Then:
 
+* J23 set jumper to 2-3
 * J26 move jumper to 1,2
 * J27 move one jumper to 9,10 leave other open
 * J28 open all jumpers
