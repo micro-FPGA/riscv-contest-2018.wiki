@@ -36,7 +36,7 @@ RAM should be implemented using SPRAM primitives ?
 > TODO check if inference works for SPRAM (it should actually).
 
 ### Testing on MDP Board
-Using U3 FPGA C
+Using U3 FPGA C - this has most connections to usable on board peripherals.
 
 | Label     | Net      | Pin |
 |-----------|----------|-----|
@@ -45,11 +45,6 @@ Using U3 FPGA C
 | LED2      | SPARE_C2 | F2  |
 | SW6       | SPARE_C3 | C3  |
 | SW7       | SPARE_C4 |     |
-
-
-
-
-
 
 
 
