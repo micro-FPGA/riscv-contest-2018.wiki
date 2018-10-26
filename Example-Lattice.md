@@ -36,8 +36,23 @@ RAM should be implemented using SPRAM primitives ?
 > TODO check if inference works for SPRAM (it should actually).
 
 ### Testing on MDP Board
+Using U3 FPGA C
 
-todo
+| Label     | Net      | Pin |
+|-----------|----------|-----|
+|           | OSC_CLK  | B3  |
+| LED1      | SPARE_C1 | B1  |
+| LED2      | SPARE_C2 | F2  |
+| SW6       | SPARE_C3 | C3  |
+| SW7       | SPARE_C4 |     |
+
+
+
+
+
+
+
+
 
 ### Simulation and Debug
 Trying to simulate using thee free simulator bundled with Radiant (Aldec), getting as far as:
