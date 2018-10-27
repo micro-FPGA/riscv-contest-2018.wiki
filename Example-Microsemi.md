@@ -19,4 +19,4 @@ Step by step:
 * Change sim time from 100fs to 100us, click on run icon
 * Click on zoom Full
 
-Now it is time to decide what boot option you choose for your final design, the options are listed in [SoC Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
+Now it is time to decide what boot option you choose for your final design, the options are listed in [SoC Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design) Section.
