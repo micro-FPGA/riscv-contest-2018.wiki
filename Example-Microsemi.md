@@ -21,4 +21,10 @@ If you look in the memory view, you see the RV32I compliance test signature betw
 
 Please note that this design would FAIL on real FPGA as the inferred RAM would not hold the the initialized constants for the test, Modelsim loaded them your FPGA would not.
 
+You can look at the registers and RAM content using SmartDebug
+
+![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/debug_fpga.png)
+
+Here is the mcycle counter as example. For memories you will only see the primitives, so it is hard to figure out that RAM bits are where.
+
 Now it is time to decide what boot option you choose for your final design, the options are listed in [SoC Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design) Section.
