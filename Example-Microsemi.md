@@ -15,4 +15,10 @@ Step by step:
 * Change sim time from 100fs to 100us, click on run icon
 * Click on zoom Full
 
+If you look in the memory view, you see the RV32I compliance test signature between BBBB ... EEEE
+
+![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/modelsim_test_signature.png)
+
+Please design would FAIL on real FPGA as the inferred RAM would not hold the the initialized constants for the test, Modelsim loaded them your FPGA would not.
+
 Now it is time to decide what boot option you choose for your final design, the options are listed in [SoC Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design) Section.
