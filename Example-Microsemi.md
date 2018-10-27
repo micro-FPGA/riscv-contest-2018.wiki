@@ -4,7 +4,7 @@ Take the exact same code as in [Lattice Example](https://github.com/micro-FPGA/r
 
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/libero_modelsim.png)
 
-And you see how picorv32 is passing I-ADD-01 compliance test. This valid and working Microsemi project now, well you need work out how to bootstrap the RAM.
+And you see how picorv32 is passing I-ADD-01 compliance test. 
 
 Step by step:
 * Get the project: [picorv32 project for Libero](https://github.com/micro-FPGA/picorv32/tree/master/boards/SMF2000/picorv32_test) 
@@ -18,3 +18,5 @@ Step by step:
 * Change to "Verilog Hex", click on Browse select firmware.mem
 * Change sim time from 100fs to 100us, click on run icon
 * Click on zoom Full
+
+Now it is time to decide what boot option you choose for your final design, the options are listed in [SoC Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
