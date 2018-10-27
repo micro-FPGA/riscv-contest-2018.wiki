@@ -12,10 +12,6 @@ Step by step:
 * Click Simulate (Modelsim opens)
 * Click on system_0 in "sim" tab
 * Drag DEBUG_LED from Objects to Wave
-* Select Memory List
-* Double click on tb/system_0/memory
-* Right click in Memory Data, Import Data Patterns
-* Change to "Verilog Hex", click on Browse select firmware.mem
 * Change sim time from 100fs to 100us, click on run icon
 * Click on zoom Full
 
