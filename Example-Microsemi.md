@@ -19,7 +19,7 @@ If you look in the memory view, you see the RV32I compliance test signature betw
 
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/modelsim_test_signature.png)
 
-Please note that this design would FAIL on real FPGA as the inferred RAM would not hold the the initialized constants for the test, Modelsim loaded them your FPGA would not.
+Please note that this design would FAIL on real FPGA as the inferred RAM would not hold the initialized constants for the test, Modelsim loaded them your FPGA would not.
 
 You can look at the registers and RAM content using SmartDebug
 
