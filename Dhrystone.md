@@ -8,7 +8,7 @@ should be used, there are 3 files:
 2. dhrystone.h
 3. dhrystone_main.c
 
-Those files should be used without modifications. Howewer there are more files needed to compile Dhrystone for riscv - we must assume that those other files should also be taken from the same riscv github repository [iscv-tests](https://github.com/riscv/riscv-tests)
+Those files should be used without modifications. Howewer there are more files needed to compile Dhrystone for riscv - we must assume that those other files should also be taken from the same riscv github repository [riscv-tests](https://github.com/riscv/riscv-tests)
 
 Additional files used by Dhrystone
 
