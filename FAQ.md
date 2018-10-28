@@ -3,7 +3,7 @@
 TBD.
 
 ### Where can find "Logic Elements" count?
-At the of Reports in Libero there is file your_topname_layout_log.log at the end of this file there is LE count:
+At the end of Reports in Libero there is file your_topname_layout_log.log at the end of this file there is LE count:
 
 | Type          | Used | Total | Percentage |
 |---------------|------|-------|------------|
