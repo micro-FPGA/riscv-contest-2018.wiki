@@ -12,7 +12,9 @@ eNVM and eSRAM would not count as FPGA RAM resources as they are not part of FPG
 The scoring is not clear but most likely a design with smallest LE use and reasonable use of uSRAM/LSRAM would still win. Please note that in case eNVM/eSRAM are used you must also provide your verilog models for them under BSD/Apache license for verification with verilator. 
 
 ### Math Block Use
+For the smallest design it multiply is not needed and can not be used so the only of DSP blocks would be LUT saving when implementing and ADD or COUNTER, but rach instance of DSP consumes 36 LUT. 
 
+So smallest design would not benefit from the use of DSP, no matter if there is "LUT price" set on Math Blocks.
 
 
 
