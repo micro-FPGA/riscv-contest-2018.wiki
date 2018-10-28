@@ -11,7 +11,8 @@ At the of Reports in Libero there is file your_topname_layout_log.log at the end
 | DFF           | 75   | 12084 | 0.62       |
 | I/O Register  | 0    | 579   | 0.00       |
 | Logic Element | 75   | 12084 | 0.62       |
-|---------------|------|-------|------------|
+
+Only the used count of "Logic Element" is used for Logic Elements metrics.
 
 Lattice: TODO
 
