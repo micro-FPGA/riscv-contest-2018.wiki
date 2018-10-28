@@ -25,6 +25,6 @@ You can look at the registers and RAM content using SmartDebug
 
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/debug_fpga.png)
 
-Here is the mcycle counter as example. For memories you will only see the primitives, so it is hard to figure out that RAM bits are where.
+Here is the mcycle counter as example. For memories you will only see the primitives, so it is hard to figure out what RAM bits are where.
 
 Now it is time to decide what boot option you choose for your final design, the options are listed in [SoC Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design) Section.
