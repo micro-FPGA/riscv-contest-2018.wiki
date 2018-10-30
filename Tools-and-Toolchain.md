@@ -28,6 +28,9 @@ Open source FPGA toolchain supports iCE40, no license needed. Setup maybe compli
 
 [Project IceStorm](http://www.clifford.at/icestorm/)
 
+Would be nice to use iceStorm using
+[WLS Window Linux Subsytem](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+
 ## Debug Tools (FPGA)
 Reveal Debugger included with Radiant doesn't seem to work at all. Identify that is included with Libero Silver seems to require a separate (paid) license.
 
