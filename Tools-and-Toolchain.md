@@ -26,6 +26,8 @@ NotE: iCEcube2 does not include Programmer so Diamond should be installed as wel
 ### iceStorm 
 Open source FPGA toolchain supports iCE40, no license needed. Setup maybe complicated as it most likely requires the toolchain to be fully recompiled from sources.
 
+[Project IceStorm](http://www.clifford.at/icestorm/)
+
 ## Debug Tools (FPGA)
 Reveal Debugger included with Radiant doesn't seem to work at all. Identify that is included with Libero Silver seems to require a separate (paid) license.
 
