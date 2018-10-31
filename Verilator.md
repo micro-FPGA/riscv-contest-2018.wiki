@@ -7,6 +7,8 @@
 ## Compiling with MINGW
 
 
->set VERI=B:\RD\riscv\verilator-3.841
->set INC=%VERI%\include
->gcc -I .\obj_dir -I %INC%  %INC%\verilated.cpp .\obj_dir\Vtestbench.cpp .\obj_dir\Vtestbench__Syms.cpp testbench.cc -lstdc++
+set VERI=B:\RD\riscv\verilator-3.841
+
+set INC=%VERI%\include
+
+gcc -I .\obj_dir -I %INC%  %INC%\verilated.cpp .\obj_dir\Vtestbench.cpp .\obj_dir\Vtestbench__Syms.cpp testbench.cc -lstdc++
