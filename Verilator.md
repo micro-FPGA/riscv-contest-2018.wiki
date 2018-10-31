@@ -3,3 +3,9 @@
 ## Compiling with MSVC
 
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/verilator_mscv.png)
+
+## Compiling with MINGW
+
+set VERI=B:\RD\riscv\verilator-3.841
+set INC=%VERI%\include
+gcc -I .\obj_dir -I %INC%  %INC%\verilated.cpp  .\obj_dir\Vtestbench.cpp .\obj_dir\Vtestbench__Syms.cpp testbench.cc -lstdc++
