@@ -60,6 +60,23 @@ Notes:
 
 GCC generates verilog memory files with as bytes, they would most likely load wrong with verilog $readmem, conversion to 32 bit mem file format is possible using python script from picorv32 project [hex8tohex32.py](https://github.com/cliffordwolf/picorv32/blob/master/scripts/cxxdemo/hex8tohex32.py)
 
+## Verilator on Windows
+
+The old binaries can be used, either MSVC Express or Mingw can be used to compile the verilated code
+
+### Compiling with MSVC
+
+![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/verilator_mscv.png)
+
+### Compiling with MINGW
+
+```c
+set VERI=C:\riscv\verilator-3.841
+set INC=%VERI%\include
+gcc -I .\obj_dir -I %INC%  %INC%\verilated.cpp .\obj_dir\Vtestbench.cpp .\obj_dir\Vtestbench__Syms.cpp testbench.cc -lstdc++
+```
+The important switch is the -lstdc++
+
 
 
 
