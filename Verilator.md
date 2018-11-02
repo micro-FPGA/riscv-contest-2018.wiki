@@ -1,4 +1,7 @@
 
+# Verilator on Windows
+
+The old binaries can be used, either MSVC Express or Mingw can be used to compile the verilated code
 
 ## Compiling with MSVC
 
