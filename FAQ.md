@@ -1,6 +1,11 @@
 ### What formula is used to calculate "total used resources" score?
 
-TBD.
+Proposed resource calculation should include only Logic Elements. 
+
+Reason 1: use of Math blocks does not provide any benefit on Microsemi, and very small benefit on iCE40.
+
+Reason 2: RAM blocks are needed to hold the applications, and those should not be counted. On microsemi each uSRAM and LSRAM has already a fixed cost of 36 LUT. On Lattice there is added LUT cost because of primitive fixed width. So setting the price to 0, would still include extra LUT if RAM are used.
+
 
 ### Where can find "Logic Elements" count?
 At the end of Reports in Libero there is file your_topname_layout_log.log at the end of this file there is LE count:
