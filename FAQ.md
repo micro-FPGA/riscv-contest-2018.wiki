@@ -1,15 +1,49 @@
 ### Does official FAQ change the rules?
 Contest rules as published should be considered as fixed, in all cases where FAQ changes the rules, that part of the FAQ should be considered void.
 
-
-
 ### What formula is used to calculate "total used resources" score?
 
 Proposed resource calculation should include only Logic Elements. 
 
-Reason 1: use of Math blocks does not provide any benefit on Microsemi, and very small benefit on iCE40.
+Reason 1: use of Math blocks does not provide any benefit on Microsemi, and very small benefit on iCE40. Explanation: small design would not implement mul-div and would not benefit from math block being used as multiplier. The only gain in LUT from the use of math block would be implementing addsub on Lattice (on Microsemi the fixed price of 36 LUT is already too high).
 
 Reason 2: RAM blocks are needed to hold the applications, and those should not be counted. On microsemi each uSRAM and LSRAM has already a fixed cost of 36 LUT. On Lattice there is added LUT cost because of primitive fixed width. So setting the price to 0, would still include extra LUT if RAM are used.
+
+RAM Price = 0 LUT
+
+| Type          | Actual price | Comment             |
+|---------------|------------------------------------|
+| uSRAM         | 36           | fixed cost          |
+| LSRAM         | 36           | fixed cost          |
+| eSRAM         | 0            | + AHB overhead      |
+| eNVM          | 0            | ROM not RAM?        |
+| EBR           | 0            |                     |
+| SPRAM         | 0            |                     |
+
+RAM Price = 1 LUT per primitive
+
+| Type          | Actual price | Comment             |
+|---------------|------------------------------------|
+| uSRAM         | 37           | fixed cost          |
+| LSRAM         | 37           | fixed cost          |
+| eSRAM         | 2            | + AHB overhead      |
+| eNVM          | 1            | ROM not RAM?        |
+| EBR           | 1            |                     |
+| SPRAM         | 1            |                     |
+
+Note: eSRAM is can be considered as 2 blocks, but this is not visible in the resource utilization reports!
+
+RAM Price = bit-width x LUT per primitive
+
+| Type          | Actual price | Comment             |
+|---------------|------------------------------------|
+| uSRAM         | 54           | fixed cost          |
+| LSRAM         | 54           | fixed cost          |
+| eSRAM         | 129          | + AHB overhead      |
+| eNVM          | 65           | ROM not RAM?        |
+| EBR           | 16           |                     |
+| SPRAM         | 16           |                     |
+
 
 
 ### Where can find "Logic Elements" count?
