@@ -1,3 +1,8 @@
+### Does official FAQ change the rules?
+Contest rules as published should be considered as fixed, in all cases where FAQ changes the rules, that part of the FAQ should be considered void.
+
+
+
 ### What formula is used to calculate "total used resources" score?
 
 Proposed resource calculation should include only Logic Elements. 
