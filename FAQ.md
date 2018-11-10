@@ -31,7 +31,7 @@ RAM Price = 1 LUT per primitive
 | EBR     | 1            |                     |
 | SPRAM   | 1            |                     |
 
-Note: eSRAM is can be considered as 2 blocks, but this is not visible in the resource utilization reports!
+Note: eSRAM can be considered as 2 blocks, but this is not visible in the resource utilization reports!
 
 RAM Price = bit-width x LUT per primitive
 
