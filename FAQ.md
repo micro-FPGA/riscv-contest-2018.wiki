@@ -19,7 +19,11 @@ At the end of Reports in Libero there is file your_topname_layout_log.log at the
 
 Only the used count of "Logic Element" is used for Logic Elements metrics.
 
-Lattice: TODO
+Lattice: 
+
+Radiant only provide LE(Estimated) number, so for the Logic Elements please use 
+
+> max(LUT, FF)
 
 
 ### What boards can be used, would M2S010 be OK?
