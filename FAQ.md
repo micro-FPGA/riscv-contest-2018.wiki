@@ -11,39 +11,38 @@ Reason 2: RAM blocks are needed to hold the applications, and those should not b
 
 RAM Price = 0 LUT
 
-| Type          | Actual price | Comment             |
-|---------------|------------------------------------|
-| uSRAM         | 36           | fixed cost          |
-| LSRAM         | 36           | fixed cost          |
-| eSRAM         | 0            | + AHB overhead      |
-| eNVM          | 0            | ROM not RAM?        |
-| EBR           | 0            |                     |
-| SPRAM         | 0            |                     |
+| Type    | Actual Price | Comment             |
+|---------|--------------|---------------------| 
+| uSRAM   | 36           | fixed cost          |
+| LSRAM   | 36           | fixed cost          |
+| eSRAM   | 0            | + AHB overhead      |
+| eNVM    | 0            | ROM not RAM?        |
+| EBR     | 0            |                     |
+| SPRAM   | 0            |                     |
 
 RAM Price = 1 LUT per primitive
 
-| Type          | Actual price | Comment             |
-|---------------|------------------------------------|
-| uSRAM         | 37           | fixed cost          |
-| LSRAM         | 37           | fixed cost          |
-| eSRAM         | 2            | + AHB overhead      |
-| eNVM          | 1            | ROM not RAM?        |
-| EBR           | 1            |                     |
-| SPRAM         | 1            |                     |
+| Type    | Actual Price | Comment             |
+|---------|--------------|---------------------| 
+| uSRAM   | 37           | fixed cost          |
+| LSRAM   | 37           | fixed cost          |
+| eSRAM   | 2            | + AHB overhead      |
+| eNVM    | 1            | ROM not RAM?        |
+| EBR     | 1            |                     |
+| SPRAM   | 1            |                     |
 
 Note: eSRAM is can be considered as 2 blocks, but this is not visible in the resource utilization reports!
 
 RAM Price = bit-width x LUT per primitive
 
-| Type          | Actual price | Comment             |
-|---------------|------------------------------------|
-| uSRAM         | 54           | fixed cost          |
-| LSRAM         | 54           | fixed cost          |
-| eSRAM         | 129          | + AHB overhead      |
-| eNVM          | 65           | ROM not RAM?        |
-| EBR           | 16           |                     |
-| SPRAM         | 16           |                     |
-
+| Type    | Actual Price | Comment             |
+|---------|--------------|---------------------| 
+| uSRAM   | 54           | fixed cost          |
+| LSRAM   | 54           | fixed cost          |
+| eSRAM   | 129          | + AHB overhead      |
+| eNVM    | 65           | ROM not RAM?        |
+| EBR     | 16           |                     |
+| SPRAM   | 16           |                     |
 
 
 ### Where can find "Logic Elements" count?
