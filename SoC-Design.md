@@ -44,7 +44,7 @@ Options for Application boot:
 | XiP from SPI Flash        | none               | small only         |
 | XiP from eNVM             | none               | small only         |
 | SRAM init from eNVM       | FPGA logic FSM     | fast               |
-| Cortex-M3 assisted boot   | eNVM               | fast/small         |
+| Cortex-M3 assisted boot   | eNVM/eSRAM         | fast/small         |
 
 LUTROM BOOTROM issue - as Microsemi Smartfusion2 and IGLOO2 do not include any FPGA fabric memories with init function then any ROM memory in the FPGA would be implemented as LUTROM. As per rules those ROM LUT's would count as used resourced.
 
