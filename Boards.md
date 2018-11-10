@@ -46,6 +46,8 @@ Note: FTDI UART pins are shared with the SPI Programming interface und FPGA boot
 
 There is also no user Clock so you must run from internal oscillator or provide known clock externally
 
+Suggestion: use IOT_37 as UART_TX, it is pin 3 in JP5 next to GND pin.
+
 ### iceVision
 This board does not include FTDI based USB Programming circuitry, on-board flash programming is provided by the bootloader in the FPGA multiboot bitstream first image. This bootloader implements soft IP Based USB function. When running FPGA application USB function will not be available.
 
