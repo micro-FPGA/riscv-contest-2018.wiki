@@ -32,7 +32,9 @@ Would be nice to use iceStorm using
 [WLS Window Linux Subsytem](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 
 ## Debug Tools (FPGA)
-Reveal Debugger included with Radiant doesn't seem to work at all. Identify that is included with Libero Silver seems to require a separate (paid) license.
+Reveal Debugger included with Radiant doesn't seem to work at all. 
+
+If you have issues with Identify claiming to require a separate (paid) license please uninstall and re-install Libero. Identify should then start without the "license required" dialog popup.
 
 Libero SmartDebug provides some visibility to read out flip-flop and RAM content from FPGA.
 
@@ -51,7 +53,7 @@ message - so it seems the out of the box demos are not tested.
 Amazing free and open source tool. Easy download, runs out of the box. Support for Microsemi MI-V included.
 
 ### Verilator
-This is a trick, you can take some known RISCV verilog code, run it through verilator and use the resulting executable as mini Simulator.
+This is a trick, you can take some known RISC-V verilog code, run it through verilator and use the resulting executable as mini Simulator.
 
 
 ## Compiler Tools
