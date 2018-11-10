@@ -39,8 +39,8 @@ RAM Price = bit-width x LUT per primitive
 |---------|--------------|---------------------| 
 | uSRAM   | 54           | fixed cost          |
 | LSRAM   | 54           | fixed cost          |
-| eSRAM   | 129          | + AHB overhead      |
-| eNVM    | 65           | ROM not RAM?        |
+| eSRAM   | 128          | + AHB overhead      |
+| eNVM    | 64           | ROM not RAM?        |
 | EBR     | 16           |                     |
 | SPRAM   | 16           |                     |
 
