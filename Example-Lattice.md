@@ -50,11 +50,7 @@ Using U3 FPGA C - this has most connections to usable on board peripherals.
 
 
 ### Simulation and Debug
-Trying to simulate using thee free simulator bundled with Radiant (Aldec), getting as far as:
-
-**Error: VCP2000 src/picorv32.v : (1465, 9): Syntax error.**
-
-TIP: If you think you need to use simulator for your Lattice optimized version of your SoftCPU make sure Aldec simulator does understands your verilog code.
+Simulation with Aldec Simulator works both on RTL as gatelevel.
 
 Attempt to debug with Reveal gets as far as:
 
