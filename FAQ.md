@@ -63,7 +63,6 @@ Radiant only provide LE(Estimated) number, so for the Logic Elements please use
 
 > max(LUT, FF)
 
-
 ### What boards can be used, would M2S010 be OK?
 Contest rules actually do not force use of specific boards, the rules say "have option" and "can be used", not that boards listed have to be used. So you could use any board that targets SmartFusion2, IGLOO2 or iCE40 Ultra Plus. Similarly a good layer would say that using "smaller" devices like M2S010 or UP3K would also be acceptable. You should however not use devices larger than M2GL025/M2S025. You should not expect to get extra points if you target device smaller than on the boards suggested by the contest. You should not expect extra points if you design your own board for the contest and run the SoftCPU on that board, but you could that.
 
@@ -88,3 +87,6 @@ No, as in that case it would not be possible to verify that the sources comply t
 As minimum a transmit only UART function and Machine Timer generating interrupt are needed. More in [Soc Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
 
 It may also be acceptable that you do not provide UART function in the FPGA and only SoC peripheral is single bit GPIO to demonstrate Zephyr Blinky on the target Hardware. Tests requiring UART would then be run only in verilator where testbench code can capture a memory write as UART output. As per offical FAQ published October 26 means of "outputting messages" is needed - it is still unclear if Morse code on LED is acceptable for target boards with no UART. Using external USB TTL UART is acceptable, in that case instructions should be given how to connect it to the target board.
+
+### What is considerd Zephyr OS?
+This can be answered that doing minimal changes by adding KConfig/header for your SoC and only adding UART driver you are not modifying the core. Adding support for non standard interrupt handling to support as example picorv32 could be considered as changes to the core.
