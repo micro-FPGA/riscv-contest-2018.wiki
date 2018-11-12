@@ -4,13 +4,22 @@ Requirements:
 3. must a run "the provided" zephyr application on target FPGA 
 
 Notes: 
-1. It is not so clear what is considered OS Core
+1. It is not so clear what is considered OS Core, assume minimal changes are OK
 2. It should be acceptable that Philosophers and Synchronization boot only in verilator
 3. It should be acceptable to provide "LED Blinky" or "Hello World" to run on real hardware
-4. PLIC support is not required can be disabled, then machine timer interrupt would be used
+4. Full PLIC support is not required can be disabled, then machine timer interrupt would be used
+
+Based on FAQ it seems that outputting messages is a requirement (well again not defined if needed on target board).
 
 ## Implementation
 All required applications run easily within 32K shared CODE/DATA memory. SoC requirements for Zephyr are explained in SoC Design wiki page
+
+Files to be added changed:
+1. KConfig and header files for your SoC and UART
+2. UART driver
+
+If you do only the above mentioned changes than you for sure have not modified the OS Core.
+
 
 ## Drivers
 
