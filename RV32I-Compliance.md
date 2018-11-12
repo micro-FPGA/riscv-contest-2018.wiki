@@ -8,7 +8,7 @@ The compliance tests do not test all compliance required by RV32I user level spe
 
 List of CSR needed for the contest rules compliance
 
-| CSR        | Required by          |  Tested/used in          |
+| CSR        | Defined in           |  Tested/used in          |
 |------------|----------------------|--------------------------|
 | mscratch   | privileged           | RV32I tests              |
 | mcause     | privileged           | RV32I/Zephyr             |
