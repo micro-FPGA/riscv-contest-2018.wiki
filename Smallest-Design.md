@@ -1,8 +1,9 @@
-
 ## Lattice UP5K
 Minimal FPGA RAM use would be 1 EBR and 1 SPRAM (only 1 SPRAM is possible but not so meaningful)
 
 Bootstrap from UART or SPI is needed unless the SoftCPU implements XiP from SPI Flash.
+
+Note for SPI Flash users: iCE40 places the SPI Flash into deep powerdown - it is necessary to send 0xAB command to wake it up. This feature can be disable when iCecube2 is used, with radiant the seems to be not available.
 
 ## Microsemi
 Minimal FPGA RAM use would be 2 uSRAM (zero fabric RAM use is possible but not so meaningful)
