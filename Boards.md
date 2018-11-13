@@ -42,11 +42,30 @@ Note: no UART on this board you are limited to LED as user IO, there is also no 
 ### DuinoBoard V2
 https://github.com/gtjennings1/UPDuino_v2_0
 
-Note: FTDI UART pins are shared with the SPI Programming interface und FPGA boot control pins, so while it may be possible to use USB UART on this board, it may require special host application to assure that iCE is not held in reset.
+USB UART can be used, but SPI Flash SS pin should be pulled high (not sure it is necessary)
+
+```vhdl
+library IEEE;
+use IEEE.std_logic_1164.all;
+use IEEE.numeric_std.all;
+
+entity echoloop is port(
+		flash_ss	: out std_logic; 	-- 16
+		tx	: out std_logic; 		-- 15
+		rx	: in std_logic 			-- 14
+	);
+end echoloop;
+
+architecture rtl of echoloop is
+begin
+    flash_ss <= '1';
+    tx       <= rx;
+end;
+```
 
 There is also no user Clock so you must run from internal oscillator or provide known clock externally
 
-Suggestion: use IOT_37 as UART_TX, it is pin 3 in JP5 next to GND pin.
+
 
 ### iceVision
 This board does not include FTDI based USB Programming circuitry, on-board flash programming is provided by the bootloader in the FPGA multiboot bitstream first image. This bootloader implements soft IP Based USB function. When running FPGA application USB function will not be available.
