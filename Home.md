@@ -2,14 +2,14 @@
 # Welcome to the wiki for RISC-V Contest 2018
 
 ## Smallest Lattice
-| Design           | LUT  | DSP | EBR   | SPRAM |
-|------------------|------|-----|-------|-------|
-| spinalHDL        | 1380 | 0   | 4     | 2     |
-| brouhaha         | 220* | 0?  | ?     | ?     |
+| Design           | LUT  | DSP | EBR   | SPRAM | Boot    |
+|------------------|------|-----|-------|-------|---------|
+| spinalHDL        | 1380 | 0   | 4     | 2     | SPI XiP |
+| brouhaha         | 220* | 0?  | ?     | ?     | ?       |
 
 ## Smallest Microsemi
-| Design           | LUT  | DSP | uSRAM | LSRAM | eSRAM | eNVM |
-|------------------|------|-----|-------|-------|-------|------|
-| spinalHDL        |      | 0   |       |       | 0     | 0    |
-| brouhaha         |      | 0   |       |       |       |      |
+| Design           | LUT  | DSP | uSRAM | LSRAM | eSRAM/eNVM | Boot    |
+|------------------|------|-----|-------|-------|------------|---------|
+| spinalHDL        |      | 0   |       |       | 0/0        | SPI XiP |
+| brouhaha         |      | 0   |       |       |            | ?       |
 
