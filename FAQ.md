@@ -1,13 +1,18 @@
-### Does official FAQ change the rules?
-No, contest rules as published should be considered as fixed (canned). In all cases where FAQ changes the rules, that part of the FAQ should be considered void.
-
 ### What formula is used to calculate "total used resources" score?
 
-Proposed resource calculation should include only Logic Elements. 
+Proposed resource calculation: include only Logic Elements (max (LUT,FF) as long as RAM utilization can be considered as balanced. If RAM resources are used to heavily then OVER_UTILIZATION_RATIO (0%, 10%,..,100%) should be assigned and the final resources would be calculated as:
+
+single_resource_metrics = max(LUT,FF) + OVER_UTILIZATION_RATIO * (number_of_bits_in_used_small_ram_prims/16) 
+
+where number_of_bits_in_used_small_ram_prims is number of primitive bits (total per primitive). Parity bits in Microsemi should be excluded.
+
+Large memories (eSRAM, SPRAM) should be counted differently, proposed: eSRAM=0, SPRAM=0 as long as maximum 2 SPRAM's are used. If more than 2 SPRAM are used a fixed cost could be added.
+
+Math blocks should be counted as 0 or 1 LUT cost per DSP primitive.
 
 Reason 1: use of Math blocks does not provide any benefit on Microsemi, and very small benefit on iCE40. Explanation: small design would not implement mul-div and would not benefit from math block being used as multiplier. The only gain in LUT from the use of math block would be implementing addsub on Lattice (on Microsemi the fixed price of 36 LUT is already too high).
 
-Reason 2: RAM blocks are needed to hold the applications, and those should not be counted. On microsemi each uSRAM and LSRAM has already a fixed cost of 36 LUT. On Lattice there is added LUT cost because of primitive fixed width. So setting the price to 0, would still include extra LUT if RAM are used.
+Reason 2: RAM blocks are needed to hold the applications, and those should not be counted. On microsemi each uSRAM and LSRAM has already a fixed cost of 36 LUT. 
 
 RAM Price = 0 LUT
 
