@@ -13,6 +13,5 @@
 | Design           | LUT  | DSP | uSRAM | LSRAM | eSRAM/eNVM | Boot        |
 |------------------|------|-----|-------|-------|------------|-------------|
 | brouhaha         |      | 0   |       |       |            | ?           |
-| spinalHDL        |      | 0   |       |       | 0/0        | SPI XiP     |
 | engine-V         |      | 0   |       |       | 1/1*       | M3 assisted |
 
