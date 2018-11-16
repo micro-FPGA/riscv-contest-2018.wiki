@@ -19,13 +19,13 @@
 ## Fastest Lattice
 | Design           | Dhrystone | DMIPS | CPU MHz | DMIPS/MHz | 
 |------------------|-----------|-------|---------|-----------|
-| spinalHDL        |           |       | 114     | 1.3       | 
+| spinalHDL        |           |       | 26      | 1.27       | 
 
 
 ## Fastest Microsemi
 | Design           | Dhrystone | DMIPS | CPU MHz | DMIPS/MHz |  
 |------------------|-----------|-------|---------|-----------|
-| spinalHDL        |           |       | 26      | 1.27      |
+| spinalHDL        |           |       | 114     | 1.3       |
 
 
   
