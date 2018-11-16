@@ -22,7 +22,7 @@ List of target boards from contest rules
 ### iCE40 Ultra Plus Breakout Board
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusBreakoutBoard
 
-Note: FTDI UART pins are shared with the SPI Programming interface und FPGA boot control pins, so while it may be possible to use USB UART on this board, it may require special host application to assure that iCE is not held in reset.
+Note: FTDI UART pins are shared with the SPI Programming interface und FPGA boot control pins. Optionally a wire can be soldered to connect free FTDI channel to FPGA.
 
 ### iCE40 Ultra Plus MDP
 http://www.latticesemi.com/en/Products/DevelopmentBoardsAndKits/iCE40UltraPlusMobileDevPlatform
