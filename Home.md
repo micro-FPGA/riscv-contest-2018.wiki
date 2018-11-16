@@ -6,12 +6,12 @@
 |------------------|------|-----|-------|-------|---------------|---------|
 | brouhaha         | 220* | 0?  | ?     | ?     | ?             | No*     |
 | spinalHDL        | 1374 | 0   | 4     | 2     | SPI XiP       | Yes     |
-| engine-V         |      | 1?  |       |       | SPI bootstrap | No      |
+| engine-V         | 350  | 1?  | 6*    | 1     | SPI bootstrap | No      |
 
 
 ## Smallest Microsemi
 | Design           | LUT  | DSP | uSRAM/LSRAM | eSRAM/eNVM | Boot        | TrapEmu |
 |------------------|------|-----|-------------|------------|-------------|---------|
-| brouhaha         |      | 0   |             |            | ?           | No*     |
-| engine-V         |      | 0   | 1/1         | 1/1*       | M3 assisted | No      |
+| brouhaha         | <300 | 0   |             |            | ?           | No*     |
+| engine-V         | <400 | 0   | 1/1         | 1/1*       | M3 assisted | No      |
   
