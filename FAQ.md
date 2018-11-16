@@ -44,7 +44,7 @@ RAM Price = bit-width x LUT per primitive
 |---------|--------------|---------------------| 
 | uSRAM   | 54           | fixed cost          |
 | LSRAM   | 54           | fixed cost          |
-| eSRAM   | 128          | + AHB overhead      |
+| eSRAM   | 64 (128?)    | + AHB overhead      |
 | eNVM    | 64           | ROM not RAM?        |
 | EBR     | 16           |                     |
 | SPRAM   | 16           |                     |
@@ -88,10 +88,16 @@ Yes, resource utilization is counted for ready to run full SoC implementation fo
 ### Is obfuscated verilog accepted?
 No, as in that case it would not be possible to verify that the sources comply to the licensing terms.
 
+### Is use of paid tools OK?
+No, it should be possible to recompile all source code using tools available to anyone without extra cost.
+
 ### What peripherals are needed?
 As minimum a transmit only UART function and Machine Timer generating interrupt are needed. More in [Soc Design](https://github.com/micro-FPGA/riscv-contest-2018/wiki/SoC-Design)
 
 It may also be acceptable that you do not provide UART function in the FPGA and only SoC peripheral is single bit GPIO to demonstrate Zephyr Blinky on the target Hardware. Tests requiring UART would then be run only in verilator where testbench code can capture a memory write as UART output. As per offical FAQ published October 26 means of "outputting messages" is needed - it is still unclear if Morse code on LED is acceptable for target boards with no UART. Using external USB TTL UART is acceptable, in that case instructions should be given how to connect it to the target board.
 
-### What is considerd Zephyr OS?
-This can be answered that doing minimal changes by adding KConfig/header for your SoC and only adding UART driver you are not modifying the core. Adding support for non standard interrupt handling to support as example picorv32 could be considered as changes to the core.
+### What is considered Zephyr OS?
+This can be answered that doing minimal changes by adding KConfig/header for your SoC and only adding UART driver you are not modifying the core. Adding support for non standard interrupt handling to support as example picorv32 could be considered as changes to the core, the final decision would be by the judges. 
+
+
+
