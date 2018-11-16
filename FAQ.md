@@ -1,6 +1,6 @@
 ### What formula is used to calculate "total used resources" score?
 
-Proposed resource calculation: include only Logic Elements (max (LUT,FF) as long as RAM utilization can be considered as balanced. If RAM resources are used to heavily then OVER_UTILIZATION_RATIO (0%, 10%,..,100%) should be assigned and the final resources would be calculated as:
+Proposed resource calculation: include only Logic Elements (max (LUT,FF) as long as RAM utilization can be considered as balanced. If RAM resources are used too heavily then OVER_UTILIZATION_RATIO (0%, 10%,..,100%) should be assigned and the final resources would be calculated as:
 
 single_resource_metrics = max(LUT,FF) + OVER_UTILIZATION_RATIO * (number_of_bits_in_used_small_ram_prims/16) 
 
