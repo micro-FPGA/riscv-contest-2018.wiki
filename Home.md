@@ -4,7 +4,7 @@
 ## Smallest Lattice
 | Design           | LUT    | DSP | EBR   | SPRAM | Boot          | TrapEmu |
 |------------------|--------|-----|-------|-------|---------------|---------|
-| brouhaha         | 220*   | 0?  | ?     | ?     | ?             | No*     |
+| brouhaha         | >220   | 0?  | ?     | ?     | ?             | No*     |
 | spinalHDL        | 1610LC | 0   | 4     | 2     | SPI XiP       | No      |
 | engine-V         | 350    | 1?  | 6*    | 1     | SPI bootstrap | No      |
 
