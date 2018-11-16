@@ -15,3 +15,20 @@
 | brouhaha         | <300 | 0   |             |            | ?           | No*     |
 | engine-V         | <400 | 0   | 1/1         | 1/1*       | M3 assisted | No      |
   
+
+## Fastest Lattice
+| Design           | Dhrystone | DMIPS | CPU MHz | 
+|------------------|-----------|-------|---------|
+| spinalHDL        |           |       |         |
+
+
+## Fastest Microsemi
+| Design           | Dhrystone | DMIPS | CPU MHz | 
+|------------------|-----------|-------|---------|
+| spinalHDL        |           |       |         |
+
+
+  
+
+
+
