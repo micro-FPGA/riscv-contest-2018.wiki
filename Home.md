@@ -6,3 +6,10 @@
 |------------------|------|-----|-------|-------|
 | spinalHDL        | 1380 | 0   | 4     | 2     |
 | brouhaha         | 220  | 0?  | ?     | ?     |
+
+## Smallest Microsemi
+| Design           | LUT  | DSP | uSRAM | LSRAM | eSRAM | eNVM |
+|------------------|------|-----|-------|-------|-------|------|
+| spinalHDL        |      | 0   |       |       | 0     | 0    |
+| brouhaha         |      | 0   |       |       |       |      |
+
