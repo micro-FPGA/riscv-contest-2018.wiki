@@ -4,7 +4,7 @@ Proposed resource calculation: include only Logic Elements (max (LUT,FF) as long
 
 single_resource_metrics = max(LUT,FF) + OVER_UTILIZATION_RATIO * (number_of_bits_in_used_small_ram_prims/16) 
 
-where number_of_bits_in_used_small_ram_prims is number of primitive bits (total per primitive). Parity bits in Microsemi should be excluded.
+where number_of_bits_in_used_small_ram_prims is number of primitive bits - total per primitive not bits used within primitive. Parity bits in Microsemi should be excluded.
 
 Large memories (eSRAM, SPRAM) should be counted differently, proposed: eSRAM=0, SPRAM=0 as long as maximum 2 SPRAM's are used. If more than 2 SPRAM are used a fixed cost could be added.
 
