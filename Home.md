@@ -13,5 +13,5 @@
 | Design           | LUT  | DSP | uSRAM/LSRAM | eSRAM/eNVM | Boot        | TrapEmu |
 |------------------|------|-----|-------------|------------|-------------|---------|
 | brouhaha         |      | 0   |             |            | ?           | No*     |
-| engine-V         |      | 0   |             | 1/1*       | M3 assisted | No      |
+| engine-V         |      | 0   | 1/1         | 1/1*       | M3 assisted | No      |
   
