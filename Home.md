@@ -5,7 +5,7 @@
 | Design           | LUT  | DSP | EBR   | SPRAM | Boot          |
 |------------------|------|-----|-------|-------|---------------|
 | brouhaha         | 220* | 0?  | ?     | ?     | ?             |
-| spinalHDL        | 1380 | 0   | 4     | 2     | SPI XiP       |
+| spinalHDL        | 1374 | 0   | 4     | 2     | SPI XiP       |
 | engine-V         |      | 1?  |       |       | SPI bootstrap |
 
 
