@@ -4,5 +4,5 @@
 ## Smallest Lattice
 | Design           | LUT  | DSP | EBR   | SPRAM |
 |------------------|------|-----|-------|-------|
-| spinal_HDL       | 1380 | 0   | 4     | 2     |
+| spinalHDL        | 1380 | 0   | 4     | 2     |
 | brouhaha         | 220  | 0?  | ?     | ?     |
