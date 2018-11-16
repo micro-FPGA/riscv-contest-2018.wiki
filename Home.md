@@ -4,15 +4,15 @@
 ## Smallest Lattice
 | Design           | LUT  | DSP | EBR   | SPRAM | Boot          |
 |------------------|------|-----|-------|-------|---------------|
-| spinalHDL        | 1380 | 0   | 4     | 2     | SPI XiP       |
 | brouhaha         | 220* | 0?  | ?     | ?     | ?             |
+| spinalHDL        | 1380 | 0   | 4     | 2     | SPI XiP       |
 | engine-V         |      | 1?  |       |       | SPI bootstrap |
 
 
 ## Smallest Microsemi
 | Design           | LUT  | DSP | uSRAM | LSRAM | eSRAM/eNVM | Boot        |
 |------------------|------|-----|-------|-------|------------|-------------|
-| spinalHDL        |      | 0   |       |       | 0/0        | SPI XiP     |
 | brouhaha         |      | 0   |       |       |            | ?           |
+| spinalHDL        |      | 0   |       |       | 0/0        | SPI XiP     |
 | engine-V         |      | 0   |       |       | 1/1*       | M3 assisted |
 
