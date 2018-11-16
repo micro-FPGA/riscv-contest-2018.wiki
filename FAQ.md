@@ -31,7 +31,7 @@ RAM Price = 1 LUT per primitive
 |---------|--------------|---------------------| 
 | uSRAM   | 37           | fixed cost          |
 | LSRAM   | 37           | fixed cost          |
-| eSRAM   | 2            | + AHB overhead      |
+| eSRAM   | 1            | + AHB overhead      |
 | eNVM    | 1            | ROM not RAM?        |
 | EBR     | 1            |                     |
 | SPRAM   | 1            |                     |
