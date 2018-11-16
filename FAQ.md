@@ -12,7 +12,7 @@ Math blocks should be counted as 0 or 1 LUT cost per DSP primitive.
 
 Reason 1: use of Math blocks does not provide any benefit on Microsemi, and very small benefit on iCE40. Explanation: small design would not implement mul-div and would not benefit from math block being used as multiplier. The only gain in LUT from the use of math block would be implementing addsub on Lattice (on Microsemi the fixed price of 36 LUT is already too high).
 
-Reason 2: RAM blocks are needed to hold the applications, and those should not be counted. On microsemi each uSRAM and LSRAM has already a fixed cost of 36 LUT. 
+Reason 2: RAM blocks are needed to hold the applications, and those should not be counted. On Microsemi each uSRAM and LSRAM has already a fixed cost of 36 LUT. 
 
 RAM Price = 0 LUT
 
