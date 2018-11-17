@@ -12,7 +12,7 @@ Complete list of minimal SoC requirements per rules
 
 Note 1: On Microsemi we could even forget the LED and say that SmartDebug should be used to monitor the SoC output, this would be valid by the rules. 
 
-Note 2: Dhrystone compiled with -march=rv32i -mabi=ilp seems to produce over 16K, RV32IM may go just below 16K
+Note 2: Dhrystone compiled with -march=rv32i -mabi=ilp seems to produce over 16K, RV32IM may go just below 16K, Philosophers is over 16K
 
 Note 3: Minimum total/shared memory footprint is 32KByte when using power of 2 numbers.
 
