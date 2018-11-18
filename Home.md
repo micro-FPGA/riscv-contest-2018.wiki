@@ -13,7 +13,7 @@
 | Design           | LUT  | DSP | uSRAM/LSRAM | eSRAM/eNVM | Boot        | TrapEmu |
 |------------------|------|-----|-------------|------------|-------------|---------|
 | brouhaha         | <300 | 0   |             |            | ?           | No*     |
-| engine-V         | ~400 | 0   | 1/1         | 1/1*       | M3 assisted | No      |
+| engine-V         | ~400 | 0   | 1/1         | 1/1        | M3 assisted | No      |
   
 
 ## Fastest Lattice
