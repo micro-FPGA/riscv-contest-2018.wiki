@@ -2,18 +2,18 @@
 # Welcome to the wiki for RISC-V Contest 2018
 
 ## Smallest Lattice
-| Design           | LUT    | DSP | EBR   | SPRAM | Boot          | TrapEmu |
-|------------------|--------|-----|-------|-------|---------------|---------|
-| brouhaha         | >220   | 0?  | ?     | ?     | ?             | No*     |
-| spinalHDL        | 1610LC | 0   | 4     | 2     | SPI XiP       | No      |
-| engine-V         | ~350   | 1?  | 6*    | 1     | SPI bootstrap | No      |
+| Design           | LUT    | DSP | EBR   | SPRAM | Boot          | TrapE |
+|------------------|--------|-----|-------|-------|---------------|-------|
+| brouhaha         | >220   | 0?  | ?     | ?     | ?             | No*   |
+| spinalHDL        | 1610LC | 0   | 4     | 2     | SPI XiP       | No    |
+| engine-V         | ~350   | 1?  | 6*    | 1     | SPI bootstrap | No    |
 
 
 ## Smallest Microsemi
-| Design           | LE/FabLUT  | DSP | uSRAM/LSRAM | eSRAM/eNVM | Boot        | TrapEmu |
-|------------------|------------|-----|-------------|------------|-------------|---------|
-| brouhaha         | <300       | 0   |             |            | ?           | No*     |
-| engine-V         | ~430/350   | 0   | 1/1         | 1/1        | M3 assisted | No      |
+| Design           | LE/FabLUT  | DSP | uSRAM/LSRAM | eSRAM/eNVM | Boot       | TrapE |
+|------------------|------------|-----|-------------|------------|------------|-------|
+| brouhaha         | <300       | 0   |             |            | ?          | No*   |
+| engine-V         | ~430/350   | 0   | 1/1         | 1/1        | M3         | No    |
 
 LE is Logic Elements FabLUT is actual number of LUT's used (excludes Interface LUT's)
   
