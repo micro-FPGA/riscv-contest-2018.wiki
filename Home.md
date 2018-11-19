@@ -10,10 +10,12 @@
 
 
 ## Smallest Microsemi
-| Design           | LUT  | DSP | uSRAM/LSRAM | eSRAM/eNVM | Boot        | TrapEmu |
-|------------------|------|-----|-------------|------------|-------------|---------|
-| brouhaha         | <300 | 0   |             |            | ?           | No*     |
-| engine-V         | ~400 | 0   | 1/1         | 1/1        | M3 assisted | No      |
+| Design           | LE/FabLUT  | DSP | uSRAM/LSRAM | eSRAM/eNVM | Boot        | TrapEmu |
+|------------------|------------|-----|-------------|------------|-------------|---------|
+| brouhaha         | <300       | 0   |             |            | ?           | No*     |
+| engine-V         | ~430/350   | 0   | 1/1         | 1/1        | M3 assisted | No      |
+
+LE is Logic Elements FabLUT is actual number of LUT's used (excludes Interface LUT's)
   
 
 ## Fastest Lattice
