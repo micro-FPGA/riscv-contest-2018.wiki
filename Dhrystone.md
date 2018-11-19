@@ -13,7 +13,7 @@ Those files should be used without modifications. Howewer there are more files n
 Additional files used by Dhrystone
 
 1. util.h - pulled in from dhrystone_main.c
-2. sysutils.c
+2. syscalls.c (was mis-spelled here, sorry)
 3. linker script
 4. crt.S
 
