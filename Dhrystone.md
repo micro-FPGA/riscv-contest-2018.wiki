@@ -1,3 +1,6 @@
+Please also read this
+[About Dhrystone](https://www.eembc.org/techlit/datasheets/ECLDhrystoneWhitePaper2.pdf)
+
 For Dhrystone files at the github location (from official rules)
 
 https://github.com/riscv/riscv-tests/tree/master/benchmarks/dhrystone
