@@ -7,7 +7,7 @@
 | brouhaha         | >220   | 0?  | ?     | ?     | ?             | No*   |
 | spinalHDL        | 1610LC | 0   | 4     | 2     | SPI XiP       | No    |
 | engine-V         | ~350   | 1?  | 6*    | 1     | SPI bootstrap | No    |
-| Frank Buss       | ~185   | 0   | ?     | ?     | UART?         | No    |
+
 
 ## Smallest Microsemi
 | Design           | LE/FabLUT  | DSP | uSRAM/LSRAM | eSRAM/eNVM | Boot       | TrapE |
