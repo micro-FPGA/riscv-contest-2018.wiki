@@ -13,7 +13,7 @@
 | Design           | LE/FabLUT  | DSP | uSRAM/LSRAM | eSRAM/eNVM | Boot       | TrapE |
 |------------------|------------|-----|-------------|------------|------------|-------|
 | brouhaha         | <300 ?     | 0   |             |            | ?          | No*   |
-| engine-V         | ~430/350   | 0   | 1/1         | 1/1        | M3         | No    |
+| engine-V         | ~356/276   | 0   | 1/1         | +/+        | M3         | No    |
 
 LE is Logic Elements FabLUT is actual number of LUT's used (excludes Interface LUT's)
   
