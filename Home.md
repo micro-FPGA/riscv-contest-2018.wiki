@@ -2,11 +2,11 @@
 # Welcome to the wiki for RISC-V Contest 2018
 
 ## Smallest Lattice
-| Design           | LUT    | DSP | EBR   | SPRAM | Boot          | TrapE |
-|------------------|--------|-----|-------|-------|---------------|-------|
-| brouhaha         | >220   | 0?  | ?     | ?     | ?             | No*   |
-| spinalHDL        | 1610LC | 0   | 4     | 2     | SPI XiP       | No    |
-| engine-V         | ~350   | 1?  | 6*    | 1     | SPI bootstrap | No    |
+| Design           | LUT    | DSP | EBR   | SPRAM | Boot          | MHz |
+|------------------|--------|-----|-------|-------|---------------|-----|
+| brouhaha         | >220   | 0?  | ?     | ?     | ?             |     |
+| spinalHDL        | 1610LC | 0   | 4     | 2     | SPI XiP       | No  |
+| engine-V         | ~350   | 1?  | 6*    | 1     | SPI bootstrap | 27  |
 
 
 ## Smallest Microsemi
