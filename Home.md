@@ -15,7 +15,7 @@
 | brouhaha         | <300 ?     | 0   |            |      | ?          |       |
 | engine-V         | ~356/276   | 0   | 1/1/+      | +    | M3         | 50    |
 | engine-V-opt     | ~430/?     | 0   | 1/2/+      | +    | M3         | 133?  |
-| engine-V-fast    | ~430/?     | 0   | 1/17/0     | +    | M3         | 133?  |
+| engine-V-fast    | ~430/?     | 0   | 1/17/0     | +    | M3         | 150?  |
 
 LE is Logic Elements FabLUT is actual number of LUT's used (excludes Interface LUT's)
   
