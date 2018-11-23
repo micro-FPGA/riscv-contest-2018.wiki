@@ -5,7 +5,7 @@
 | Design           | LUT    | DSP | EBR   | SPRAM | Boot          | MHz |
 |------------------|--------|-----|-------|-------|---------------|-----|
 | brouhaha         | >220   | 0?  | ?     | ?     | ?             |     |
-| spinalHDL        | 1610LC | 0   | 4     | 2     | SPI XiP       | No  |
+| spinalHDL        | 1610LC | 0   | 4     | 2     | SPI XiP       |     |
 | engine-V         | ~350   | 1?  | 6*    | 1     | SPI bootstrap | 27  |
 
 
