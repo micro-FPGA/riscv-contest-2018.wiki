@@ -59,12 +59,15 @@ Options for Application boot:
 | UART bootloader       | EBR                | fast/small         |
 | SPI bootloader        | EBR                | fast/small         |
 | XiP from SPI Flash    | none               | small only         |
+| Multi-boot            | previous bitstream | fast/small         |
 
 Placing all code in EBR is not an option as the total EBR memory in UP5K is less than 16K and we need more than 16K to start Dhrystone. So we must provide either a bootloader or execute in place from external SPI flash.
  
 Both bitbang UART and SPI bootloader would fit into single EBR (but using only one EBR would require 2 clock cycles to fetch from memory).
 
 Note: Unless you are using UART bootloader option you need to support boot or execute in place from external SPI Flash. Also build instructions are needed to create the image for the external flash instructions how to program the flash with the bitstream and merged CPU code.
+
+The ultimate lowest resource usage would be when using multiboot where one bitstream loads SPRAM and forces reboot from RISC-V bitstream leaving SPRAM content unmodified. 
 
 ## Peripherals
 As a minimal requirement for peripheral devices is single bit output only GPIO used for LED. For UART transmit only is acceptable (unless you use UART bootstrap). UART could be bitbanged using GPIO. This GPIO could be implemented as memory mapped register (using custom instruction for GPIO also acceptable).
