@@ -5,13 +5,13 @@
 | Design           | LC/FabLUT | DSP | EBR   | SPRAM | Boot          | MHz |
 |------------------|-----------|-----|-------|-------|---------------|-----|
 | spinalHDL        | 1610      | 0   | 4     | 2     | SPI XiP       |     |
-| engine-V         | ~311/278  | 0   | 4     | 1     | SPI bootstrap | 27  |
+| engine-V         | 307/280   | 0   | 4     | 1     | SPI bootstrap | 56  |
 
 
 ## Smallest Microsemi
 | Design           | LE/FabLUT  | DSP | SRAM u/L/e  | eNVM | Boot       | MHz   |
 |------------------|------------|-----|-------------|------|------------|-------|
-| engine-V         | 345/268    | 0   | 0.5/0.5/0.4 | +    | M3         | 50    |
+| engine-V         | 346/268    | 0   | 0.5/0.5/0.4 | +    | M3         | 50    |
 | engine-V-opt     | ~430/?     | 0   | 0.5/2/0.4   | +    | M3         | 133?  |
 | engine-V-fast    | ~430/?     | 0   | 0.5/17/0    | +    | M3         | 150?  |
 
