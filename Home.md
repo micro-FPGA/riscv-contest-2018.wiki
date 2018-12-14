@@ -5,15 +5,16 @@
 | Design           | LC/FabLUT | DSP | EBR   | SPRAM | Boot          |
 |------------------|-----------|-----|-------|-------|---------------|
 | spinalHDL        | 1610      | 0   | 4     | 2     | SPI XiP       |
-| engine-V         | 307/280   | 0   | 4     | 1     | SPI bootstrap |
+| engine-V         | **307**/280   | 0   | 4     | 1     | SPI bootstrap |
+| fwrisc           | 1060      | 0   | 4     | ?     | ?             |
 
 
 ## Smallest Microsemi
 | Design           | LE/FabLUT  | DSP | SRAM u/L/e  | eNVM | Boot       |
 |------------------|------------|-----|-------------|------|------------|
-| engine-V         | 346/268    | 0   | 0.5/0.5/0.4 | +    | M3         |
-| engine-V-opt     | ~430/?     | 0   | 0.5/2/0.4   | +    | M3         |
-| engine-V-fast    | ~430/?     | 0   | 0.5/17/0    | +    | M3         |
+| engine-V         | **346**/268    | 0   | 1/1/0.4 | +    | M3         |
+| fwrisc           |   ?/1060   | 0   | 2/0/?    | +    | ?         |
+
 
 LE is Logic Elements FabLUT is actual number of LUT's used (excludes Interface LUT's)
   
