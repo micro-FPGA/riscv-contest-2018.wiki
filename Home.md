@@ -48,5 +48,7 @@ LE is Logic Elements FabLUT is actual number of LUT's used (excludes Interface L
 * [Pulserain Reindeer](https://github.com/PulseRain/Reindeer)
 * [Bitserial RISC-V](https://github.com/olofk/serv) 
 * [UNRN](https://github.com/fedetula/riscv-unrn)
+* [AEW2015](https://github.com/AEW2015/soft_riscv)
+* [ozdilo](https://github.com/ozdilo/riscv)
 
 
