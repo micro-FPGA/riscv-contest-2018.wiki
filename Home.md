@@ -30,18 +30,18 @@ LE is Logic Elements FabLUT is actual number of LUT's used (excludes Interface L
   
 
 ## Fastest Lattice
-| Design           | Dhrystone | DMIPS | CPU MHz | DMIPS/MHz | 
-|------------------|-----------|-------|---------|-----------|
-| spinalHDL        |           |       | 26?     | 1.27      |
-| Reindeer         | 10704     |       | 24      |           | 
+| Design           | Dhrystone | DMIPS | CPU MHz | DMIPS/MHz | Boot | 
+|------------------|-----------|-------|---------|-----------|------|
+| spinalHDL        |           |       | 26?     | 1.27      | SPI XiP |
+| Reindeer         | 10704     |       | 24      |           | UART |
 
 
 
 ## Fastest Microsemi
-| Design           | Dhrystone | DMIPS | CPU MHz | DMIPS/MHz |  
-|------------------|-----------|-------|---------|-----------|
-| spinalHDL        |           |       | 114     | 1.3       |
-| Reindeer         | 81967     |       | 160     |           | 
+| Design           | Dhrystone | DMIPS | CPU MHz | DMIPS/MHz | Boot | 
+|------------------|-----------|-------|---------|-----------|------|
+| spinalHDL        |           |       | 114     | 1.3       | SPI XiP |
+| Reindeer         | 81967     |       | 160     |           | UART  |
 
 ## List of github entries
 * 
