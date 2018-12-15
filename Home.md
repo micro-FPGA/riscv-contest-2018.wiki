@@ -1,11 +1,19 @@
 ![](https://github.com/micro-FPGA/riscv-contest-2018/blob/master/doc/images/riscv-logo-1.png)
 # Welcome to the wiki for RISC-V Contest 2018
 
+## Global scoring
+| Design           | M/S | L/S | M/F | L/F | Extra | Total |
+|----------------- |---- |-----|-----|-----|------ |-------|
+| spinalHDL        | ?   | ?   | 50  | 50  | ?     | 100+  |
+| engine-V         | 50  | 50  | 0   | 0   | ?     | 100+  |
+| reindeer         | ?   |     |     |     |       | 60+   |
+
+
 ## Smallest Lattice
 | Design           | LC/FabLUT | DSP | EBR   | SPRAM | Boot          |
 |------------------|-----------|-----|-------|-------|---------------|
-| spinalHDL        | 1610      | 0   | 4     | 2     | SPI XiP       |
 | engine-V         | **307**/280   | 0   | 4     | 1     | SPI bootstrap |
+| spinalHDL        | 1610      | 0   | 4     | 2     | SPI XiP       |
 | fwrisc           | 1653/?      | 0   | 4     | ?     | ?             |
 
 
@@ -13,7 +21,7 @@
 | Design           | LE/FabLUT  | DSP | SRAM u/L/e  | eNVM | Boot       |
 |------------------|------------|-----|-------------|------|------------|
 | engine-V         | **346**/268    | 0   | 1/1/0.4 | +    | M3         |
-| fwrisc           |   ?/1060   | 0   | 2/0/?    | +    | ?         |
+| fwrisc           |   ?/1060   | 0   | 2/0/?    | ?    | ?         |
 
 
 LE is Logic Elements FabLUT is actual number of LUT's used (excludes Interface LUT's)
