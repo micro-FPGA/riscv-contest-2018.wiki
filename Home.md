@@ -14,6 +14,7 @@
 | Design           | LC/FabLUT | DSP | EBR   | SPRAM | Boot          |
 |------------------|-----------|-----|-------|-------|---------------|
 | engine-V         | **307**/280   | 0   | 4     | 1     | SPI bootstrap |
+| SERV             | ?/460+     | 0   | ?     | ?     | ?             |
 | spinalHDL        | 1610      | 0   | 4     | 2     | SPI XiP       |
 | fwrisc           | 1653/?      | 0   | 4     | ?     | ?             |
 
