@@ -44,7 +44,7 @@ LE is Logic Elements FabLUT is actual number of LUT's used (excludes Interface L
 | Reindeer         | 81967     |       | 160     |           | UART  |
 
 ## List of github entries
-* 
+* [spinalHDL](https://github.com/SpinalHDL/VexRiscvSoftcoreContest2018)
 * [Pulserain Reindeer](https://github.com/PulseRain/Reindeer)
 * [Bitserial RISC-V](https://github.com/olofk/serv) 
 
