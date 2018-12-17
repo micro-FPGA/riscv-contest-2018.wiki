@@ -51,4 +51,5 @@ LE is Logic Elements FabLUT is actual number of LUT's used (excludes Interface L
 * [AEW2015](https://github.com/AEW2015/soft_riscv)
 * [ozdilo](https://github.com/ozdilo/riscv)
 * [ngr](https://github.com/ng2rdev/riscv-contest-2018)
+* [fwrisc](https://github.com/mballance/fwrisc)
 
