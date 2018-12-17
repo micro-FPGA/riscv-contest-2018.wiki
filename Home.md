@@ -2,11 +2,11 @@
 # Welcome to the wiki for RISC-V Contest 2018
 
 ## Global scoring
-| Design           | M/S | L/S | M/F | L/F | Extra | Total | Notes |
+| Design           | M/S | L/S | M/F | L/F | Extra | Total | Place |
 |----------------- |---- |-----|-----|-----|------ |-------|-------|
-| spinalHDL        | ?   | ?   | 50  | 50  | ?     | 100+  ||
-| engine-V         | 50  | 50  | 0   | 0   | ?     | 100+  ||
-| reindeer         | ?   |     |     |     |       | 60+   | |
+| spinalHDL        | ?   | ?   | 50  | 50  | ?     | 100+  | 1st |
+| engine-V         | 50  | 50  | 0   | 0   | ?     | 100+  | 2nd |
+| Reindeer         | ?   |     |     |     |       | 60+   | 3rd |
 | SERV             | na  | na  | na  | na  | ?     | ?     | Special Prize |             
 
 
