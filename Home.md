@@ -26,16 +26,21 @@
 | engine-V         | **346**/268    | 0   | 1/1/0.4 | +    | M3         |
 | fwrisc           |   ?/1060   | 0   | 2/0/?    | ?    | ?         |
 
-
 LE is Logic Elements FabLUT is actual number of LUT's used (excludes Interface LUT's)
-  
+
+## Resources Xilinx
+| Design           | Slices | LUT | BRAM | 
+|------------------|--------|-----|------|
+| engine-V         | 52     | 187 | 8.5  |
+| glacial          | 53     | 132 | 16   |
+
+Xilinx FPGA was not target for the contest.  
 
 ## Fastest Lattice
 | Design           | Dhrystone | DMIPS | CPU MHz | DMIPS/MHz | Boot | 
 |------------------|-----------|-------|---------|-----------|------|
 | spinalHDL        | 65532     |       | 27      | 1.38      | SPI XiP |
 | Reindeer         | 10704     |       | 24      |           | UART |
-
 
 
 ## Fastest Microsemi
