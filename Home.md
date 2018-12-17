@@ -17,7 +17,7 @@
 | spinalHDL        | 1610/      | 0   | 4     | 2     | SPI XiP       |
 | SERV             | ?/460+     | 0   | ?     | ?     | ?             |
 | fwrisc           | 1653/?      | 0   | 4     | ?     | ?             |
-| glacial          | /220+      | 0   | 4     | ?     | ?             |
+| glacial          | /220+      | 0   | 0     | 2?     | multiboot?   |
 
 
 ## Smallest Microsemi
