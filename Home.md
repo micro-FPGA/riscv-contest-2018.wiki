@@ -53,11 +53,11 @@ Xilinx FPGA was not target for the contest.
 * [spinalHDL](https://github.com/SpinalHDL/VexRiscvSoftcoreContest2018)
 * [engine-V](https://github.com/micro-FPGA/engine-V)
 * [Pulserain Reindeer](https://github.com/PulseRain/Reindeer)
-* [Bitserial RISC-V](https://github.com/olofk/serv) 
+* [SERV Bitserial RISC-V](https://github.com/olofk/serv) 
 * [UNRN](https://github.com/fedetula/riscv-unrn)
 * [AEW2015](https://github.com/AEW2015/soft_riscv)
 * [ozdilo](https://github.com/ozdilo/riscv)
 * [ngr](https://github.com/ng2rdev/riscv-contest-2018)
 * [fwrisc](https://github.com/mballance/fwrisc)
 * [glacial](https://github.com/brouhaha/glacial)
-* [SERV](https://github.com/olofk/serv)
+
