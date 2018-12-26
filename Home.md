@@ -49,7 +49,7 @@ Xilinx FPGA was not target for the contest.
 | spinalHDL        | 276695    |       | 114     | 1.38      | SPI XiP |
 | Reindeer         | 81967     |       | 160     |           | UART  |
 
-## List of github entries
+## List of github(gitlab?) entries
 * [spinalHDL](https://github.com/SpinalHDL/VexRiscvSoftcoreContest2018)
 * [engine-V](https://github.com/micro-FPGA/engine-V)
 * [Pulserain Reindeer](https://github.com/PulseRain/Reindeer)
@@ -60,4 +60,5 @@ Xilinx FPGA was not target for the contest.
 * [ngr](https://github.com/ng2rdev/riscv-contest-2018)
 * [fwrisc](https://github.com/mballance/fwrisc)
 * [glacial](https://github.com/brouhaha/glacial)
+* [Retro-V](https://gitlab.com/shaos/retro-v)
 
